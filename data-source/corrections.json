@@ -3591,5 +3591,281 @@
       }
     ],
     "_reason": "DWDS: корпусный пример (итерация 9)."
+  },
+  "DE03526": {
+    "examplesDe": "Der Kasten am Ende des Artikels gibt Hilfestellungen für die systematische Recherche im Web.",
+    "_reason": "Добавлен пример из DWDS для Hilfestellung (значение 1)"
+  },
+  "DE03535": {
+    "examplesDe": "hohe Profite",
+    "_reason": "Добавлен пример из DWDS для hoch (значение 1)"
+  },
+  "DE03570": {
+    "examplesDe": "Nicht, dass man kein Verständnis dafür aufbrächte, wie schwierig das Wirtschaften für ein Industrieunternehmen im Hochlohnland ist.",
+    "_reason": "Добавлен пример из DWDS для Hochlohnland (значение 1)"
+  },
+  "DE03606": {
+    "examplesDe": "Die statistische Art der Hypothesenprüfung haben wir schon an einigen Beispielen ungefähr kennen gelernt.",
+    "_reason": "Добавлен пример из DWDS для Hypothesenprüfung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Hypothesenprüfung"
+    }
+  },
+  "DE03610": {
+    "examplesDe": "Außerdem darf die tägliche Höchstarbeitszeit von acht Stunden nicht überschritten werden.",
+    "_reason": "Добавлен пример из DWDS для Höchstarbeitszeit (значение 1)"
+  },
+  "DE03623": {
+    "examplesDe": "Denn wer arbeiten will, aber den Normen der Industriearbeit nicht mehr gewachsen ist, darf sich nicht überflüssig vorkommen.",
+    "_reason": "Добавлен пример из DWDS для Industriearbeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Industriearbeit"
+    }
+  },
+  "DE03625": {
+    "examplesDe": "Das vordringlichste Problem der ungarischen Politik sei das der Industriearbeiterschaft.",
+    "_reason": "Добавлен пример из DWDS для Industriearbeiterschaft (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Industriearbeiterschaft"
+    }
+  },
+  "DE03628": {
+    "examplesDe": "Das haben die großen Industriegewerkschaften der Nation auch dieses Jahr nicht vergessen.",
+    "_reason": "Добавлен пример из DWDS для Industriegewerkschaft (значение 1)"
+  },
+  "DE03629": {
+    "examplesDe": "Weder auf dem Land noch in den betonierten Industrielandschaften ist Platz für sie.",
+    "_reason": "Добавлен пример из DWDS для Industrielandschaft (значение 1)"
+  },
+  "DE03644": {
+    "examplesDe": "Wie macht man einer übersättigten Informationsgesellschaft wieder Lust aufs Lesen?",
+    "_reason": "Добавлен пример из DWDS для Informationsgesellschaft (значение 1)"
+  },
+  "DE03657": {
+    "examplesDe": "Das Programm dient vor allem der langfristigen Finanzierung von Infrastrukturinvestitionen.",
+    "_reason": "Добавлен пример из DWDS для Infrastrukturinvestition (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Infrastrukturinvestition"
+    }
+  },
+  "DE03671": {
+    "examplesDe": "Die kräftige inländische Nachfrage ist schließlich der Stolz der Regierung.",
+    "_reason": "Добавлен пример из DWDS для inländisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/inländisch"
+    }
+  },
+  "DE03673": {
+    "examplesDe": "Das Parlament ruft alle staatlichen Organe, insbesondere das Innenministerium, auf, Frieden zu wahren.",
+    "_reason": "Добавлен пример из DWDS для Innenministerium (значение 1)"
+  },
+  "DE03706": {
+    "examplesDe": "Der Bund fördert 2007 die Integrationskurse mit rund 140 Millionen Euro.",
+    "_reason": "Добавлен пример из DWDS для Integrationskurs (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Integrationskurs"
+    }
+  },
+  "DE03707": {
+    "examplesDe": "John hält Integrationsmaßnahmen »nicht nur auf freiwilliger Basis« für nötig.",
+    "_reason": "Добавлен пример из DWDS для Integrationsmaßnahme (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Integrationsmaßnahme"
+    }
+  },
+  "DE03730": {
+    "examplesDe": "Der dosierte Interessenkonflikt mit dem Bund, den die Bayern früher so virtuos durchspielten, läßt sich heute für sie nicht mehr so leicht durchhalten.",
+    "_reason": "Добавлен пример из DWDS для Interessenkonflikt (значение 1)"
+  },
+  "DE03745": {
+    "examplesDe": "Infolge ihrer frühzeitig eingeleiteten Internationalisierungsstrategie wiesen US‑Unternehmen eine hohe Zahl ausländischer Produktionsbetriebe auf, die selbst wieder Ex‑ und Importe tätigten.",
+    "_reason": "Добавлен пример из DWDS для Internationalisierungsstrategie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Internationalisierungsstrategie"
+    }
+  },
+  "DE03750": {
+    "examplesDe": "Jugendliche entwarfen Interviewleitfäden, recherchierten im Netz und gingen auf Expedition im Landkreis – schließlich wurden die Ergebnisse im Internet dargestellt.",
+    "_reason": "Добавлен пример из DWDS для Interviewleitfaden (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Interviewleitfaden"
+    }
+  },
+  "DE03759": {
+    "examplesDe": "Beide Daten lassen Analysten zufolge auf eine Belebung der Investitionsbereitschaft der Unternehmen schließen.",
+    "_reason": "Добавлен пример из DWDS для Investitionsbereitschaft (значение 1)"
+  },
+  "DE03760": {
+    "examplesDe": "Kein anderes deutsches Unternehmen kann eine derartig hohe Investitionsquote aufweisen.",
+    "_reason": "Добавлен пример из DWDS для Investitionsquote (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Investitionsquote"
+    }
+  },
+  "DE03769": {
+    "examplesDe": "Wenn er in den nächsten Tagen zum Jahresgespräch bei seinem Chef antritt, empfindet er das eher als positiv.",
+    "_reason": "Добавлен пример из DWDS для Jahresgespräch (значение 1)"
+  },
+  "DE03770": {
+    "examplesDe": "Policen dafür gibt es bei günstigen Anbietern schon für eine Jahresprämie von rund 50 bis 80 Euro.",
+    "_reason": "Добавлен пример из DWDS для Jahresprämie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Jahresprämie"
+    }
+  },
+  "DE03775": {
+    "examplesDe": "Niemand kann sie gebrauchen, keiner macht ihnen ein besonderes Jobangebot.",
+    "_reason": "Добавлен пример из DWDS для Jobangebot (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Jobangebot"
+    }
+  },
+  "DE03780": {
+    "examplesDe": "Im Lauf der Jahre hat das Paar ein perfektes Jobsharing entwickelt.",
+    "_reason": "Добавлен пример из DWDS для Jobsharing (значение 1)"
+  },
+  "DE03781": {
+    "examplesDe": "Selbst in unruhigen Zeiten ist heutzutage ein Jobwechsel nicht mehr tabu.",
+    "_reason": "Добавлен пример из DWDS для Jobwechsel (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Jobwechsel"
+    }
+  },
+  "DE03782": {
+    "examplesDe": "Zehn Jahre zuvor, vor Beginn des Jobwunders, waren es nur 310.000.",
+    "_reason": "Добавлен пример из DWDS для Jobwunder (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Jobwunder"
+    }
+  },
+  "DE03791": {
+    "examplesDe": "Doch muß auch in diesen Fällen der Jugendarbeitsschutz von den Firmen beachtet werden.",
+    "_reason": "Добавлен пример из DWDS для Jugendarbeitsschutz (значение 1)"
+  },
+  "DE03793": {
+    "examplesDe": "Das geht aus dem neuen »Sozialmonitor Jugendarmut« hervor, den die Bundesarbeitsgemeinschaft Katholische Jugendsozialarbeit vorgelegt hat.",
+    "_reason": "Добавлен пример из DWDS для Jugendarmut (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Jugendarmut"
+    }
+  },
+  "DE03808": {
+    "examplesDe": "DDR Kammer der Technik",
+    "_reason": "Добавлен пример из DWDS для Kammer (значение 1)"
+  },
+  "DE03827": {
+    "examplesDe": "Ein weiteres Problem, das Sie am Hals haben, ist das von Kanzler Kohl geplante Deutsche Historische Museum.",
+    "_reason": "Добавлен пример из DWDS для Kanzler (значение 1)"
+  },
+  "DE03842": {
+    "examplesDe": "Im letzten Jahr hatte unsere Wirtschaft nahezu eine volle Kapazitätsauslastung zu verzeichnen.",
+    "_reason": "Добавлен пример из DWDS для Kapazitätsauslastung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kapazitätsauslastung"
+    }
+  },
+  "DE03849": {
+    "examplesDe": "Trotzdem sind diese Städte, was Kapitalakkumulation und Macht betrifft, überwiegend weiß.",
+    "_reason": "Добавлен пример из DWDS для Kapitalakkumulation (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kapitalakkumulation"
+    }
+  },
+  "DE03850": {
+    "examplesDe": "Da die Abgabe rückwirkend erhoben wird, droht auch keine Kapitalflucht.",
+    "_reason": "Добавлен пример из DWDS для Kapitalflucht (значение 1)"
+  },
+  "DE03853": {
+    "examplesDe": "Mit diesem Geld wollte man dem Kaplan ein Auto kaufen.",
+    "_reason": "Добавлен пример из DWDS для Kaplan (значение 1)"
+  },
+  "DE03861": {
+    "examplesDe": "Dazu bringt die Expansion des Unternehmens attraktive Karrieremöglichkeiten mit sich.",
+    "_reason": "Добавлен пример из DWDS для Karrieremöglichkeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Karrieremöglichkeit"
+    }
+  },
+  "DE03862": {
+    "examplesDe": "Die Männer selbst sehen sich dagegen dann als »modern« an, wenn sie gepflegt gekleidet sind, weltoffen, karriereorientiert und sportlich.",
+    "_reason": "Добавлен пример из DWDS для karriereorientiert (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/karriereorientiert"
+    }
+  },
+  "DE03863": {
+    "examplesDe": "Ich empfehle jedem, seine eigene Karriereplanung nie aus den Augen zu verlieren, schließlich ist jeder selbst für sich verantwortlich.",
+    "_reason": "Добавлен пример из DWDS для Karriereplanung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Karriereplanung"
+    }
+  },
+  "DE03864": {
+    "examplesDe": "Mit 22 wurde er eingestellt und erst mit 39 machte er seinen ersten größeren Karrieresprung.",
+    "_reason": "Добавлен пример из DWDS для Karrieresprung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Karrieresprung"
+    }
+  },
+  "DE03885": {
+    "examplesDe": "Um das zu verhindern, wird das Pro‑Kopf‑Einkommen mit Hilfe sogenannter Kaufkraftparitäten umgerechnet.",
+    "_reason": "Добавлен пример из DWDS для Kaufkraftparität (значение 1)"
+  },
+  "DE03889": {
+    "examplesDe": "Er betrat sein Büro nur zur Kernarbeitszeit, beantwortete Fragen mit peinlichem Schweigen.",
+    "_reason": "Добавлен пример из DWDS для Kernarbeitszeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kernarbeitszeit"
+    }
+  },
+  "DE03895": {
+    "examplesDe": "Von 2003 an sollen die Kinderbetreuungskosten zwischen 1000 und 5000 Euro von der Steuer abgesetzt werden können.",
+    "_reason": "Добавлен пример из DWDS для Kinderbetreuungskosten (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kinderbetreuungskosten"
+    }
+  },
+  "DE03901": {
+    "examplesDe": "Auch für das Gebiet der evangelischen Kirchengeschichte fehlt es an größeren Arbeiten.",
+    "_reason": "Добавлен пример из DWDS для Kirchengeschichte (значение 1)"
+  },
+  "DE03902": {
+    "examplesDe": "Anfangs widmete sich A. überwiegend der Oper, später mehr der Kirchenmusik.",
+    "_reason": "Добавлен пример из DWDS для Kirchenmusik (значение 1)"
+  },
+  "DE03903": {
+    "examplesDe": "Erst mit diesem aus Kirchensteuern finanzierten Darlehen wurde der Kauf perfekt.",
+    "_reason": "Добавлен пример из DWDS для Kirchensteuer (значение 1)"
+  },
+  "DE03880": {
+    "examplesDe": "Er hat eine Kassette mit indischer Musik, die hört er manchmal im Auto.",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kassette"
+    },
+    "_reason": "Добавлен пример из DWDS для Kassette (значение 3)"
   }
 }
