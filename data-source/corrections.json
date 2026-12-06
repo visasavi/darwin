@@ -3947,5 +3947,121 @@
   "DE03981": {
     "examplesDe": "Dazu ist es erforderlich, Wahrnehmung, Emotionen und Kognitionen zu integrieren.",
     "_reason": "Добавлен пример из DWDS/внешнего источника для Kognition (значение 1)"
+  },
+  "DE02071": {
+    "examplesDe": "In Deutschland verdienen Frauen durchschnittlich 23 Prozent weniger Geld als Männer.",
+    "_reason": "Добавлен пример из DWDS для Einkommenslücke (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Einkommenslücke"
+    }
+  },
+  "DE02977": {
+    "examplesDe": "Ihr Ziel ist es, in Zusammenarbeit mit Unternehmen einen multikulturellen Führungsnachwuchs auszubilden.",
+    "_reason": "Добавлен пример из DWDS для Führungsnachwuchs (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Führungsnachwuchs"
+    }
+  },
+  "DE04019": {
+    "examplesDe": "Schon heute ist der Trend zur freien Kommerzialisierung von genetischen Tests erkennbar.",
+    "_reason": "Добавлен пример из DWDS для Kommerzialisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kommerzialisierung"
+    }
+  },
+  "DE04028": {
+    "examplesDe": "Mit ihm müssen Sie Veränderung diskutieren, aber ohne Kommunikationskultur ist das Miteinander schwierig.",
+    "_reason": "Добавлен пример из DWDS для Kommunikationskultur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kommunikationskultur"
+    }
+  },
+  "DE04058": {
+    "examplesDe": "Ziel beim Konfliktmanagement ist zunächst, alle Positionen auf den Tisch zu bringen.",
+    "_reason": "Добавлен пример из DWDS для Konfliktmanagement (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Konfliktmanagement"
+    }
+  },
+  "DE04060": {
+    "examplesDe": "Gibt es bei uns wirklich einen solchen Druck zur Konformität?",
+    "_reason": "Добавлен пример из DWDS для Konformität (значение 1)"
+  },
+  "DE04070": {
+    "examplesDe": "Mitten in der Konjunkturkrise hat solch eine Strategie ihren Reiz.",
+    "_reason": "Добавлен пример из DWDS для Konjunkturkrise (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Konjunkturkrise"
+    }
+  },
+  "DE04071": {
+    "examplesDe": "Die Regierung senkte ihre Konjunkturprognose für das laufende Jahr drastisch.",
+    "_reason": "Добавлен пример из DWDS для Konjunkturprognose (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Konjunkturprognose"
+    }
+  },
+  "DE04072": {
+    "examplesDe": "Vier Jahre Wachstum sind schon mehr als normal in einem Konjunkturzyklus.",
+    "_reason": "Добавлен пример из DWDS для Konjunkturzyklus (значение 1)"
+  },
+  "DE04088": {
+    "examplesDe": "Zunächst soll die Kooperationsvereinbarung für ein Jahr gelten, eine Verlängerung gilt aber bei Erfolg als wahrscheinlich.",
+    "_reason": "Добавлен пример из DWDS для Kooperationsvereinbarung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kooperationsvereinbarung"
+    }
+  },
+  "DE04096": {
+    "examplesDe": "Es wird wohl auch nötig sein, vor Ort eine Koordinationsstelle zu schaffen.",
+    "_reason": "Добавлен пример из DWDS для Koordinationsstelle (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Koordinationsstelle"
+    }
+  },
+  "DE04100": {
+    "examplesDe": "Auch der moderne Kopfarbeiter hat Interessen, die vertreten sein wollen.",
+    "_reason": "Добавлен пример из DWDS для Kopfarbeiter (значение 1)"
+  },
+  "DE04106": {
+    "examplesDe": "Das senke die Vielfalt in der Flotte und erhöhe damit die Kosteneffizienz.",
+    "_reason": "Добавлен пример из DWDS для Kosteneffizienz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kosteneffizienz"
+    }
+  },
+  "DE04120": {
+    "examplesDe": "Auch kommt jeden Tag ein junger Krankenpfleger in den Raum.",
+    "_reason": "Добавлен пример из DWDS для Krankenpfleger (значение 1)"
+  },
+  "DE04134": {
+    "examplesDe": "Wegen des nächtlichen Kratzens leidet die ganze Familie unter Schlafdefizit.",
+    "_reason": "Добавлен пример из DWDS для Kratzen (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kratzen"
+    }
+  },
+  "DE04150": {
+    "examplesDe": "Das Vertrauen in die Krisenbewältigung der spanischen Regierung schwindet weiter.",
+    "_reason": "Добавлен пример из DWDS для Krisenbewältigung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Krisenbewältigung"
+    }
+  },
+  "DE04181": {
+    "examplesDe": "Die Kulturwissenschaften stehen auch im internationalen Vergleich bei der Förderung gut da.",
+    "_reason": "Добавлен пример из DWDS для Kulturwissenschaft (значение 1)"
   }
 }
