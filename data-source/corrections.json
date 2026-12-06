@@ -6519,5 +6519,21 @@
       "label": "Wiktionary",
       "url": "https://de.wiktionary.org/wiki/Kollegin"
     }
+  },
+  "DE02756": {
+    "examplesDe": "Beim höchsten Autonomiegrad entscheidet die Filialleitung alleine und ohne Rücksprache mit Chefin oder Chef, nimmt Aufgaben wahr und fällt Entscheidungen.",
+    "_reason": "Добавлен пример из внешнего источника для Filialleitung (значение 1), т.к. в DWDS и Wiktionary нет статьи",
+    "source": {
+      "label": "Pharmazeutische Zeitung",
+      "url": "https://www.pharmazeutische-zeitung.de/was-duerfen-filialleiter-und-was-nicht-146632/"
+    }
+  },
+  "DE03573": {
+    "examplesDe": "Ein Kurzstudium bietet sich für Studieninteressierte an, die stark berufsorientiert sind und daher in möglichst kurzer Zeit eine qualifizierte Hochschulausbildung erwerben wollen.",
+    "_reason": "Добавлен пример из внешнего источника для Hochschulausbildung (значение 1), т.к. в DWDS и Wiktionary нет статьи",
+    "source": {
+      "label": "Bayerisches Zentrum für Hochschuldidaktik",
+      "url": "https://www.bzh.bayern.de/fileadmin/news_import/4-2004-gesamt.pdf"
+    }
   }
 }
