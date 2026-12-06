@@ -5755,5 +5755,57 @@
   "DE07442": {
     "examplesDe": "Das Gesetz tritt mit dem Tage der Verkündigung in Kraft.",
     "_reason": "Добавлен пример из DWDS для Verkündigung (значение 2)"
+  },
+  "DE07524": {
+    "examplesDe": "Vermittlungsagenturen gibt es einige, aus fast jeder Region finden sich Angebote im Internet.",
+    "_reason": "Добавлен пример из DWDS для Vermittlungsagentur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vermittlungsagentur"
+    }
+  },
+  "DE07534": {
+    "examplesDe": "Die Vermögensverteilung bestimmt schließlich den wirtschaftlichen Erfolg eines Landes wesentlich mit.",
+    "_reason": "Добавлен пример из DWDS для Vermögensverteilung (значение 1)"
+  },
+  "DE07568": {
+    "examplesDe": "Die beschränkte Verrechnung von Verlusten gilt nur für juristische, nicht aber für natürliche Personen.",
+    "_reason": "Добавлен пример из DWDS для Verrechnung (значение 1)"
+  },
+  "DE07570": {
+    "examplesDe": "Und ist die frühe Verrentung nun eher gut oder eher schlecht?",
+    "_reason": "Добавлен пример из DWDS для Verrentung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verrentung"
+    }
+  },
+  "DE07584": {
+    "examplesDe": "Im Preis von 20 bis 45 Mark sind bereits die Versandkosten enthalten.",
+    "_reason": "Добавлен пример из DWDS для Versandkosten (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versandkosten"
+    }
+  },
+  "DE07611": {
+    "examplesDe": "Trotzdem bat ich um meine Versetzung in eine andere Abteilung.",
+    "_reason": "Добавлен пример из DWDS для Versetzung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versetzung"
+    }
+  },
+  "DE07626": {
+    "examplesDe": "Aber eine Versicherungspflicht für alle garantiert noch lange nicht, daß alle ausreichend gesichert sind.",
+    "_reason": "Добавлен пример из DWDS для Versicherungspflicht (значение 1)"
+  },
+  "DE07627": {
+    "examplesDe": "Die Versicherungspflichtgrenze bestimmt, wer gesetzlich pflichtversichert ist und wer sich privat versichern darf.",
+    "_reason": "Добавлен пример из DWDS для Versicherungspflichtgrenze (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versicherungspflichtgrenze"
+    }
   }
 }
