@@ -6039,5 +6039,149 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Wissensmanagement"
     }
+  },
+  "DE08272": {
+    "examplesDe": "Doch wir leben in einer Wohlstandsgesellschaft, die emotional verarmt ist.",
+    "_reason": "Добавлен пример из DWDS для Wohlstandsgesellschaft (значение 1)"
+  },
+  "DE08372": {
+    "examplesDe": "Und wenn eines der Kinder krank wird, gerät das gesamte Zeitmanagement außer Lot.",
+    "_reason": "Добавлен пример из DWDS для Zeitmanagement (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zeitmanagement"
+    }
+  },
+  "DE08391": {
+    "examplesDe": "Sein Ziel war die Zentralisierung der mongolischen Macht in einer Hand.",
+    "_reason": "Добавлен пример из DWDS для Zentralisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zentralisierung"
+    }
+  },
+  "DE08392": {
+    "examplesDe": "Der Zentralverband des Deutschen Handwerks (ZDH) sprach sich ebenfalls gegen höhere Schulden aus.",
+    "_reason": "Добавлен пример из DWDS для Zentralverband (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zentralverband"
+    }
+  },
+  "DE08413": {
+    "examplesDe": "Ich würde Ihnen den Rat geben, über Zielvereinbarungen zu reden.",
+    "_reason": "Добавлен пример из DWDS для Zielvereinbarung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zielvereinbarung"
+    }
+  },
+  "DE08414": {
+    "examplesDe": "So gab es unter der Zivilbevölkerung keine große Zahl von Opfern.",
+    "_reason": "Добавлен пример из DWDS для Zivilbevölkerung (значение 1)"
+  },
+  "DE08415": {
+    "examplesDe": "Sie haben auch die Zivilgesellschaft motiviert, diese Werte zu verteidigen.",
+    "_reason": "Добавлен пример из DWDS для Zivilgesellschaft (значение 1)"
+  },
+  "DE08417": {
+    "examplesDe": "Schmidt-Henkel ist es leid, als Zivilstand immer »ledig« eintragen zu müssen.",
+    "_reason": "Добавлен пример из DWDS для Zivilstand (значение 1)"
+  },
+  "DE08452": {
+    "examplesDe": "Es werde allerhöchste Zeit, über die Zukunftsfähigkeit der gesamten Region zu reden.",
+    "_reason": "Добавлен пример из DWDS для Zukunftsfähigkeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zukunftsfähigkeit"
+    }
+  },
+  "DE08519": {
+    "examplesDe": "Bis 2014 soll der Zusatzbeitrag nicht mehr als 16 Euro betragen.",
+    "_reason": "Добавлен пример из DWDS для Zusatzbeitrag (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zusatzbeitrag"
+    }
+  },
+  "DE02227": {
+    "examplesDe": "Für die Aufnahme in den elitären Club haben sie 24500 Dollar hingeblättert.",
+    "_reason": "Добавлен пример из DWDS для elitär (значение 2)"
+  },
+  "DE03544": {
+    "examplesDe": "Nun mussten sie auch zur Übernahme von Verantwortung in hohen Ämtern bereit sein.",
+    "_reason": "Добавлен пример из DWDS для hoch (значение 10)"
+  },
+  "DE03545": {
+    "examplesDe": "Es dreht sich mit hoher Geschwindigkeit in einem magnetischen Feld.",
+    "_reason": "Добавлен пример из DWDS для hoch (значение 11)"
+  },
+  "DE03560": {
+    "examplesDe": "Keinesfalls darf man die höhere Welt des Ideals preisgeben zugunsten einer bescheideneren Wirklichkeit.",
+    "_reason": "Добавлен пример из DWDS для hoch (значение 26)"
+  },
+  "DE03566": {
+    "examplesDe": "zehn hoch sechs",
+    "_reason": "Добавлен пример из DWDS для hoch (значение 32)"
+  },
+  "DE03955": {
+    "examplesDe": "Doch dieses ruhelose Umherziehen ist nicht klassenspezifisch und konstitutiv für den künstlerischen Prozeß.",
+    "_reason": "Добавлен пример из DWDS для klassenspezifisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/klassenspezifisch"
+    }
+  },
+  "DE03983": {
+    "examplesDe": "Dieses Lernen, an dem die Person aktiv beteiligt ist, führt zum Aufbau einer kognitiven Struktur.",
+    "_reason": "Добавлен пример из DWDS для kognitiv (значение 1)"
+  },
+  "DE08523": {
+    "examplesDe": "Und natürlich muss er sich auch beruflich relevante Zusatzqualifikationen aneignen.",
+    "_reason": "Добавлен пример из DWDS для Zusatzqualifikation (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zusatzqualifikation"
+    }
+  },
+  "DE08529": {
+    "examplesDe": "Die Kompetenz zieht daher grundsätzlich die Zuständigkeit nach sich, nicht umgekehrt.",
+    "_reason": "Добавлен пример из DWDS для Zuständigkeit (значение 1)"
+  },
+  "DE08530": {
+    "examplesDe": "Es läge im Ermessen jeder Regierung, Probleme für sich im Rahmen ihrer eigenen Zuständigkeit zu behandeln.",
+    "_reason": "Добавлен пример из DWDS для Zuständigkeit (значение 2)"
+  },
+  "DE08538": {
+    "examplesDe": "Oberkreisdirektor Heribert Rohr plädiert für einen Zuzugsstopp für Aussiedler und für ein Einwanderungsgesetz mit jährlich festgelegten Zuwandererquoten, je nach Lage des Arbeitsmarkts.",
+    "_reason": "Добавлен пример из DWDS для Zuwandererquote (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zuwandererquote"
+    }
+  },
+  "DE08543": {
+    "examplesDe": "Er sieht eine jährlich neu festzusetzende Zuwanderungsquote für ausländische Fachkräfte vor.",
+    "_reason": "Добавлен пример из DWDS для Zuwanderungsquote (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zuwanderungsquote"
+    }
+  },
+  "DE08585": {
+    "examplesDe": "Ich bin in der achten Klasse wirklich um ein Haar sitzen geblieben, dreimal eine Fünf, einmal eine Vier minus im Zwischenzeugnis, ich schwöre es.",
+    "_reason": "Добавлен пример из DWDS для Zwischenzeugnis (значение 1)"
+  },
+  "DE08586": {
+    "examplesDe": "Und sofern es sich anbietet, machen Sie ein qualifiziertes Zwischenzeugnis geltend.",
+    "_reason": "Добавлен пример из DWDS для Zwischenzeugnis (значение 2)"
+  },
+  "DE08605": {
+    "examplesDe": "Nach amtlicher Zählung befinden sich damit nur noch 1.449 Personen in Haft.",
+    "_reason": "Добавлен пример из DWDS для Zählung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Zählung"
+    }
   }
 }
