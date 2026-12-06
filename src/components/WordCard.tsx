@@ -3,11 +3,12 @@
 // широких экранах (раздел «Дашборд», ITERATIONS.md итерация 3) — больше
 // видно за один экран, без лишней прокрутки.
 //
-// Одна карточка = одно слово (лемма), а не одна строка таблицы: если у слова
-// несколько значений, все они показываются внутри одной карточки, пронумерованные
-// как в исходном словаре (1, 1a, 2, 3aα…) — запрос пользователя, итерация 5,
-// см. ITERATIONS.md. Homonym (I/II) — это разные слова, для них отдельные карточки
-// (группировка — см. src/lib/groupEntries.ts).
+// Одна карточка = одно слово (лемма), а не одна строка таблицы (итерация 5) —
+// см. src/lib/groupEntries.ts. Значения внутри карточки дополнительно
+// укрупнены и пронумерованы простыми числами без букв (итерация 6,
+// см. ITERATIONS.md и src/lib/groupMeanings.ts): слово, транскрипция и
+// грамматика показываются один раз на укрупнённое значение, а не на каждое
+// мелкое под-значение DWDS.
 
 import { AudioButton } from "@/components/AudioButton";
 import { CollocationGraph } from "@/components/CollocationGraph";
@@ -20,6 +21,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { TranslationRow } from "@/components/TranslationRow";
 import { WordParts } from "@/components/WordParts";
 import type { LemmaGroup } from "@/lib/groupEntries";
+import { groupMeanings } from "@/lib/groupMeanings";
 import { useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 import type { WordEntry } from "@/types";
@@ -64,23 +66,106 @@ function GrammarLine({ entry }: { entry: WordEntry }) {
     );
   }
   if (bits.length === 0) return null;
-  return <div className="pl-10 text-xs text-muted-foreground">{bits.join(" · ")}</div>;
+  return <div className="text-xs text-muted-foreground">{bits.join(" · ")}</div>;
 }
 
-// Одно значение слова (одна строка исходной таблицы) — со своим переводом,
-// описанием, примерами и коллокациями, т.к. всё это у разных значений своё.
-function MeaningBlock({
-  entry,
+function uniqueNonEmpty(values: (string | undefined)[]): string[] {
+  const seen = new Set<string>();
+  const result: string[] = [];
+  for (const v of values) {
+    if (!v || seen.has(v)) continue;
+    seen.add(v);
+    result.push(v);
+  }
+  return result;
+}
+
+// Один под-пункт значения (бывший Bed.-Nr. вроде "3aα") — своя часть речи
+// (если отличается), своё описание и свой перевод RU/AM, т.к. это иногда
+// действительно разные нюансы. Форма слова повторяется только если отличается
+// от основной (см. случай abbauen → abgebaut, причастие-прилагательное).
+function SenseItem({
+  sense,
+  primaryWord,
+  showRu,
+  showAm,
+}: {
+  sense: WordEntry;
+  primaryWord: string;
+  showRu: boolean;
+  showAm: boolean;
+}) {
+  const { t } = useI18n();
+  const POS_LABEL: Record<string, string> = {
+    noun: t("posNoun"),
+    verb: t("posVerb"),
+    adj: t("posAdj"),
+    adv: t("posAdv"),
+    other: "",
+  };
+  const altWord = sense.de.word !== primaryWord;
+
+  return (
+    <li className="space-y-0.5">
+      <div className="text-sm">
+        {altWord && (
+          <span className="mr-1.5 font-medium">
+            <WordParts parts={sense.de.parts ?? [{ text: sense.de.word, kind: "root" }]} />
+            {sense.pos !== "other" && (
+              <span className="ml-1 text-xs font-normal text-muted-foreground">
+                ({POS_LABEL[sense.pos]})
+              </span>
+            )}
+            {" — "}
+          </span>
+        )}
+        {sense.description}
+        {sense.note && <span className="text-muted-foreground"> — {sense.note}</span>}
+      </div>
+      {(showRu && sense.ru.word) || (showAm && sense.am.word) ? (
+        <div className="flex flex-wrap gap-x-3 gap-y-0.5 pl-3 text-sm text-muted-foreground">
+          {showRu && sense.ru.word && (
+            <span className="flex items-center gap-1">
+              RU: {sense.ru.word}
+              <AudioButton entry={sense} lang="ru" />
+            </span>
+          )}
+          {showAm && sense.am.word && (
+            <span className="flex items-center gap-1">
+              AM:{" "}
+              {sense.am.needsReview ? (
+                <Tooltip>
+                  <TooltipTrigger render={<span className="cursor-help underline decoration-dotted" />}>
+                    {sense.am.word}
+                  </TooltipTrigger>
+                  <TooltipContent>{t("needsReviewTooltip")}</TooltipContent>
+                </Tooltip>
+              ) : (
+                sense.am.word
+              )}
+              <AudioButton entry={sense} lang="am" />
+            </span>
+          )}
+        </div>
+      ) : null}
+    </li>
+  );
+}
+
+function MeaningGroupBlock({
+  group,
   anchors,
   numberLabel,
 }: {
-  entry: WordEntry;
+  group: ReturnType<typeof groupMeanings>[number];
   anchors: boolean;
-  numberLabel?: string; // "1a", "3aα" и т.д. — показывается, только если значений больше одного
+  numberLabel?: string; // "1", "2"… — показывается, только если значений больше одного
 }) {
   const { t } = useI18n();
   const { showRu, showAm } = useSettings();
+  const { senses, examples, collocations } = group;
 
+  const primary = senses.find((s) => s.de.word === senses[0].lemma) ?? senses[0];
   const POS_LABEL: Record<string, string> = {
     noun: t("posNoun"),
     verb: t("posVerb"),
@@ -89,12 +174,16 @@ function MeaningBlock({
     other: "",
   };
 
-  const extraNotes = [entry.synonyms, entry.antonyms, entry.wordFormation].filter(Boolean);
-  const hasExtra = extraNotes.length > 0 || (entry.tags && entry.tags.length > 0);
-  const showRuRow = showRu && entry.ru.word;
-  const showAmRow = showAm && entry.am.word;
+  const extraNotes = uniqueNonEmpty([
+    ...senses.map((s) => s.synonyms),
+    ...senses.map((s) => s.antonyms),
+    ...senses.map((s) => s.wordFormation),
+  ]);
+  const tags = uniqueNonEmpty(senses.flatMap((s) => s.tags ?? []));
+  const hasExtra = extraNotes.length > 0 || tags.length > 0;
 
   const id = (key: keyof typeof SECTION_IDS) => (anchors ? SECTION_IDS[key] : undefined);
+  const source = senses.find((s) => s.source)?.source;
 
   return (
     <div className="space-y-4 lg:grid lg:grid-cols-2 lg:gap-x-8 lg:gap-y-0 lg:space-y-0">
@@ -103,22 +192,22 @@ function MeaningBlock({
           <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-muted text-xs font-medium">
             {numberLabel}
           </span>
-          {entry.pos !== "other" && (
-            <span className="text-sm text-muted-foreground">{POS_LABEL[entry.pos]}</span>
+          {primary.pos !== "other" && (
+            <span className="text-sm text-muted-foreground">{POS_LABEL[primary.pos]}</span>
           )}
-          <LevelBadge level={entry.level} />
+          <LevelBadge level={primary.level} />
         </div>
       )}
 
       {/* Левая колонка: переводы + описание + доп. сведения */}
       <div className="space-y-4">
-        <div id={id("translations")} className="space-y-3">
+        <div id={id("translations")} className="space-y-2">
           {!numberLabel && (
             <div className="flex items-center gap-2">
-              {entry.pos !== "other" && (
-                <span className="text-sm text-muted-foreground">{POS_LABEL[entry.pos]}</span>
+              {primary.pos !== "other" && (
+                <span className="text-sm text-muted-foreground">{POS_LABEL[primary.pos]}</span>
               )}
-              <LevelBadge level={entry.level} />
+              <LevelBadge level={primary.level} />
             </div>
           )}
           <div className="text-xs font-medium tracking-wide text-muted-foreground">
@@ -127,50 +216,21 @@ function MeaningBlock({
 
           <TranslationRow
             lang="DE"
-            word={<WordParts parts={entry.de.parts ?? [{ text: entry.de.word, kind: "root" }]} />}
-            transcription={entry.de.transcription}
-            audio={<AudioButton entry={entry} lang="de" />}
+            word={<WordParts parts={primary.de.parts ?? [{ text: primary.de.word, kind: "root" }]} />}
+            transcription={primary.de.transcription}
+            audio={<AudioButton entry={primary} lang="de" />}
             extra={
               <>
-                {entry.de.pluralParts && (
+                {primary.de.pluralParts && (
                   <div>
-                    {t("pluralLabel")} <WordParts parts={entry.de.pluralParts} />
+                    {t("pluralLabel")} <WordParts parts={primary.de.pluralParts} />
                   </div>
                 )}
-                {entry.de.pluralNote && <div>{entry.de.pluralNote}</div>}
+                {primary.de.pluralNote && <div>{primary.de.pluralNote}</div>}
+                <GrammarLine entry={primary} />
               </>
             }
           />
-          <GrammarLine entry={entry} />
-
-          {showRuRow && (
-            <TranslationRow
-              lang="RU"
-              word={entry.ru.word}
-              audio={<AudioButton entry={entry} lang="ru" />}
-            />
-          )}
-
-          {showAmRow && (
-            <TranslationRow
-              lang="AM"
-              word={
-                entry.am.needsReview ? (
-                  <Tooltip>
-                    <TooltipTrigger
-                      render={<span className="cursor-help underline decoration-dotted" />}
-                    >
-                      {entry.am.word}
-                    </TooltipTrigger>
-                    <TooltipContent>{t("needsReviewTooltip")}</TooltipContent>
-                  </Tooltip>
-                ) : (
-                  entry.am.word
-                )
-              }
-              audio={<AudioButton entry={entry} lang="am" />}
-            />
-          )}
         </div>
 
         <Separator />
@@ -179,8 +239,17 @@ function MeaningBlock({
           <div className="text-xs font-medium tracking-wide text-muted-foreground">
             {t("sectionDescription")}
           </div>
-          <p className="text-sm">{entry.description}</p>
-          {entry.note && <p className="text-sm text-muted-foreground">{entry.note}</p>}
+          <ul className="space-y-2">
+            {senses.map((sense) => (
+              <SenseItem
+                key={sense.id}
+                sense={sense}
+                primaryWord={primary.de.word}
+                showRu={showRu}
+                showAm={showAm}
+              />
+            ))}
+          </ul>
         </div>
 
         {hasExtra && (
@@ -190,12 +259,10 @@ function MeaningBlock({
               <div className="text-xs font-medium tracking-wide text-muted-foreground">
                 {t("sectionExtra")}
               </div>
-              {entry.synonyms && <div>{t("synonymsLabel")} {entry.synonyms}</div>}
-              {entry.antonyms && <div>{t("antonymsLabel")} {entry.antonyms}</div>}
-              {entry.wordFormation && <div>{t("wordFormationLabel")} {entry.wordFormation}</div>}
-              {entry.tags && entry.tags.length > 0 && (
-                <div>{t("topicLabel")} {entry.tags.join(", ")}</div>
-              )}
+              {extraNotes.map((note) => (
+                <div key={note}>{note}</div>
+              ))}
+              {tags.length > 0 && <div>{t("topicLabel")} {tags.join(", ")}</div>}
             </div>
           </>
         )}
@@ -203,24 +270,24 @@ function MeaningBlock({
 
       {/* Правая колонка: примеры + коллокации */}
       <div className="mt-4 space-y-4 lg:mt-0 lg:border-l lg:pl-8">
-        {entry.examplesDe.length > 0 && (
+        {examples.length > 0 && (
           <div id={id("examples")} className="space-y-1">
             <div className="text-xs font-medium tracking-wide text-muted-foreground">
               {t("sectionExamples")}
             </div>
-            <ExampleList examples={entry.examplesDe} />
-            <SourceNote source={entry.source} />
+            <ExampleList examples={examples} />
+            <SourceNote source={source} />
           </div>
         )}
 
-        {entry.examplesDe.length > 0 && entry.collocations.length > 0 && <Separator />}
+        {examples.length > 0 && collocations.length > 0 && <Separator />}
 
-        {entry.collocations.length > 0 && (
+        {collocations.length > 0 && (
           <div id={id("collocations")} className="space-y-2">
             <div className="text-xs font-medium tracking-wide text-muted-foreground">
               {t("sectionCollocations")}
             </div>
-            <CollocationGraph word={entry.lemma} collocations={entry.collocations} />
+            <CollocationGraph word={primary.lemma} collocations={collocations} />
           </div>
         )}
       </div>
@@ -231,7 +298,8 @@ function MeaningBlock({
 export function WordCard({ group, anchors = false }: { group: LemmaGroup; anchors?: boolean }) {
   const { meanings, lemma } = group;
   const headerEntry = meanings.find((m) => m.de.word === lemma) ?? meanings[0];
-  const multiple = meanings.length > 1;
+  const groups = groupMeanings(meanings);
+  const multiple = groups.length > 1;
 
   return (
     <Card>
@@ -242,14 +310,10 @@ export function WordCard({ group, anchors = false }: { group: LemmaGroup; anchor
 
         <Separator />
 
-        {meanings.map((entry, i) => (
-          <div key={entry.id}>
+        {groups.map((g, i) => (
+          <div key={g.number}>
             {i > 0 && <Separator className="my-4" />}
-            <MeaningBlock
-              entry={entry}
-              anchors={anchors && i === 0}
-              numberLabel={multiple ? (entry.meaningNumber ?? String(i + 1)) : undefined}
-            />
+            <MeaningGroupBlock group={g} anchors={anchors && i === 0} numberLabel={multiple ? g.number : undefined} />
           </div>
         ))}
 
