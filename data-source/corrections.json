@@ -6479,5 +6479,45 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Überzeit"
     }
+  },
+  "DE00218": {
+    "examplesDe": "Die Aktivierung der Bevölkerung gegen rechte, nationalistische und fremdenfeindliche Bewegungen ist wichtig.",
+    "_reason": "Добавлен пример из Wiktionary для Aktivierung (значение 1), т.к. в DWDS нет статьи",
+    "source": {
+      "label": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Aktivierung"
+    }
+  },
+  "DE00375": {
+    "examplesDe": "Er ist nicht gerade anpassungsfähig, eher so ein Sturkopf.",
+    "_reason": "Добавлен пример из Wiktionary для anpassungsfähig (значение 1), т.к. в DWDS нет статьи",
+    "source": {
+      "label": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/anpassungsfähig"
+    }
+  },
+  "DE03529": {
+    "examplesDe": "Hinter ihr verrichtete ein mürrischer Kellner Hilfsarbeiten.",
+    "_reason": "Добавлен пример из Wiktionary для Hilfsarbeit (значение 1), т.к. в DWDS нет статьи",
+    "source": {
+      "label": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hilfsarbeit"
+    }
+  },
+  "DE03572": {
+    "examplesDe": "Angesichts von Hunderten unterschiedlicher Krawatten sei er immer besonders ratlos, sagt der Hochschulabsolvent.",
+    "_reason": "Добавлен пример из Wiktionary для Hochschulabsolvent (значение 1), т.к. в DWDS нет статьи",
+    "source": {
+      "label": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Hochschulabsolvent"
+    }
+  },
+  "DE03995": {
+    "examplesDe": "Der Finanzbeamte bearbeitet in dieser Woche ausnahmsweise die Akten seiner beurlaubten Kollegin.",
+    "_reason": "Добавлен пример из Wiktionary для Kollegin (значение 1), т.к. в DWDS нет статьи",
+    "source": {
+      "label": "Wiktionary",
+      "url": "https://de.wiktionary.org/wiki/Kollegin"
+    }
   }
 }
