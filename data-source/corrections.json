@@ -4963,5 +4963,97 @@
   "DE05841": {
     "examplesDe": "Jedoch können Rechtsvorschriften auch die Verwendung von Mitteln aus anderen Fonds zulassen.",
     "_reason": "Добавлен пример из DWDS для Rechtsvorschrift (значение 1)"
+  },
+  "DE05842": {
+    "examplesDe": "Es gibt zwar in Artikel 2 das grundgesetzlich garantierte Recht auf Leben, aber worin Leben besteht, obliegt der Interpretation durch die Rechtswissenschaft.",
+    "_reason": "Добавлен пример из DWDS для Rechtswissenschaft (значение 1)"
+  },
+  "DE05858": {
+    "examplesDe": "Der Reformbedarf ist enorm bei den autoritären Zügen dieses Systems.",
+    "_reason": "Добавлен пример из DWDS для Reformbedarf (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Reformbedarf"
+    }
+  },
+  "DE05861": {
+    "examplesDe": "Wenn nicht schnellstens Unterstützung komme, stehe seine gesamte Reformpolitik der Perestroika vor dem Scheitern.",
+    "_reason": "Добавлен пример из DWDS для Reformpolitik (значение 1)"
+  },
+  "DE05868": {
+    "examplesDe": "Dazu hat vor allem die Verlängerung der Regelarbeitszeit in vielen Branchen beigetragen.",
+    "_reason": "Добавлен пример из DWDS для Regelarbeitszeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Regelarbeitszeit"
+    }
+  },
+  "DE05876": {
+    "examplesDe": "Derzeit liegt der volle Regelsatz bei 359 Euro im Monat.",
+    "_reason": "Добавлен пример из DWDS для Regelsatz (значение 1)"
+  },
+  "DE05877": {
+    "examplesDe": "Wie lange ein Student insgesamt Bafög beziehen kann, hängt von der Regelstudienzeit seines Fachs ab.",
+    "_reason": "Добавлен пример из DWDS для Regelstudienzeit (значение 1)"
+  },
+  "DE05881": {
+    "examplesDe": "Zudem erinnerte der Minister an die Regelungskompetenz des Bundes in diesem Bereich.",
+    "_reason": "Добавлен пример из DWDS для Regelungskompetenz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Regelungskompetenz"
+    }
+  },
+  "DE05883": {
+    "examplesDe": "Nach zwanzig Jahren war eine Regeneration auf allen Gebieten erforderlich.",
+    "_reason": "Добавлен пример из DWDS для Regeneration (значение 1)"
+  },
+  "DE05884": {
+    "examplesDe": "Bei höheren Tieren funktioniert die Regeneration nur noch in eine Richtung.",
+    "_reason": "Добавлен пример из DWDS для Regeneration (значение 2)"
+  },
+  "DE05892": {
+    "examplesDe": "In einer Erklärung sprach der Regierungsrat von einem »großen Verlust für das irakische Volk«.",
+    "_reason": "Добавлен пример из DWDS для Regierungsrat (значение 1)"
+  },
+  "DE05902": {
+    "examplesDe": "Ein Dorn im Auge ist der Kommission vor allem die hierzulande praktizierte Form der Regionalförderung.",
+    "_reason": "Добавлен пример из DWDS для Regionalförderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Regionalförderung"
+    }
+  },
+  "DE05903": {
+    "examplesDe": "Nach nur einem Jahr in der Zweiten Liga muss Essen zurück in die Regionalliga.",
+    "_reason": "Добавлен пример из DWDS для Regionalliga (значение 1)"
+  },
+  "DE05905": {
+    "examplesDe": "Denn eine wirksame Regionalpolitik ist integraler Teil der Arbeit der Gemeinschaft.",
+    "_reason": "Добавлен пример из DWDS для Regionalpolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Regionalpolitik"
+    }
+  },
+  "DE05922": {
+    "examplesDe": "Diese Aufzeichnung kam also am gleichen Tage vom Reichskanzler an das Auswärtige Amt zurück.",
+    "_reason": "Добавлен пример из DWDS для Reichskanzler (значение 1)"
+  },
+  "DE05929": {
+    "examplesDe": "Die geplante Reintegration des Wolfes in deutschen Wäldern löst derzeit heftige Diskussionen aus.",
+    "_reason": "Добавлен пример из DWDS для Reintegration (значение 1)"
+  },
+  "DE05941": {
+    "examplesDe": "Das ist ein unerschöpfliches Reservoir für die Rekrutierung von Terroristen.",
+    "_reason": "Добавлен пример из DWDS для Rekrutierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rekrutierung"
+    }
+  },
+  "DE05952": {
+    "examplesDe": "Dem Religionsunterricht geht es weit besser als den großen Kirchen.",
+    "_reason": "Добавлен пример из DWDS для Religionsunterricht (значение 1)"
   }
 }
