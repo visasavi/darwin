@@ -110,7 +110,11 @@ export interface WordEntry {
   wordFormation?: string; // Wortbildung, напр. "ab + Berufung"
   tags?: string[];
   slug: string;
-  source?: string; // Quelle — откуда взят пример ("DWDS: dwds.de/wb/abbauen" или пояснение, что статьи нет)
+  // Откуда взят пример: для большинства строк — колонка Quelle ("DWDS: dwds.de/wb/abbauen"),
+  // для примеров, добавленных вручную из открытых источников (итерация 4, см. ITERATIONS.md) —
+  // конкретная статья/страница с полным названием и ссылкой. Без url — значит статьи/ссылки нет
+  // (например, "нет статьи-толкования в DWDS (только корпус)"), показываем label как текст.
+  source?: { label: string; url?: string };
 }
 
 export interface WordsData {

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:38:15.680Z",
+  "generatedAt": "2026-12-06T13:20:10.477Z",
   "sourceFile": "data-source/words.xlsx",
   "count": 100,
   "entries": [
@@ -66,7 +66,10 @@
         "экономика"
       ],
       "slug": "abbauen-1a",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00002",
@@ -127,7 +130,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-1b",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00003",
@@ -194,7 +200,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-2",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00004",
@@ -262,7 +271,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-2x",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00005",
@@ -313,7 +325,10 @@
       "collocations": [],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-3",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00006",
@@ -362,7 +377,10 @@
       "collocations": [],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-3a",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00007",
@@ -418,7 +436,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-3a-2",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00008",
@@ -474,7 +495,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-3a-3",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00009",
@@ -545,7 +569,10 @@
         "экономика"
       ],
       "slug": "abbauen-3a-4",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00010",
@@ -619,7 +646,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
       "slug": "abbauen-3b",
-      "source": "DWDS: dwds.de/wb/abbauen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abbauen",
+        "url": "https://dwds.de/wb/abbauen"
+      }
     },
     {
       "id": "DE00011",
@@ -680,7 +710,10 @@
         "труд"
       ],
       "slug": "abberufen-1",
-      "source": "DWDS: dwds.de/wb/abberufen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abberufen",
+        "url": "https://dwds.de/wb/abberufen"
+      }
     },
     {
       "id": "DE00012",
@@ -743,7 +776,10 @@
         "труд"
       ],
       "slug": "abberufen-1x",
-      "source": "DWDS: dwds.de/wb/abberufen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abberufen",
+        "url": "https://dwds.de/wb/abberufen"
+      }
     },
     {
       "id": "DE00013",
@@ -819,7 +855,10 @@
         "труд"
       ],
       "slug": "abberufung-1",
-      "source": "DWDS: dwds.de/wb/Abberufung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abberufung",
+        "url": "https://dwds.de/wb/Abberufung"
+      }
     },
     {
       "id": "DE00014",
@@ -894,7 +933,10 @@
         "труд"
       ],
       "slug": "abberufung-1x",
-      "source": "DWDS: dwds.de/wb/Abberufung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abberufung",
+        "url": "https://dwds.de/wb/Abberufung"
+      }
     },
     {
       "id": "DE00015",
@@ -972,7 +1014,10 @@
         "образование"
       ],
       "slug": "abbildung-1",
-      "source": "DWDS: dwds.de/wb/Abbildung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abbildung",
+        "url": "https://dwds.de/wb/Abbildung"
+      }
     },
     {
       "id": "DE00016",
@@ -1056,7 +1101,10 @@
         "образование"
       ],
       "slug": "abbildung-1x",
-      "source": "DWDS: dwds.de/wb/Abbildung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abbildung",
+        "url": "https://dwds.de/wb/Abbildung"
+      }
     },
     {
       "id": "DE00017",
@@ -1143,7 +1191,10 @@
         "образование"
       ],
       "slug": "abbildung-2",
-      "source": "DWDS: dwds.de/wb/Abbildung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abbildung",
+        "url": "https://dwds.de/wb/Abbildung"
+      }
     },
     {
       "id": "DE00018",
@@ -1223,7 +1274,10 @@
         "образование"
       ],
       "slug": "abbildung-3",
-      "source": "DWDS: dwds.de/wb/Abbildung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abbildung",
+        "url": "https://dwds.de/wb/Abbildung"
+      }
     },
     {
       "id": "DE00019",
@@ -1275,14 +1329,22 @@
         "needsReview": false
       },
       "description": "Arbeit, die in den Abendstunden verrichtet wird",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Abendarbeit ist die Arbeit zwischen 20 und 23 Uhr.",
+          "lang": "de"
+        }
+      ],
       "collocations": [],
       "wordFormation": "Abend + Arbeit",
       "tags": [
         "труд"
       ],
       "slug": "abendarbeit-1",
-      "source": "нет статьи-толкования в DWDS (только корпус)"
+      "source": {
+        "label": "Baunex Wissen: Abendarbeit – Definition",
+        "url": "https://baunex.ch/wissen/lexikon/abendarbeit"
+      }
     },
     {
       "id": "DE00020",
@@ -1330,7 +1392,10 @@
         "право"
       ],
       "slug": "abfinden-1",
-      "source": "DWDS: dwds.de/wb/abfinden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abfinden",
+        "url": "https://dwds.de/wb/abfinden"
+      }
     },
     {
       "id": "DE00021",
@@ -1391,7 +1456,10 @@
         "право"
       ],
       "slug": "abfinden-1a",
-      "source": "DWDS: dwds.de/wb/abfinden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abfinden",
+        "url": "https://dwds.de/wb/abfinden"
+      }
     },
     {
       "id": "DE00022",
@@ -1453,7 +1521,10 @@
         "труд"
       ],
       "slug": "abfinden-1ax",
-      "source": "DWDS: dwds.de/wb/abfinden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abfinden",
+        "url": "https://dwds.de/wb/abfinden"
+      }
     },
     {
       "id": "DE00023",
@@ -1516,7 +1587,10 @@
         }
       ],
       "slug": "abfinden-1b",
-      "source": "DWDS: dwds.de/wb/abfinden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abfinden",
+        "url": "https://dwds.de/wb/abfinden"
+      }
     },
     {
       "id": "DE00024",
@@ -1582,7 +1656,10 @@
         }
       ],
       "slug": "abfinden-2",
-      "source": "DWDS: dwds.de/wb/abfinden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abfinden",
+        "url": "https://dwds.de/wb/abfinden"
+      }
     },
     {
       "id": "DE00025",
@@ -1655,7 +1732,10 @@
         "право"
       ],
       "slug": "abfindung-1",
-      "source": "DWDS: dwds.de/wb/Abfindung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abfindung",
+        "url": "https://dwds.de/wb/Abfindung"
+      }
     },
     {
       "id": "DE00026",
@@ -1738,7 +1818,10 @@
       "synonyms": "Synonym zu Abfertigung",
       "wordFormation": "ab + Findung",
       "slug": "abfindung-1a",
-      "source": "DWDS: dwds.de/wb/Abfindung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abfindung",
+        "url": "https://dwds.de/wb/Abfindung"
+      }
     },
     {
       "id": "DE00027",
@@ -1823,7 +1906,10 @@
         "право"
       ],
       "slug": "abfindung-1b",
-      "source": "DWDS: dwds.de/wb/Abfindung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abfindung",
+        "url": "https://dwds.de/wb/Abfindung"
+      }
     },
     {
       "id": "DE00028",
@@ -1896,7 +1982,10 @@
       "collocations": [],
       "wordFormation": "Abfindung + Zahlung",
       "slug": "abfindungszahlung-1",
-      "source": "DWDS: dwds.de/wb/Abfindungszahlung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abfindungszahlung",
+        "url": "https://dwds.de/wb/Abfindungszahlung"
+      }
     },
     {
       "id": "DE00029",
@@ -1981,7 +2070,10 @@
         "труд"
       ],
       "slug": "abgabe-1",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00030",
@@ -2066,7 +2158,10 @@
         "общество"
       ],
       "slug": "abgabe-1x",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00031",
@@ -2143,7 +2238,10 @@
         "право"
       ],
       "slug": "abgabe-2",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00032",
@@ -2222,7 +2320,10 @@
       "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
       "wordFormation": "ab + Gabe",
       "slug": "abgabe-3",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00033",
@@ -2309,7 +2410,10 @@
         "политика"
       ],
       "slug": "abgabe-4",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00034",
@@ -2383,7 +2487,10 @@
       "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
       "wordFormation": "ab + Gabe",
       "slug": "abgabe-5",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00035",
@@ -2463,7 +2570,10 @@
       "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
       "wordFormation": "ab + Gabe",
       "slug": "abgabe-6",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00036",
@@ -2536,7 +2646,10 @@
       "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
       "wordFormation": "ab + Gabe",
       "slug": "abgabe-7",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00037",
@@ -2609,7 +2722,10 @@
       "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
       "wordFormation": "ab + Gabe",
       "slug": "abgabe-8",
-      "source": "DWDS: dwds.de/wb/Abgabe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabe",
+        "url": "https://dwds.de/wb/Abgabe"
+      }
     },
     {
       "id": "DE00038",
@@ -2693,7 +2809,10 @@
         "охрана труда"
       ],
       "slug": "abgabenlast-1",
-      "source": "DWDS: dwds.de/wb/Abgabenlast"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabenlast",
+        "url": "https://dwds.de/wb/Abgabenlast"
+      }
     },
     {
       "id": "DE00039",
@@ -2745,7 +2864,10 @@
         "право"
       ],
       "slug": "abgabenpflichtig-1",
-      "source": "DWDS: dwds.de/wb/abgabenpflichtig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abgabenpflichtig",
+        "url": "https://dwds.de/wb/abgabenpflichtig"
+      }
     },
     {
       "id": "DE00040",
@@ -2797,11 +2919,19 @@
         "needsReview": false
       },
       "description": "Anteil der Steuern und Sozialabgaben am Bruttoinlandsprodukt",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Wusstest du, dass die Abgabenquote in Deutschland im Jahr 2023 bei rund 40% lag?",
+          "lang": "de"
+        }
+      ],
       "collocations": [],
       "wordFormation": "Abgabe + Quote",
       "slug": "abgabenquote-1",
-      "source": "нет статьи-толкования в DWDS (только корпус)"
+      "source": {
+        "label": "Wirtschaftspuls Bayern: Abgabenquote – Berechnung und volkswirtschaftliche Bedeutung",
+        "url": "https://www.wirtschaftspuls-bayern.de/abgabenquote-berechnung-und-volkswirtschaftliche-bedeutung/"
+      }
     },
     {
       "id": "DE00041",
@@ -2880,7 +3010,10 @@
       "synonyms": "siehe auch Deadline, Einreichungsfrist",
       "wordFormation": "Abgabe + Termin",
       "slug": "abgabetermin-1",
-      "source": "DWDS: dwds.de/wb/Abgabetermin"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abgabetermin",
+        "url": "https://dwds.de/wb/Abgabetermin"
+      }
     },
     {
       "id": "DE00042",
@@ -2938,7 +3071,10 @@
         }
       ],
       "slug": "abgelten-1",
-      "source": "DWDS: dwds.de/wb/abgelten"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abgelten",
+        "url": "https://dwds.de/wb/abgelten"
+      }
     },
     {
       "id": "DE00043",
@@ -3005,7 +3141,10 @@
       ],
       "wordFormation": "ab + Hilfe",
       "slug": "abhilfe-1",
-      "source": "DWDS: dwds.de/wb/Abhilfe"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhilfe",
+        "url": "https://dwds.de/wb/Abhilfe"
+      }
     },
     {
       "id": "DE00044",
@@ -3070,7 +3209,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-1",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00045",
@@ -3123,7 +3265,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-1a",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00046",
@@ -3187,7 +3332,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-1b",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00047",
@@ -3246,7 +3394,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-1c",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00048",
@@ -3306,7 +3457,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-2",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00049",
@@ -3360,7 +3514,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-2a",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00050",
@@ -3421,7 +3578,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-2b",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00051",
@@ -3492,7 +3652,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von ¹abhängen",
       "slug": "abhangig-2c",
-      "source": "DWDS: dwds.de/wb/abhängig"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abhängig",
+        "url": "https://dwds.de/wb/abhängig"
+      }
     },
     {
       "id": "DE00052",
@@ -3572,7 +3735,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-1",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00053",
@@ -3659,7 +3825,10 @@
         "управление"
       ],
       "slug": "abhangigkeit-1a",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00054",
@@ -3739,7 +3908,10 @@
       ],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-1b",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00055",
@@ -3812,7 +3984,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-2",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00056",
@@ -3886,7 +4061,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-2a",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00057",
@@ -3961,7 +4139,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-2b",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00058",
@@ -4035,7 +4216,10 @@
       "collocations": [],
       "synonyms": "entsprechend der Bedeutung von abhängig",
       "slug": "abhangigkeit-3",
-      "source": "DWDS: dwds.de/wb/Abhängigkeit"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abhängigkeit",
+        "url": "https://dwds.de/wb/Abhängigkeit"
+      }
     },
     {
       "id": "DE00059",
@@ -4115,7 +4299,10 @@
         "право"
       ],
       "slug": "abkommen-1",
-      "source": "DWDS: dwds.de/wb/Abkommen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abkommen",
+        "url": "https://dwds.de/wb/Abkommen"
+      }
     },
     {
       "id": "DE00060",
@@ -4175,7 +4362,10 @@
         }
       ],
       "slug": "abkommen-2",
-      "source": "DWDS: dwds.de/wb/Abkommen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abkommen",
+        "url": "https://dwds.de/wb/Abkommen"
+      }
     },
     {
       "id": "DE00061",
@@ -4227,14 +4417,22 @@
         "needsReview": false
       },
       "description": "zeitliche und räumliche Gestaltung und Regelung der Arbeitsprozesse in einem Unternehmen",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Eine Ablauforganisation beschreibt alle Arbeitsabläufe innerhalb eines Unternehmens oder einer Organisation.",
+          "lang": "de"
+        }
+      ],
       "collocations": [],
       "wordFormation": "Ablauf + Organisation",
       "tags": [
         "управление"
       ],
       "slug": "ablauforganisation-1",
-      "source": "нет статьи-толкования в DWDS (только корпус)"
+      "source": {
+        "label": "Lexware Unternehmerlexikon: Ablauforganisation – Definition, Aufgaben und Vorteile",
+        "url": "https://www.lexware.de/wissen/unternehmerlexikon/ablauforganisation/"
+      }
     },
     {
       "id": "DE00062",
@@ -4309,7 +4507,10 @@
         }
       ],
       "slug": "ablehnen-1",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00063",
@@ -4370,7 +4571,10 @@
         }
       ],
       "slug": "ablehnen-1a",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00064",
@@ -4437,7 +4641,10 @@
         }
       ],
       "slug": "ablehnen-1b",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00065",
@@ -4498,7 +4705,10 @@
         }
       ],
       "slug": "ablehnen-1b-2",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00066",
@@ -4553,7 +4763,10 @@
         }
       ],
       "slug": "ablehnen-1b-3",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00067",
@@ -4608,7 +4821,10 @@
         }
       ],
       "slug": "ablehnen-1c",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00068",
@@ -4672,7 +4888,10 @@
         "право"
       ],
       "slug": "ablehnen-1d",
-      "source": "DWDS: dwds.de/wb/ablehnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/ablehnen",
+        "url": "https://dwds.de/wb/ablehnen"
+      }
     },
     {
       "id": "DE00069",
@@ -4749,7 +4968,10 @@
         "управление"
       ],
       "slug": "ableitung-1",
-      "source": "DWDS: dwds.de/wb/Ableitung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Ableitung",
+        "url": "https://dwds.de/wb/Ableitung"
+      }
     },
     {
       "id": "DE00070",
@@ -4808,7 +5030,10 @@
         "управление"
       ],
       "slug": "ableitung-2",
-      "source": "DWDS: dwds.de/wb/Ableitung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Ableitung",
+        "url": "https://dwds.de/wb/Ableitung"
+      }
     },
     {
       "id": "DE00071",
@@ -4880,7 +5105,10 @@
         "управление"
       ],
       "slug": "ableitung-2a",
-      "source": "DWDS: dwds.de/wb/Ableitung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Ableitung",
+        "url": "https://dwds.de/wb/Ableitung"
+      }
     },
     {
       "id": "DE00072",
@@ -4946,7 +5174,10 @@
         "управление"
       ],
       "slug": "ableitung-2b",
-      "source": "DWDS: dwds.de/wb/Ableitung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Ableitung",
+        "url": "https://dwds.de/wb/Ableitung"
+      }
     },
     {
       "id": "DE00073",
@@ -5018,7 +5249,9 @@
         "управление"
       ],
       "slug": "ableitung-2c",
-      "source": "нет статьи-толкования в DWDS (только корпус)"
+      "source": {
+        "label": "нет статьи-толкования в DWDS (только корпус)"
+      }
     },
     {
       "id": "DE00074",
@@ -5085,7 +5318,10 @@
         "управление"
       ],
       "slug": "ableitung-3",
-      "source": "DWDS: dwds.de/wb/Ableitung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Ableitung",
+        "url": "https://dwds.de/wb/Ableitung"
+      }
     },
     {
       "id": "DE00075",
@@ -5148,7 +5384,10 @@
         }
       ],
       "slug": "abmahnen-1",
-      "source": "DWDS: dwds.de/wb/abmahnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmahnen",
+        "url": "https://dwds.de/wb/abmahnen"
+      }
     },
     {
       "id": "DE00076",
@@ -5233,7 +5472,10 @@
         "право"
       ],
       "slug": "abmahnung-1",
-      "source": "DWDS: dwds.de/wb/Abmahnung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abmahnung",
+        "url": "https://dwds.de/wb/Abmahnung"
+      }
     },
     {
       "id": "DE00077",
@@ -5315,7 +5557,10 @@
         "общество"
       ],
       "slug": "abmahnung-2",
-      "source": "DWDS: dwds.de/wb/Abmahnung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abmahnung",
+        "url": "https://dwds.de/wb/Abmahnung"
+      }
     },
     {
       "id": "DE00078",
@@ -5383,7 +5628,10 @@
       ],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-1",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00079",
@@ -5454,7 +5702,10 @@
         "труд"
       ],
       "slug": "abmelden-2",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00080",
@@ -5523,7 +5774,10 @@
       ],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-3",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00081",
@@ -5594,7 +5848,10 @@
         "труд"
       ],
       "slug": "abmelden-4",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00082",
@@ -5661,7 +5918,10 @@
       "collocations": [],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-4x",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00083",
@@ -5714,7 +5974,10 @@
       ],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-5",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00084",
@@ -5773,7 +6036,10 @@
       "collocations": [],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-5a",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00085",
@@ -5833,7 +6099,10 @@
       "collocations": [],
       "synonyms": "Synonym zu ausloggen",
       "slug": "abmelden-5b",
-      "source": "DWDS: dwds.de/wb/abmelden"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abmelden",
+        "url": "https://dwds.de/wb/abmelden"
+      }
     },
     {
       "id": "DE00086",
@@ -5906,7 +6175,10 @@
         "труд"
       ],
       "slug": "abmeldung-1",
-      "source": "DWDS: dwds.de/wb/Abmeldung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abmeldung",
+        "url": "https://dwds.de/wb/Abmeldung"
+      }
     },
     {
       "id": "DE00087",
@@ -5969,7 +6241,10 @@
         }
       ],
       "slug": "abrechnen-1",
-      "source": "DWDS: dwds.de/wb/abrechnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abrechnen",
+        "url": "https://dwds.de/wb/abrechnen"
+      }
     },
     {
       "id": "DE00088",
@@ -6030,7 +6305,10 @@
         "труд"
       ],
       "slug": "abrechnen-2",
-      "source": "DWDS: dwds.de/wb/abrechnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abrechnen",
+        "url": "https://dwds.de/wb/abrechnen"
+      }
     },
     {
       "id": "DE00089",
@@ -6084,7 +6362,10 @@
         }
       ],
       "slug": "abrechnen-2x",
-      "source": "DWDS: dwds.de/wb/abrechnen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abrechnen",
+        "url": "https://dwds.de/wb/abrechnen"
+      }
     },
     {
       "id": "DE00090",
@@ -6165,7 +6446,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu Aufrüstung",
       "slug": "abrustung-1",
-      "source": "DWDS: dwds.de/wb/Abrüstung"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Abrüstung",
+        "url": "https://dwds.de/wb/Abrüstung"
+      }
     },
     {
       "id": "DE00091",
@@ -6222,7 +6506,10 @@
       "synonyms": "siehe auch sagen",
       "wordFormation": "ab + Sage",
       "slug": "absage-1",
-      "source": "DWDS: dwds.de/wb/Absage"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Absage",
+        "url": "https://dwds.de/wb/Absage"
+      }
     },
     {
       "id": "DE00092",
@@ -6286,7 +6573,10 @@
       "synonyms": "siehe auch sagen",
       "wordFormation": "ab + Sage",
       "slug": "absage-11",
-      "source": "DWDS: dwds.de/wb/Absage"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Absage",
+        "url": "https://dwds.de/wb/Absage"
+      }
     },
     {
       "id": "DE00093",
@@ -6358,7 +6648,10 @@
       "synonyms": "siehe auch sagen",
       "wordFormation": "ab + Sage",
       "slug": "absage-12",
-      "source": "DWDS: dwds.de/wb/Absage"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Absage",
+        "url": "https://dwds.de/wb/Absage"
+      }
     },
     {
       "id": "DE00094",
@@ -6423,7 +6716,10 @@
       "synonyms": "siehe auch sagen",
       "wordFormation": "ab + Sage",
       "slug": "absage-13",
-      "source": "DWDS: dwds.de/wb/Absage"
+      "source": {
+        "label": "DWDS: dwds.de/wb/Absage",
+        "url": "https://dwds.de/wb/Absage"
+      }
     },
     {
       "id": "DE00095",
@@ -6475,7 +6771,10 @@
         "управление"
       ],
       "slug": "absagen-1",
-      "source": "DWDS: dwds.de/wb/absagen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/absagen",
+        "url": "https://dwds.de/wb/absagen"
+      }
     },
     {
       "id": "DE00096",
@@ -6531,7 +6830,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu zusagen",
       "slug": "absagen-1a",
-      "source": "DWDS: dwds.de/wb/absagen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/absagen",
+        "url": "https://dwds.de/wb/absagen"
+      }
     },
     {
       "id": "DE00097",
@@ -6599,7 +6901,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu zusagen",
       "slug": "absagen-1b",
-      "source": "DWDS: dwds.de/wb/absagen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/absagen",
+        "url": "https://dwds.de/wb/absagen"
+      }
     },
     {
       "id": "DE00098",
@@ -6655,7 +6960,10 @@
       "collocations": [],
       "synonyms": "in gegensätzlicher Bedeutung zu zusagen",
       "slug": "absagen-1bx",
-      "source": "DWDS: dwds.de/wb/absagen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/absagen",
+        "url": "https://dwds.de/wb/absagen"
+      }
     },
     {
       "id": "DE00099",
@@ -6718,7 +7026,10 @@
       ],
       "synonyms": "in gegensätzlicher Bedeutung zu zusagen",
       "slug": "absagen-2",
-      "source": "DWDS: dwds.de/wb/absagen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/absagen",
+        "url": "https://dwds.de/wb/absagen"
+      }
     },
     {
       "id": "DE00100",
@@ -6760,11 +7071,23 @@
         "needsReview": false
       },
       "description": "etw., jmdn. aufgeben",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "den Hund, die Kaninchen, Hühner abschaffen",
+          "lang": "de"
+        },
+        {
+          "text": "die Todesstrafe, ein Gesetz, eine Steuer abschaffen",
+          "lang": "de"
+        }
+      ],
       "collocations": [],
       "synonyms": "in gegensätzlicher Bedeutung zu anschaffen",
       "slug": "abschaffen-1",
-      "source": "DWDS: dwds.de/wb/abschaffen"
+      "source": {
+        "label": "DWDS: dwds.de/wb/abschaffen",
+        "url": "https://dwds.de/wb/abschaffen"
+      }
     }
   ]
 }

@@ -67,7 +67,10 @@ type StringKey =
   | "tocCollocations"
   | "tocExtra"
   | "interfaceLangLabel"
-  | "visibilityLabel";
+  | "visibilityLabel"
+  | "categoriesTitle"
+  | "categoryHeading"
+  | "categoryClear";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
@@ -124,6 +127,9 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     tocExtra: "Доп. сведения",
     interfaceLangLabel: "Язык интерфейса",
     visibilityLabel: "Показывать переводы",
+    categoriesTitle: "Категории",
+    categoryHeading: "Категория",
+    categoryClear: "Закрыть",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
@@ -179,6 +185,9 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     tocExtra: "Weitere Informationen",
     interfaceLangLabel: "Oberflächensprache",
     visibilityLabel: "Übersetzungen anzeigen",
+    categoriesTitle: "Kategorien",
+    categoryHeading: "Kategorie",
+    categoryClear: "Schließen",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
@@ -234,6 +243,9 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     tocExtra: "Լրացուցիչ տեղեկություն",
     interfaceLangLabel: "Ինտերֆեյսի լեզուն",
     visibilityLabel: "Ցուցադրել թարգմանությունները",
+    categoriesTitle: "Կատեգորիաներ",
+    categoryHeading: "Կատեգորիա",
+    categoryClear: "Փակել",
   },
 };
 

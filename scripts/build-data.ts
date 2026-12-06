@@ -204,6 +204,14 @@ function parseTags(row: RawRow): string[] | undefined {
   return raw.split(",").map((t) => t.trim()).filter(Boolean);
 }
 
+function parseSource(row: RawRow): WordEntry["source"] {
+  const raw = str(row, "Quelle");
+  if (!raw) return undefined;
+  const match = raw.match(/^DWDS:\s*(\S+)$/);
+  if (match) return { label: raw, url: `https://${match[1]}` };
+  return { label: raw }; // напр. "нет статьи-толкования в DWDS (только корпус)" — без ссылки
+}
+
 function buildEntry(row: RawRow, rowNum: number): WordEntry | undefined {
   const id = str(row, "ID");
   const lemma = str(row, "Lemma");
@@ -262,7 +270,7 @@ function buildEntry(row: RawRow, rowNum: number): WordEntry | undefined {
     wordFormation: str(row, "Wortbildung"),
     tags: parseTags(row),
     slug,
-    source: str(row, "Quelle"),
+    source: parseSource(row),
   };
 }
 

@@ -8,5 +8,44 @@
   "DE00022": {
     "ru.word": "удовлетворить (малым), отделаться (мелочью, парой слов) от кого-л.",
     "_reason": "Скобочное пояснение «(мелочью, парой слов)» стояло в конце всей фразы, после «от кого-л.», хотя по смыслу относится к глаголу «отделаться». Перенесли пояснение сразу после слова, которое оно поясняет."
+  },
+
+  "DE00019": {
+    "examplesDe": [{ "text": "Abendarbeit ist die Arbeit zwischen 20 und 23 Uhr.", "lang": "de" }],
+    "source": {
+      "label": "Baunex Wissen: Abendarbeit – Definition",
+      "url": "https://baunex.ch/wissen/lexikon/abendarbeit"
+    },
+    "_reason": "В таблице у этого значения не было примера (и у DWDS нет статьи про это слово — см. исходный Quelle). Нашёл определение во внешнем источнике, итерация 4."
+  },
+  "DE00040": {
+    "examplesDe": [
+      { "text": "Wusstest du, dass die Abgabenquote in Deutschland im Jahr 2023 bei rund 40% lag?", "lang": "de" }
+    ],
+    "source": {
+      "label": "Wirtschaftspuls Bayern: Abgabenquote – Berechnung und volkswirtschaftliche Bedeutung",
+      "url": "https://www.wirtschaftspuls-bayern.de/abgabenquote-berechnung-und-volkswirtschaftliche-bedeutung/"
+    },
+    "_reason": "Нет примера в таблице, нет статьи в DWDS. Нашёл конкретную цифру (пример употребления) во внешнем источнике, итерация 4."
+  },
+  "DE00061": {
+    "examplesDe": [
+      {
+        "text": "Eine Ablauforganisation beschreibt alle Arbeitsabläufe innerhalb eines Unternehmens oder einer Organisation.",
+        "lang": "de"
+      }
+    ],
+    "source": {
+      "label": "Lexware Unternehmerlexikon: Ablauforganisation – Definition, Aufgaben und Vorteile",
+      "url": "https://www.lexware.de/wissen/unternehmerlexikon/ablauforganisation/"
+    },
+    "_reason": "Нет примера в таблице, нет статьи в DWDS. Нашёл определение во внешнем источнике, итерация 4."
+  },
+  "DE00100": {
+    "examplesDe": [
+      { "text": "den Hund, die Kaninchen, Hühner abschaffen", "lang": "de" },
+      { "text": "die Todesstrafe, ein Gesetz, eine Steuer abschaffen", "lang": "de" }
+    ],
+    "_reason": "В таблице не было примера, хотя у DWDS (dwds.de/wb/abschaffen, уже указан как Quelle) для этого значения есть собственные примеры под под-значениями (a)/(b) — таблица их просто не выгрузила. Добавил из того же источника, Quelle не меняется, итерация 4."
   }
 }

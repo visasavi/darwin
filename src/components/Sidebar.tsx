@@ -2,6 +2,7 @@
 // оглавление текущей карточки (раздел «Дашборд», ITERATIONS.md итерация 3).
 
 import { SECTION_IDS } from "@/components/WordCard";
+import type { Category } from "@/lib/categories";
 import { UI_LANGS, useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 
@@ -9,7 +10,17 @@ function scrollToSection(id: string) {
   document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
-export function Sidebar({ showToc }: { showToc: boolean }) {
+export function Sidebar({
+  showToc,
+  categories,
+  activeCategory,
+  onSelectCategory,
+}: {
+  showToc: boolean;
+  categories: Category[];
+  activeCategory: string | null;
+  onSelectCategory: (tag: string) => void;
+}) {
   const { lang, setLang, t } = useI18n();
   const { showRu, showAm, setShowRu, setShowAm } = useSettings();
 
@@ -73,6 +84,29 @@ export function Sidebar({ showToc }: { showToc: boolean }) {
           </label>
         </div>
       </div>
+
+      {categories.length > 0 && (
+        <div>
+          <div className="mb-2 text-xs font-medium tracking-wide text-muted-foreground">
+            {t("categoriesTitle")}
+          </div>
+          <nav className="flex flex-col gap-1 text-sm">
+            {categories.map((c) => (
+              <button
+                key={c.tag}
+                type="button"
+                onClick={() => onSelectCategory(c.tag)}
+                className={`flex items-center justify-between rounded px-1.5 py-0.5 text-left hover:bg-muted hover:text-foreground ${
+                  activeCategory === c.tag ? "bg-secondary text-foreground" : "text-muted-foreground"
+                }`}
+              >
+                <span>{c.tag}</span>
+                <span className="text-xs text-muted-foreground">{c.count}</span>
+              </button>
+            ))}
+          </nav>
+        </div>
+      )}
 
       {showToc && (
         <div>

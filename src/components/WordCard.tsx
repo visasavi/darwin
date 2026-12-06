@@ -27,23 +27,17 @@ export const SECTION_IDS = {
   extra: "section-extra",
 } as const;
 
-function SourceNote({ source }: { source?: string }) {
+function SourceNote({ source }: { source?: WordEntry["source"] }) {
   const { t } = useI18n();
   if (!source) return null;
-  const match = source.match(/^DWDS:\s*(\S+)$/);
-  if (!match) {
-    return <p className="text-xs text-muted-foreground">{t("sourceLabel")} {source}</p>;
+  if (!source.url) {
+    return <p className="text-xs text-muted-foreground">{t("sourceLabel")} {source.label}</p>;
   }
   return (
     <p className="text-xs text-muted-foreground">
       {t("sourceLabel")}{" "}
-      <a
-        href={`https://${match[1]}`}
-        target="_blank"
-        rel="noreferrer"
-        className="underline hover:text-foreground"
-      >
-        {source}
+      <a href={source.url} target="_blank" rel="noreferrer" className="underline hover:text-foreground">
+        {source.label}
       </a>
     </p>
   );
