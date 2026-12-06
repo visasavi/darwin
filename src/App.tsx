@@ -10,6 +10,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { WordCard } from "@/components/WordCard";
 import { collectCategories } from "@/lib/categories";
 import { loadWords } from "@/lib/data";
+import type { DeArticle } from "@/lib/gender";
 import { groupByLemma } from "@/lib/groupEntries";
 import { I18nProvider, useI18n } from "@/lib/i18n";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
@@ -49,19 +50,45 @@ function AppContent() {
   );
   const activeCategoryWords = categories.find((c) => c.tag === categoryFilter)?.lemmas ?? [];
 
+  // Полная группировка по лемме (весь словарь, не только текущий результат
+  // поиска) — нужна для предпросмотра слова из списка категории и для
+  // цветовой подсказки рода в списках (итерация 10, пункты 3 и 5).
+  const allGroups = useMemo(
+    () => (status.kind === "ready" ? groupByLemma(status.entries) : []),
+    [status],
+  );
+  const groupByLemmaMap = useMemo(() => new Map(allGroups.map((g) => [g.lemma, g])), [allGroups]);
+  const articleByLemma = useMemo(() => {
+    const map = new Map<string, DeArticle>();
+    if (status.kind === "ready") {
+      for (const entry of status.entries) {
+        if (entry.de.article && !map.has(entry.lemma)) map.set(entry.lemma, entry.de.article);
+      }
+    }
+    return map;
+  }, [status]);
+
   const hasResults = status.kind === "ready" && result && result.entries.length > 0;
+
+  const goHome = () => {
+    setQuery("");
+    setResult(undefined);
+    setCategoryFilter(null);
+  };
 
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
       <Sidebar
-        showToc={Boolean(hasResults)}
+        wordCount={allGroups.length}
+        meaningCount={status.kind === "ready" ? status.entries.length : 0}
         categories={categories}
         activeCategory={categoryFilter}
         onSelectCategory={(tag) => setCategoryFilter((prev) => (prev === tag ? null : tag))}
+        onHome={goHome}
       />
 
       <main className="flex-1 px-4 py-8 md:px-8">
-        <div className="mx-auto max-w-5xl">
+        <div className="mx-auto max-w-6xl">
           <SearchBar key={query} onSearch={handleSearch} value={query} />
 
           <div className="mt-6">
@@ -69,7 +96,8 @@ function AppContent() {
               <CategoryList
                 tag={categoryFilter}
                 lemmas={activeCategoryWords}
-                onPick={handleSearch}
+                articleByLemma={articleByLemma}
+                getGroup={(lemma) => groupByLemmaMap.get(lemma)}
                 onClose={() => setCategoryFilter(null)}
               />
             )}
@@ -90,13 +118,18 @@ function AppContent() {
             {status.kind === "ready" && !query && !categoryFilter && <EmptyState />}
 
             {status.kind === "ready" && query && result && result.entries.length === 0 && (
-              <NotFound query={query} suggestions={result.suggestions} onPick={handleSearch} />
+              <NotFound
+                query={query}
+                suggestions={result.suggestions}
+                articleByLemma={articleByLemma}
+                onPick={handleSearch}
+              />
             )}
 
             {hasResults && result && (
-              <div className="space-y-4">
-                {groupByLemma(result.entries).map((group, i) => (
-                  <WordCard key={group.key} group={group} anchors={i === 0} />
+              <div className="space-y-5">
+                {groupByLemma(result.entries).map((group) => (
+                  <WordCard key={group.key} group={group} />
                 ))}
               </div>
             )}

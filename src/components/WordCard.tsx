@@ -10,8 +10,10 @@
 // грамматика показываются один раз на укрупнённое значение, а не на каждое
 // мелкое под-значение DWDS.
 
+import type { ReactNode } from "react";
+
 import { AudioButton } from "@/components/AudioButton";
-import { CollocationGraph } from "@/components/CollocationGraph";
+import { CollocationList } from "@/components/CollocationList";
 import { ExampleList } from "@/components/ExampleList";
 import { LevelBadge } from "@/components/LevelBadge";
 import { PartsLegend } from "@/components/PartsLegend";
@@ -26,15 +28,22 @@ import { useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 import type { WordEntry } from "@/types";
 
-// id секций для якорей оглавления слева (Sidebar.tsx) — проставляются только
-// на первом значении первой карточки результата, см. App.tsx.
-export const SECTION_IDS = {
-  translations: "section-translations",
-  description: "section-description",
-  examples: "section-examples",
-  collocations: "section-collocations",
-  extra: "section-extra",
-} as const;
+// Акцентный заголовок раздела (переводы/описание/примеры/коллокации/доп.
+// сведения) — цветная полоска + цветной текст вместо прежнего одинакового
+// серого для всех разделов (итерация 10, пункт 8 в запросе пользователя:
+// "чтобы по цветам человек сразу понимал, где обьяснение, где пример").
+// Заменяет собой прежнее оглавление слева (Sidebar.tsx), убранное в этой же
+// итерации.
+function SectionLabel({ accent, children }: { accent: string; children: ReactNode }) {
+  return (
+    <div
+      className="border-l-[3px] pl-2 text-xs font-semibold tracking-wide uppercase"
+      style={{ borderColor: accent, color: accent }}
+    >
+      {children}
+    </div>
+  );
+}
 
 function SourceNote({ source }: { source?: WordEntry["source"] }) {
   const { t } = useI18n();
@@ -154,11 +163,9 @@ function SenseItem({
 
 function MeaningGroupBlock({
   group,
-  anchors,
   numberLabel,
 }: {
   group: ReturnType<typeof groupMeanings>[number];
-  anchors: boolean;
   numberLabel?: string; // "1", "2"… — показывается, только если значений больше одного
 }) {
   const { t } = useI18n();
@@ -182,14 +189,13 @@ function MeaningGroupBlock({
   const tags = uniqueNonEmpty(senses.flatMap((s) => s.tags ?? []));
   const hasExtra = extraNotes.length > 0 || tags.length > 0;
 
-  const id = (key: keyof typeof SECTION_IDS) => (anchors ? SECTION_IDS[key] : undefined);
   const source = senses.find((s) => s.source)?.source;
 
   return (
-    <div className="space-y-4 lg:grid lg:grid-cols-2 lg:gap-x-8 lg:gap-y-0 lg:space-y-0">
+    <div className="space-y-5 lg:grid lg:grid-cols-2 lg:gap-x-10 lg:gap-y-0 lg:space-y-0">
       {numberLabel && (
-        <div className="lg:col-span-2 flex items-center gap-2">
-          <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-muted text-xs font-medium">
+        <div className="lg:col-span-2 flex items-center gap-2.5">
+          <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-medium text-primary-foreground">
             {numberLabel}
           </span>
           {primary.pos !== "other" && (
@@ -200,8 +206,8 @@ function MeaningGroupBlock({
       )}
 
       {/* Левая колонка: переводы + описание + доп. сведения */}
-      <div className="space-y-4">
-        <div id={id("translations")} className="space-y-2">
+      <div className="space-y-5">
+        <div className="space-y-2.5">
           {!numberLabel && (
             <div className="flex items-center gap-2">
               {primary.pos !== "other" && (
@@ -210,9 +216,7 @@ function MeaningGroupBlock({
               <LevelBadge level={primary.level} />
             </div>
           )}
-          <div className="text-xs font-medium tracking-wide text-muted-foreground">
-            {t("sectionTranslations")}
-          </div>
+          <SectionLabel accent="var(--accent-translations)">{t("sectionTranslations")}</SectionLabel>
 
           <TranslationRow
             lang="DE"
@@ -235,10 +239,8 @@ function MeaningGroupBlock({
 
         <Separator />
 
-        <div id={id("description")} className="space-y-1">
-          <div className="text-xs font-medium tracking-wide text-muted-foreground">
-            {t("sectionDescription")}
-          </div>
+        <div className="space-y-2">
+          <SectionLabel accent="var(--accent-description)">{t("sectionDescription")}</SectionLabel>
           <ul className="space-y-2">
             {senses.map((sense) => (
               <SenseItem
@@ -255,10 +257,8 @@ function MeaningGroupBlock({
         {hasExtra && (
           <>
             <Separator />
-            <div id={id("extra")} className="space-y-1 text-sm text-muted-foreground">
-              <div className="text-xs font-medium tracking-wide text-muted-foreground">
-                {t("sectionExtra")}
-              </div>
+            <div className="space-y-1.5 text-sm text-muted-foreground">
+              <SectionLabel accent="var(--accent-extra)">{t("sectionExtra")}</SectionLabel>
               {extraNotes.map((note) => (
                 <div key={note}>{note}</div>
               ))}
@@ -269,12 +269,10 @@ function MeaningGroupBlock({
       </div>
 
       {/* Правая колонка: примеры + коллокации */}
-      <div className="mt-4 space-y-4 lg:mt-0 lg:border-l lg:pl-8">
+      <div className="mt-5 space-y-5 lg:mt-0 lg:border-l lg:pl-10">
         {examples.length > 0 && (
-          <div id={id("examples")} className="space-y-1">
-            <div className="text-xs font-medium tracking-wide text-muted-foreground">
-              {t("sectionExamples")}
-            </div>
+          <div className="space-y-2 rounded-lg bg-[color-mix(in_oklch,var(--accent-examples),transparent_94%)] p-3">
+            <SectionLabel accent="var(--accent-examples)">{t("sectionExamples")}</SectionLabel>
             <ExampleList examples={examples} />
             <SourceNote source={source} />
           </div>
@@ -283,11 +281,9 @@ function MeaningGroupBlock({
         {examples.length > 0 && collocations.length > 0 && <Separator />}
 
         {collocations.length > 0 && (
-          <div id={id("collocations")} className="space-y-2">
-            <div className="text-xs font-medium tracking-wide text-muted-foreground">
-              {t("sectionCollocations")}
-            </div>
-            <CollocationGraph word={primary.lemma} collocations={collocations} />
+          <div className="space-y-2">
+            <SectionLabel accent="var(--accent-collocations)">{t("sectionCollocations")}</SectionLabel>
+            <CollocationList collocations={collocations} />
           </div>
         )}
       </div>
@@ -295,16 +291,16 @@ function MeaningGroupBlock({
   );
 }
 
-export function WordCard({ group, anchors = false }: { group: LemmaGroup; anchors?: boolean }) {
+export function WordCard({ group }: { group: LemmaGroup }) {
   const { meanings, lemma } = group;
   const headerEntry = meanings.find((m) => m.de.word === lemma) ?? meanings[0];
   const groups = groupMeanings(meanings);
   const multiple = groups.length > 1;
 
   return (
-    <Card>
-      <CardContent className="space-y-4">
-        <h2 className="text-2xl font-medium">
+    <Card className="[--card-spacing:--spacing(6)]">
+      <CardContent className="space-y-5">
+        <h2 className="text-3xl font-semibold">
           <WordParts parts={headerEntry.de.parts ?? [{ text: lemma, kind: "root" }]} />
         </h2>
 
@@ -312,8 +308,8 @@ export function WordCard({ group, anchors = false }: { group: LemmaGroup; anchor
 
         {groups.map((g, i) => (
           <div key={g.number}>
-            {i > 0 && <Separator className="my-4" />}
-            <MeaningGroupBlock group={g} anchors={anchors && i === 0} numberLabel={multiple ? g.number : undefined} />
+            {i > 0 && <Separator className="my-5" />}
+            <MeaningGroupBlock group={g} numberLabel={multiple ? g.number : undefined} />
           </div>
         ))}
 

@@ -60,17 +60,15 @@ type StringKey =
   | "loadError"
   | "showRu"
   | "showAm"
-  | "tocTitle"
-  | "tocTranslations"
-  | "tocDescription"
-  | "tocExamples"
-  | "tocCollocations"
-  | "tocExtra"
   | "interfaceLangLabel"
   | "visibilityLabel"
   | "categoriesTitle"
   | "categoryHeading"
-  | "categoryClear";
+  | "categoryClear"
+  | "brandSubtitle"
+  | "statsLine"
+  | "previewExpand"
+  | "previewClose";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
@@ -119,17 +117,15 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     loadError: "Ошибка загрузки словаря:",
     showRu: "Показывать русский перевод",
     showAm: "Показывать армянский перевод",
-    tocTitle: "Содержание",
-    tocTranslations: "Переводы",
-    tocDescription: "Описание",
-    tocExamples: "Примеры",
-    tocCollocations: "Коллокации",
-    tocExtra: "Доп. сведения",
     interfaceLangLabel: "Язык интерфейса",
     visibilityLabel: "Показывать переводы",
     categoriesTitle: "Категории",
     categoryHeading: "Категория",
     categoryClear: "Закрыть",
+    brandSubtitle: "Немецко-армянско-русский словарь",
+    statsLine: "{words} слов · {meanings} значений",
+    previewExpand: "Развернуть на весь экран",
+    previewClose: "Закрыть предпросмотр",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
@@ -177,17 +173,15 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     loadError: "Fehler beim Laden des Wörterbuchs:",
     showRu: "Russische Übersetzung anzeigen",
     showAm: "Armenische Übersetzung anzeigen",
-    tocTitle: "Inhalt",
-    tocTranslations: "Übersetzungen",
-    tocDescription: "Bedeutung",
-    tocExamples: "Beispiele",
-    tocCollocations: "Kollokationen",
-    tocExtra: "Weitere Informationen",
     interfaceLangLabel: "Oberflächensprache",
     visibilityLabel: "Übersetzungen anzeigen",
     categoriesTitle: "Kategorien",
     categoryHeading: "Kategorie",
     categoryClear: "Schließen",
+    brandSubtitle: "Deutsch-armenisch-russisches Wörterbuch",
+    statsLine: "{words} Wörter · {meanings} Bedeutungen",
+    previewExpand: "Vollbild öffnen",
+    previewClose: "Vorschau schließen",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
@@ -235,17 +229,15 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     loadError: "Բառարանի բեռնման սխալ՝",
     showRu: "Ցուցադրել ռուսերեն թարգմանությունը",
     showAm: "Ցուցադրել հայերեն թարգմանությունը",
-    tocTitle: "Բովանդակություն",
-    tocTranslations: "Թարգմանություններ",
-    tocDescription: "Բացատրություն",
-    tocExamples: "Օրինակներ",
-    tocCollocations: "Բառակապակցություններ",
-    tocExtra: "Լրացուցիչ տեղեկություն",
     interfaceLangLabel: "Ինտերֆեյսի լեզուն",
     visibilityLabel: "Ցուցադրել թարգմանությունները",
     categoriesTitle: "Կատեգորիաներ",
     categoryHeading: "Կատեգորիա",
     categoryClear: "Փակել",
+    brandSubtitle: "Գերմաներեն-հայերեն-ռուսերեն բառարան",
+    statsLine: "{words} բառ · {meanings} իմաստ",
+    previewExpand: "Բացել լիաէկրան",
+    previewClose: "Փակել նախադիտումը",
   },
 };
 

@@ -5,6 +5,10 @@
 
 @custom-variant dark (&:is(.dark *));
 
+html {
+    font-size: 18px;
+}
+
 @theme inline {
     --font-heading: var(--font-sans);
     --font-sans: 'Geist Variable', sans-serif;
@@ -49,38 +53,41 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
-    --foreground: oklch(0.145 0 0);
-    --card: oklch(1 0 0);
-    --card-foreground: oklch(0.145 0 0);
-    --popover: oklch(1 0 0);
-    --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.205 0 0);
-    --primary-foreground: oklch(0.985 0 0);
-    --secondary: oklch(0.97 0 0);
-    --secondary-foreground: oklch(0.205 0 0);
-    --muted: oklch(0.97 0 0);
-    --muted-foreground: oklch(0.556 0 0);
-    --accent: oklch(0.97 0 0);
-    --accent-foreground: oklch(0.205 0 0);
-    --destructive: oklch(0.577 0.245 27.325);
-    --border: oklch(0.922 0 0);
-    --input: oklch(0.922 0 0);
-    --ring: oklch(0.708 0 0);
+    /* Академичная, минималистичная палитра: тёплый нейтрально-жёлтый фон
+       («бумага»), глубокий бордовый/бургунди — акцент для важных моментов
+       (раздел «Дизайн», ITERATIONS.md итерация 10). */
+    --background: oklch(0.985 0.014 92);
+    --foreground: oklch(0.26 0.03 40);
+    --card: oklch(0.995 0.008 95);
+    --card-foreground: oklch(0.26 0.03 40);
+    --popover: oklch(0.995 0.008 95);
+    --popover-foreground: oklch(0.26 0.03 40);
+    --primary: oklch(0.33 0.11 18);
+    --primary-foreground: oklch(0.98 0.012 90);
+    --secondary: oklch(0.93 0.035 85);
+    --secondary-foreground: oklch(0.3 0.05 40);
+    --muted: oklch(0.955 0.02 85);
+    --muted-foreground: oklch(0.48 0.035 45);
+    --accent: oklch(0.91 0.05 80);
+    --accent-foreground: oklch(0.3 0.08 35);
+    --destructive: oklch(0.5 0.17 20);
+    --border: oklch(0.885 0.025 80);
+    --input: oklch(0.885 0.025 80);
+    --ring: oklch(0.5 0.1 20);
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
     --chart-4: oklch(0.371 0 0);
     --chart-5: oklch(0.269 0 0);
-    --radius: 0.625rem;
-    --sidebar: oklch(0.985 0 0);
-    --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.205 0 0);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.97 0 0);
-    --sidebar-accent-foreground: oklch(0.205 0 0);
-    --sidebar-border: oklch(0.922 0 0);
-    --sidebar-ring: oklch(0.708 0 0);
+    --radius: 0.75rem;
+    --sidebar: oklch(0.96 0.025 85);
+    --sidebar-foreground: oklch(0.26 0.03 40);
+    --sidebar-primary: oklch(0.33 0.11 18);
+    --sidebar-primary-foreground: oklch(0.98 0.012 90);
+    --sidebar-accent: oklch(0.91 0.05 80);
+    --sidebar-accent-foreground: oklch(0.3 0.08 35);
+    --sidebar-border: oklch(0.885 0.025 80);
+    --sidebar-ring: oklch(0.5 0.1 20);
 
     /* Цвета частей слова (раздел 3.2 PROJECT.md). Артикли — цвета из учебников
        немецкого (der синий, die красный, das зелёный) — не менять. */
@@ -91,40 +98,63 @@
     --part-prefix-sep: oklch(0.55 0.2 300);
     --part-prefix-insep: oklch(0.5 0.1 300);
     --part-suffix: oklch(0.6 0.12 195);
+
+    /* Акценты разделов словарной статьи (итерация 10): по ним сразу видно,
+       где перевод, где описание, где пример, где коллокации — без оглавления
+       слева. Отдельная палитра от цветов частей слова (выше), чтобы не путать
+       роли. */
+    --accent-translations: oklch(0.4 0.1 18);
+    --accent-description: oklch(0.42 0.04 240);
+    --accent-examples: oklch(0.55 0.13 75);
+    --accent-collocations: oklch(0.45 0.09 350);
+    --accent-extra: oklch(0.5 0.02 60);
+
+    /* Нейтральные, неброские фоны для карточек коллокаций — по части речи
+       партнёра (итерация 10). */
+    --colloc-noun-bg: oklch(0.93 0.035 95);
+    --colloc-noun-fg: oklch(0.4 0.07 95);
+    --colloc-verb-bg: oklch(0.93 0.03 230);
+    --colloc-verb-fg: oklch(0.4 0.06 230);
+    --colloc-adj-bg: oklch(0.93 0.035 350);
+    --colloc-adj-fg: oklch(0.42 0.08 350);
+    --colloc-adv-bg: oklch(0.93 0.015 90);
+    --colloc-adv-fg: oklch(0.42 0.015 90);
+    --colloc-other-bg: oklch(0.93 0.015 90);
+    --colloc-other-fg: oklch(0.42 0.015 90);
 }
 
 .dark {
-    --background: oklch(0.145 0 0);
-    --foreground: oklch(0.985 0 0);
-    --card: oklch(0.205 0 0);
-    --card-foreground: oklch(0.985 0 0);
-    --popover: oklch(0.205 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-    --primary: oklch(0.922 0 0);
-    --primary-foreground: oklch(0.205 0 0);
-    --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
-    --muted: oklch(0.269 0 0);
-    --muted-foreground: oklch(0.708 0 0);
-    --accent: oklch(0.269 0 0);
-    --accent-foreground: oklch(0.985 0 0);
-    --destructive: oklch(0.704 0.191 22.216);
-    --border: oklch(1 0 0 / 10%);
+    --background: oklch(0.22 0.018 40);
+    --foreground: oklch(0.96 0.012 90);
+    --card: oklch(0.27 0.02 40);
+    --card-foreground: oklch(0.96 0.012 90);
+    --popover: oklch(0.27 0.02 40);
+    --popover-foreground: oklch(0.96 0.012 90);
+    --primary: oklch(0.72 0.11 20);
+    --primary-foreground: oklch(0.2 0.03 30);
+    --secondary: oklch(0.33 0.03 50);
+    --secondary-foreground: oklch(0.96 0.012 90);
+    --muted: oklch(0.33 0.025 45);
+    --muted-foreground: oklch(0.78 0.025 80);
+    --accent: oklch(0.38 0.05 70);
+    --accent-foreground: oklch(0.96 0.03 90);
+    --destructive: oklch(0.72 0.17 22);
+    --border: oklch(1 0 0 / 12%);
     --input: oklch(1 0 0 / 15%);
-    --ring: oklch(0.556 0 0);
+    --ring: oklch(0.72 0.11 20);
     --chart-1: oklch(0.87 0 0);
     --chart-2: oklch(0.556 0 0);
     --chart-3: oklch(0.439 0 0);
     --chart-4: oklch(0.371 0 0);
     --chart-5: oklch(0.269 0 0);
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(1 0 0 / 10%);
-    --sidebar-ring: oklch(0.556 0 0);
+    --sidebar: oklch(0.25 0.02 40);
+    --sidebar-foreground: oklch(0.96 0.012 90);
+    --sidebar-primary: oklch(0.72 0.11 20);
+    --sidebar-primary-foreground: oklch(0.2 0.03 30);
+    --sidebar-accent: oklch(0.38 0.05 70);
+    --sidebar-accent-foreground: oklch(0.96 0.03 90);
+    --sidebar-border: oklch(1 0 0 / 12%);
+    --sidebar-ring: oklch(0.72 0.11 20);
 
     --part-der: oklch(0.72 0.14 255);
     --part-die: oklch(0.72 0.16 25);
@@ -133,6 +163,23 @@
     --part-prefix-sep: oklch(0.72 0.17 300);
     --part-prefix-insep: oklch(0.65 0.08 300);
     --part-suffix: oklch(0.75 0.1 195);
+
+    --accent-translations: oklch(0.78 0.1 20);
+    --accent-description: oklch(0.78 0.04 230);
+    --accent-examples: oklch(0.78 0.1 75);
+    --accent-collocations: oklch(0.78 0.08 350);
+    --accent-extra: oklch(0.75 0.015 60);
+
+    --colloc-noun-bg: oklch(0.35 0.04 95);
+    --colloc-noun-fg: oklch(0.88 0.05 95);
+    --colloc-verb-bg: oklch(0.35 0.035 230);
+    --colloc-verb-fg: oklch(0.88 0.04 230);
+    --colloc-adj-bg: oklch(0.35 0.04 350);
+    --colloc-adj-fg: oklch(0.88 0.05 350);
+    --colloc-adv-bg: oklch(0.33 0.015 90);
+    --colloc-adv-fg: oklch(0.85 0.012 90);
+    --colloc-other-bg: oklch(0.33 0.015 90);
+    --colloc-other-fg: oklch(0.85 0.012 90);
 }
 
 @layer base {
