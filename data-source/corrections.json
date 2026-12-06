@@ -5687,5 +5687,73 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Unterstützungsleistung"
     }
+  },
+  "DE07224": {
+    "examplesDe": "Zum Komponieren benutzte er kein Instrument, oft hörte er seine Stücke bei der Uraufführung zum ersten Mal.",
+    "_reason": "Добавлен пример из DWDS для Uraufführung (значение 1)"
+  },
+  "DE07235": {
+    "examplesDe": "Die CDU-Vorsitzende kritisierte auch die Urlaubsregelungen in den betreffenden Ländern.",
+    "_reason": "Добавлен пример из DWDS для Urlaubsregelung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Urlaubsregelung"
+    }
+  },
+  "DE07261": {
+    "examplesDe": "Wollt ihr nicht an der selbständigen Verarbeitung zu wohlhabenden Handwerkern werden?",
+    "_reason": "Добавлен пример из DWDS для Verarbeitung (значение 1)"
+  },
+  "DE07262": {
+    "examplesDe": "Immerhin bleibt das Buch durch seine liebevolle Verarbeitung des sorgfältig gesammelten Materials zu beachten.",
+    "_reason": "Добавлен пример из DWDS для Verarbeitung (значение 2)"
+  },
+  "DE07341": {
+    "examplesDe": "Erfreulicherweise stehen wir mit unseren Bedenken gegen diese Verfahrensweise nun nicht mehr allein.",
+    "_reason": "Добавлен пример из DWDS для Verfahrensweise (значение 1)"
+  },
+  "DE07389": {
+    "examplesDe": "Ein Kommunikationselektroniker war nach seiner Ausbildung in eine bestimmte Vergütungsgruppe eingereiht worden.",
+    "_reason": "Добавлен пример из DWDS для Vergütungsgruppe (значение 1)"
+  },
+  "DE07390": {
+    "examplesDe": "Er halte an seinen Plänen für ein leistungsgerechtes Vergütungssystem fest.",
+    "_reason": "Добавлен пример из DWDS для Vergütungssystem (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vergütungssystem"
+    }
+  },
+  "DE07405": {
+    "examplesDe": "Unternehmen oder Privatpersonen, die das nicht tun, machen sich automatisch der Verheimlichung verdächtig.",
+    "_reason": "Добавлен пример из DWDS для Verheimlichung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verheimlichung"
+    }
+  },
+  "DE07417": {
+    "examplesDe": "Sie sind äußerst kompliziert, nicht zuletzt die Frage der Verifizierung eines Abkommens.",
+    "_reason": "Добавлен пример из DWDS для Verifizierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verifizierung"
+    }
+  },
+  "DE07436": {
+    "examplesDe": "Auch auf dem Verkehrssektor habe man noch zu wenig unternommen.",
+    "_reason": "Добавлен пример из DWDS для Verkehrssektor (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verkehrssektor"
+    }
+  },
+  "DE07441": {
+    "examplesDe": "Im Saal entstand bei der Verkündigung des Beamten zunächst ein heiteres Erstaunen.",
+    "_reason": "Добавлен пример из DWDS для Verkündigung (значение 1)"
+  },
+  "DE07442": {
+    "examplesDe": "Das Gesetz tritt mit dem Tage der Verkündigung in Kraft.",
+    "_reason": "Добавлен пример из DWDS для Verkündigung (значение 2)"
   }
 }
