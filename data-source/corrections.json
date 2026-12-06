@@ -5587,5 +5587,45 @@
   "DE06925": {
     "examplesDe": "Für 2000 liege das Testat vor, für 2001 noch nicht.",
     "_reason": "Добавлен пример из DWDS для Testat (значение 1)"
+  },
+  "DE06941": {
+    "examplesDe": "Die Voraussetzungen für das Gelingen von Theoriemodellen in der Praxis untersucht ein Forschungsprogramm der Universität Oldenburg.",
+    "_reason": "Добавлен пример из DWDS для Theoriemodell (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Theoriemodell"
+    }
+  },
+  "DE06969": {
+    "examplesDe": "Nur der Einstieg ins Traineeprogramm ist für alle Teilnehmer gleich.",
+    "_reason": "Добавлен пример из DWDS для Traineeprogramm (значение 1)"
+  },
+  "DE06971": {
+    "examplesDe": "Radfahren ist aber auch nur ein Teil des ganzheitlichen Trainingsprogramms.",
+    "_reason": "Добавлен пример из DWDS для Trainingsprogramm (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Trainingsprogramm"
+    }
+  },
+  "DE07002": {
+    "examplesDe": "Hauptaufgabe der Bank ist es, den Transformationsprozeß in Osteuropa zu fördern.",
+    "_reason": "Добавлен пример из DWDS для Transformationsprozess (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Transformationsprozess"
+    }
+  },
+  "DE07060": {
+    "examplesDe": "Trotzdem will die Stadt nun eine für den Verkehr womöglich günstigere Umleitung ausschildern.",
+    "_reason": "Добавлен пример из DWDS для Umleitung (значение 1)"
+  },
+  "DE07093": {
+    "examplesDe": "Wichtig sei auch die Vermittlung technischen Wissens zur Unfallverhütung in den Entwicklungsländern.",
+    "_reason": "Добавлен пример из DWDS для Unfallverhütung (значение 1)"
+  },
+  "DE07108": {
+    "examplesDe": "Im vergangenen Jahr habe die Universitätsbibliothek damit begonnen, Bücher auszusondern, die nicht mehr gebraucht werden.",
+    "_reason": "Добавлен пример из DWDS для Universitätsbibliothek (значение 1)"
   }
 }
