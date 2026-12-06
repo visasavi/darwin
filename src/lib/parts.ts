@@ -47,10 +47,22 @@ export function buildDeParts(
   return parts;
 }
 
+const UMLAUT_EQUIVALENTS: Record<string, string> = {
+  ä: "a",
+  ö: "o",
+  ü: "u",
+};
+
+function foldUmlaut(ch: string): string {
+  return UMLAUT_EQUIVALENTS[ch] ?? ch;
+}
+
 /**
  * Разметка формы множественного числа, напр. "die Häuser" → die(plural) + Häus(root) + er(plural).
- * Корень/окончание находятся по общему префиксу с формой единственного числа — это упрощение:
- * не учитывает умлаут (Haus → Häuser даст короткий общий префикс "H"). Известное ограничение,
+ * Корень/окончание находятся по общему префиксу с формой единственного числа; при сравнении
+ * умлаут считается эквивалентным обычной гласной (ä≈a, ö≈o, ü≈u), чтобы Haus→Häuser и Amt→Ämter
+ * давали ожидаемую границу "корень / окончание", а не красили всё слово как окончание.
+ * Остаточное ограничение: более сложные чередования (напр. полная смена корня) не распознаются —
  * см. ITERATIONS.md.
  */
 export function buildPluralParts(
@@ -68,7 +80,7 @@ export function buildPluralParts(
   while (
     i < singular.length &&
     i < word.length &&
-    singular[i].toLowerCase() === word[i].toLowerCase()
+    foldUmlaut(singular[i].toLowerCase()) === foldUmlaut(word[i].toLowerCase())
   ) {
     i++;
   }

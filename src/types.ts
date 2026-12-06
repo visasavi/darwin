@@ -51,6 +51,7 @@ export interface VerbInfo {
   separable?: boolean;
   government?: string; // Rektion, напр. "+Akk (etw.)"
   reflexive?: boolean;
+  reflexiveNote?: string; // исходный текст колонки Reflexiv, напр. "да (sich + Dat, reziprok)"
 }
 
 export interface AdjectiveInfo {
@@ -98,8 +99,7 @@ export interface WordEntry {
   de: DeInfo;
   ru: RuInfo;
   am: AmInfo;
-  description: string; // краткое значение (берём русский перевод как основной)
-  meaningDe?: string; // Bedeutung (DE), если отличается от description
+  description: string; // краткое значение (Bedeutung (DE) — в данных нет описания на русском)
   styleLevel?: string; // Stilebene
   subjectField?: string; // Fachgebiet
   note?: string; // Пояснение (нет эквивалента)

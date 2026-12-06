@@ -1,0 +1,5 @@
+{
+  "de": "de-DE-KatjaNeural",
+  "ru": "ru-RU-SvetlanaNeural",
+  "am": "TODO: проверить наличие нейросетевого голоса hy-AM в Azure Speech Studio / Google Cloud TTS"
+}

@@ -1,32 +1,49 @@
-# React + TypeScript + Vite
+# Словарь DE · RU · AM
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Веб-словарь с одним экраном: вводите немецкое слово (или его перевод на русский/армянский) и сразу
+видите карточку с переводами, транскрипцией, уровнем CEFR, грамматикой, примерами и графом
+коллокаций.
 
-Currently, two official plugins are available:
+Полное описание продукта и архитектуры — [PROJECT.md](PROJECT.md).
+Журнал итераций, принятые решения и бэклог известных ограничений — [ITERATIONS.md](ITERATIONS.md).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Запуск
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm install
+npm run build:data   # таблица → public/data/words.json (тестовая подвыборка, 43 слова)
+npm run dev          # http://localhost:5173
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Полный словарь (8669 слов) вместо тестовой подвыборки:
+
+```bash
+npm run build:data:full
+```
+
+## Структура
+
+См. раздел 8 [PROJECT.md](PROJECT.md). Исходная таблица — `data-source/words.xlsx`.
+
+## Принятые решения
+
+История решений и почему — в [ITERATIONS.md](ITERATIONS.md) («Принятые решения, итерация 1»).
+Коротко:
+
+- Языки приложения — **DE/RU/AM** (не RU/EN/DE, как в первоначальном плане): в реальной таблице
+  автора нет английского.
+- Уровень CEFR — список Goethe-Institut как основной источник, Netzverb как запасной (почти не
+  заполнен). Отсутствие уровня у слова — норма, не ошибка: словарь тематический, и большинство слов
+  выше B1.
+- Коллокации строятся эвристическим парсингом свободного текста (в таблице нет готового формата
+  «партнёр | часть речи | фраза = перевод») — известные неточности см. в бэклоге.
+- Озвучка пока работает только через голос браузера (Web Speech API) — ключа Azure Speech (TTS) ещё
+  нет, `scripts/build-audio.ts` — каркас без реальной генерации.
+
+## Известные ограничения
+
+Полный список — в [ITERATIONS.md](ITERATIONS.md), раздел «Бэклог». Главное:
+
+- Первая итерация использует подвыборку в 43 слова, не весь словарь.
+- Поиск по словоформам (лист «Wortformen» исходной таблицы) пока не подключён.
+- Озвучка (TTS) не настроена — нужен ключ Azure Speech от пользователя.

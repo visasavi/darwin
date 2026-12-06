@@ -1,0 +1,3532 @@
+{
+  "generatedAt": "2026-12-06T11:49:30.991Z",
+  "sourceFile": "data-source/words.xlsx",
+  "count": 43,
+  "entries": [
+    {
+      "id": "DE00001",
+      "lemma": "abbauen",
+      "meaningNumber": "1a",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "добывать (полезные ископаемые)",
+        "domain": "горное дело"
+      },
+      "am": {
+        "word": "արդյունահանել (օգտակար հանածոներ)",
+        "domain": "լեռնային գործ",
+        "needsReview": false
+      },
+      "description": "Bodenschätze fördern, gewinnen",
+      "examplesDe": [
+        {
+          "text": "Kohle, Erze abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "die abgebaute Rohbraunkohle",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Erze",
+          "partnerPos": "noun",
+          "text": "Erze abbauen",
+          "lang": "de"
+        },
+        {
+          "partner": "abgebaute",
+          "partnerPos": "other",
+          "text": "die abgebaute Rohbraunkohle",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "tags": [
+        "экономика"
+      ],
+      "slug": "abbauen-1a"
+    },
+    {
+      "id": "DE00002",
+      "lemma": "abbauen",
+      "meaningNumber": "1b",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "выработанный, отработанный (о штреке, шахте)",
+        "domain": "горное дело"
+      },
+      "am": {
+        "word": "շահագործված, սպառված (հորատանցքի, հանքի մասին)",
+        "domain": "լեռնային գործ",
+        "needsReview": false
+      },
+      "description": "(im Partizip II) restlos ausgebeutet (von Strecke, Zeche)",
+      "examplesDe": [
+        {
+          "text": "eine abgebaute Strecke, Zeche (= Strecke, Zeche, deren Bodenschätze restlos gefördert sind)",
+          "lang": "de"
+        },
+        {
+          "text": "Sie selber [sind] nichts als ein abgebauter Schacht […]",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "abgebaute",
+          "partnerPos": "other",
+          "text": "eine abgebaute Strecke",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-1b"
+    },
+    {
+      "id": "DE00003",
+      "lemma": "abbauen",
+      "meaningNumber": "2",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "разбирать, демонтировать (леса, палатку, оборудование)",
+        "domain": "техника"
+      },
+      "am": {
+        "word": "ապամոնտաժել, քանդել (փայտամածը, վրանը, սարքավորումը)",
+        "domain": "տեխնիկա",
+        "needsReview": false
+      },
+      "description": "etw. in Einzelteile zerlegen",
+      "examplesDe": [
+        {
+          "text": "ein Gerüst, eine Baracke, ein Zelt, Lager abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "eine Maschine, Fabrikanlage abbauen (= demontieren)",
+          "lang": "de"
+        },
+        {
+          "text": "Sie […] hatten die ehemalige Stellung der Deutschen hier so gründlich abgebaut […]",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Gerüst",
+          "partnerPos": "noun",
+          "text": "ein Gerüst",
+          "lang": "de"
+        },
+        {
+          "partner": "Baracke",
+          "partnerPos": "noun",
+          "text": "eine Baracke",
+          "lang": "de"
+        },
+        {
+          "partner": "Zelt",
+          "partnerPos": "noun",
+          "text": "ein Zelt",
+          "lang": "de"
+        },
+        {
+          "partner": "Lager",
+          "partnerPos": "noun",
+          "text": "Lager abbauen",
+          "lang": "de"
+        },
+        {
+          "partner": "Maschine",
+          "partnerPos": "noun",
+          "text": "eine Maschine",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-2"
+    },
+    {
+      "id": "DE00004",
+      "lemma": "abbauen",
+      "meaningNumber": "2●",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "расщеплять, разлагать (жиры, белки, алкоголь)",
+        "domain": "химия, биология"
+      },
+      "am": {
+        "word": "ճեղքել, քայքայել (ճարպերը, սպիտակուցները, ալկոհոլը)",
+        "domain": "քիմիա, կենսաբանություն",
+        "needsReview": false
+      },
+      "description": "Verbindungen zerlegen",
+      "subjectField": "химия",
+      "examplesDe": [
+        {
+          "text": "der menschliche Körper baut Fett, Eiweiß, Stärke ab",
+          "lang": "de"
+        },
+        {
+          "text": "den Alkohol im Blut abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "[…] Pilze bauen das Holz allmählich ab und verwenden die Abbauprodukte für den eigenen Aufbau […]",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "menschliche",
+          "partnerPos": "other",
+          "text": "der menschliche Körper baut Fett",
+          "lang": "de"
+        },
+        {
+          "partner": "Stärke",
+          "partnerPos": "noun",
+          "text": "Stärke ab",
+          "lang": "de"
+        },
+        {
+          "partner": "Alkohol",
+          "partnerPos": "noun",
+          "text": "den Alkohol im Blut abbauen",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-2x"
+    },
+    {
+      "id": "DE00005",
+      "lemma": "abbauen",
+      "meaningNumber": "3",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)",
+          "reflexive": true,
+          "reflexiveNote": "да (sich + Akk)"
+        }
+      },
+      "ru": {
+        "word": "сокращать, уменьшать",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "կրճատել, նվազեցնել",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "etw., sich verringern, etw. reduzieren",
+      "examplesDe": [],
+      "collocations": [],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-3"
+    },
+    {
+      "id": "DE00006",
+      "lemma": "abbauen",
+      "meaningNumber": "3a",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "ограничивать, урезать",
+        "domain": "экономика"
+      },
+      "am": {
+        "word": "սահմանափակել, կրճատել",
+        "domain": "տնտեսագիտություն",
+        "needsReview": false
+      },
+      "description": "etw. beschränken",
+      "examplesDe": [],
+      "collocations": [],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-3a"
+    },
+    {
+      "id": "DE00007",
+      "lemma": "abbauen",
+      "meaningNumber": "3aα",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (jmdn.)"
+        }
+      },
+      "ru": {
+        "word": "сокращать штат, увольнять персонал",
+        "domain": "трудовое право"
+      },
+      "am": {
+        "word": "կրճատել հաստիքները, աշխատանքից ազատել անձնակազմին",
+        "domain": "աշխատանքային իրավունք",
+        "needsReview": false
+      },
+      "description": "die Angestelltenzahl herabsetzen",
+      "examplesDe": [
+        {
+          "text": "ein großer Teil des Personals, der Beamten musste abgebaut werden",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "großer",
+          "partnerPos": "other",
+          "text": "ein großer Teil des Personals",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-3a-2"
+    },
+    {
+      "id": "DE00008",
+      "lemma": "abbauen",
+      "meaningNumber": "3aβ",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "снижать (зарплаты, цены, налоги)",
+        "domain": "экономика"
+      },
+      "am": {
+        "word": "իջեցնել (աշխատավարձերը, գները, հարկերը)",
+        "domain": "տնտեսագիտություն",
+        "needsReview": false
+      },
+      "description": "Zahlungen herabsetzen",
+      "examplesDe": [
+        {
+          "text": "Gehälter, Löhne, Preise, Steuern abbauen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Steuern",
+          "partnerPos": "noun",
+          "text": "Steuern abbauen",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-3a-3"
+    },
+    {
+      "id": "DE00009",
+      "lemma": "abbauen",
+      "meaningNumber": "3aγ",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "intransitiv"
+        }
+      },
+      "ru": {
+        "word": "слабеть, сдавать, терять силы",
+        "domain": "о человеке, о растениях"
+      },
+      "am": {
+        "word": "թուլանալ, ուժասպառ լինել, ուժերը կորցնել",
+        "domain": "մարդու մասին, բույսերի մասին",
+        "needsReview": false
+      },
+      "description": "schwächer werden, an Kräften einbüßen",
+      "examplesDe": [
+        {
+          "text": "der Mensch baut im Alter (körperlich) ab",
+          "lang": "de"
+        },
+        {
+          "text": "der Sportsmann baut ab",
+          "lang": "de"
+        },
+        {
+          "text": "die Kartoffel baut ab (= ihre Ertragsfähigkeit wird geringer)",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Sportsmann",
+          "partnerPos": "noun",
+          "text": "der Sportsmann baut ab",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "tags": [
+        "экономика"
+      ],
+      "slug": "abbauen-3a-4"
+    },
+    {
+      "id": "DE00010",
+      "lemma": "abbauen",
+      "meaningNumber": "3b",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abbauen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "bauen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapbaʊ̯ən]",
+        "verb": {
+          "present": "baut ab",
+          "preterite": "baute ab",
+          "participle": "hat abgebaut",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "постепенно ликвидировать, свёртывать (долги, вооружение, льготы)",
+        "domain": "экономика, политика"
+      },
+      "am": {
+        "word": "աստիճանաբար վերացնել, կրճատել (պարտքերը, սպառազինությունը, արտոնությունները)",
+        "domain": "տնտեսագիտություն, քաղաքականություն",
+        "needsReview": false
+      },
+      "description": "etw. vermindern mit dem Endziel der völligen Beseitigung",
+      "examplesDe": [
+        {
+          "text": "Ermäßigungen, Schulden (allmählich) abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "die Rüstung abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "(Vor)rechte, alte Freiheiten, den Hass, das Misstrauen abbauen",
+          "lang": "de"
+        },
+        {
+          "text": "Übelstände durch Reformen abbauen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Rüstung",
+          "partnerPos": "noun",
+          "text": "die Rüstung abbauen",
+          "lang": "de"
+        },
+        {
+          "partner": "alte",
+          "partnerPos": "other",
+          "text": "alte Freiheiten",
+          "lang": "de"
+        },
+        {
+          "partner": "Hass",
+          "partnerPos": "noun",
+          "text": "den Hass",
+          "lang": "de"
+        },
+        {
+          "partner": "Misstrauen",
+          "partnerPos": "noun",
+          "text": "das Misstrauen abbauen",
+          "lang": "de"
+        },
+        {
+          "partner": "Übelstände",
+          "partnerPos": "noun",
+          "text": "Übelstände durch Reformen abbauen",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu aufbauen",
+      "slug": "abbauen-3b"
+    },
+    {
+      "id": "DE00013",
+      "lemma": "Abberufung",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Abberufung",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Abberufung",
+        "plural": "die Abberufungen",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Abberufung",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Abberufung",
+            "kind": "root"
+          },
+          {
+            "text": "en",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈapbəʁuːfʊŋ]"
+      },
+      "ru": {
+        "word": "отзыв, освобождение от должности, смещение",
+        "domain": "право, госслужба"
+      },
+      "am": {
+        "word": "հետկանչ, պաշտոնից ազատում, պաշտոնանկություն",
+        "domain": "իրավունք, պետական ծառայություն",
+        "needsReview": false
+      },
+      "description": "Entzug eines Amtes, einer Dienststellung",
+      "examplesDe": [
+        {
+          "text": "die Abberufung des Gesandten, Abgeordneten",
+          "lang": "de"
+        },
+        {
+          "text": "»Die Forderung nach Abberufung des Flughafenchefs ist völlig unangemessen«, teilte die Zulassungsbehörde für den Flughafen gestern mit.",
+          "lang": "de"
+        },
+        {
+          "text": "Die Bestellung oder die Abberufung eines Geschäftsführers ist eine wichtige und elementare Entscheidung für eine Kapitalgesellschaft.",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Gesandten",
+          "partnerPos": "noun",
+          "text": "die Abberufung des Gesandten",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "entsprechend der Bedeutung von abberufen",
+      "wordFormation": "ab + Berufung",
+      "tags": [
+        "труд"
+      ],
+      "slug": "abberufung-1"
+    },
+    {
+      "id": "DE00015",
+      "lemma": "Abbildung",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Abbildung",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Abbildung",
+        "plural": "die Abbildungen",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Abbildung",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Abbildung",
+            "kind": "root"
+          },
+          {
+            "text": "en",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈapbɪldʊŋ]"
+      },
+      "ru": {
+        "word": "изображение, воспроизведение",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "պատկեր, վերարտադրում",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "das Abbilden, die bildliche Wiedergabe",
+      "examplesDe": [
+        {
+          "text": "der Autor legt Wert auf die Abbildung dieses Fotos (in seinem Aufsatz)",
+          "lang": "de"
+        },
+        {
+          "text": "Die Abbildung von Opfern und deren Angehörigen sei […] in der Regel unzulässig, urteilten die Beschwerdeausschüsse des Presserats.",
+          "lang": "de"
+        },
+        {
+          "text": "[…] Ende des Jahres will Google seinen Bilderdienst »Street View« für die 20 größten deutschen Städte starten. Und am Montag soll das Online‑Werkzeug aktiviert werden, mit dem sich per Mausklick gegen die Abbildung der heimischen Hausfassade protestieren lässt.",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "urteilten",
+          "partnerPos": "verb",
+          "text": "urteilten die Beschwerdeausschüsse des Presserats",
+          "lang": "de"
+        }
+      ],
+      "wordFormation": "ab + Bildung",
+      "tags": [
+        "образование"
+      ],
+      "slug": "abbildung-1"
+    },
+    {
+      "id": "DE00023",
+      "lemma": "abfinden",
+      "meaningNumber": "1b",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "abfinden",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "finden",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapfɪndn̩]",
+        "verb": {
+          "present": "findet ab",
+          "preterite": "fand ab",
+          "participle": "hat abgefunden",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "sich bei jmdm. (für etw.) abfinden",
+          "reflexive": true,
+          "reflexiveNote": "да (sich + Akk)"
+        }
+      },
+      "ru": {
+        "word": "отблагодарить, отплатить за услугу",
+        "domain": "региональное (восточносредненемецкое)"
+      },
+      "am": {
+        "word": "շնորհակալություն հայտնել, փոխհատուցել ծառայության դիմաց",
+        "domain": "տարածքային (արևելյան միջին գերմաներեն)",
+        "styleNote": "բարբառ.",
+        "needsReview": false
+      },
+      "description": "sich bei jmdm. erkenntlich zeigen, revanchieren",
+      "styleLevel": "обл.",
+      "subjectField": "besonders ostmitteldeutsch",
+      "examplesDe": [
+        {
+          "text": "ich werde mich bei Gelegenheit (dafür) abfinden",
+          "lang": "de"
+        },
+        {
+          "text": "ich werde mich bei ihm abfinden",
+          "lang": "de"
+        }
+      ],
+      "collocations": [],
+      "slug": "abfinden-1b"
+    },
+    {
+      "id": "DE00025",
+      "lemma": "Abfindung",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Abfindung",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Abfindung",
+        "plural": "die Abfindungen",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Abfindung",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Abfindung",
+            "kind": "root"
+          },
+          {
+            "text": "en",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈapfɪndʊŋ]"
+      },
+      "ru": {
+        "word": "единовременная выплата (или передача имущества) в погашение правовых притязаний; отступное",
+        "domain": "право"
+      },
+      "am": {
+        "word": "միանվագ վճարում (կամ գույքի փոխանցում)՝ իրավական պահանջների մարման համար. փոխհատուցում",
+        "domain": "իրավունք",
+        "needsReview": false
+      },
+      "description": "einmalige Zahlung (oder Überlassung von Vermögenswerten), mit der Rechtsansprüche abgegolten werden",
+      "examplesDe": [
+        {
+          "text": "eine fürstliche, großzügige, stattliche, üppige Abfindung",
+          "lang": "de"
+        },
+        {
+          "text": "eine Abfindung erhalten, zahlen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "fürstliche",
+          "partnerPos": "other",
+          "text": "eine fürstliche",
+          "lang": "de"
+        },
+        {
+          "partner": "üppige",
+          "partnerPos": "other",
+          "text": "üppige Abfindung",
+          "lang": "de"
+        },
+        {
+          "partner": "erhalten",
+          "partnerPos": "verb",
+          "text": "eine Abfindung erhalten",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Synonym zu Abfertigung",
+      "wordFormation": "ab + Findung",
+      "tags": [
+        "право"
+      ],
+      "slug": "abfindung-1"
+    },
+    {
+      "id": "DE00029",
+      "lemma": "Abgabe",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Abgabe",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Abgabe",
+        "plural": "die Abgaben",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Abgabe",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Abgabe",
+            "kind": "root"
+          },
+          {
+            "text": "n",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈapɡaːbə]"
+      },
+      "ru": {
+        "word": "сдача, подача (работы в установленное место)",
+        "domain": "делопроизводство"
+      },
+      "am": {
+        "word": "հանձնում, ներկայացում (աշխատանքի՝ սահմանված վայր)",
+        "domain": "գործավարություն",
+        "needsReview": false
+      },
+      "description": "das Abliefern (einer Sache o. Ä. an einer dafür bestimmten Stelle)",
+      "examplesDe": [
+        {
+          "text": "die pünktliche, rechtzeitige Abgabe der Arbeit",
+          "lang": "de"
+        },
+        {
+          "text": "die (richtige) Abgabe der (bestellten) Ware, des Briefes, Telegrammes, Stimmzettels",
+          "lang": "de"
+        },
+        {
+          "text": "die Abgabe des Gepäcks (zur Aufbewahrung) am Schalter",
+          "lang": "de"
+        },
+        {
+          "text": "die Abgabe (= Rückgabe) der (geliehenen) Bücher",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "pünktliche",
+          "partnerPos": "other",
+          "text": "die pünktliche",
+          "lang": "de"
+        },
+        {
+          "partner": "rechtzeitige",
+          "partnerPos": "other",
+          "text": "rechtzeitige Abgabe der Arbeit",
+          "lang": "de"
+        },
+        {
+          "partner": "Briefes",
+          "partnerPos": "noun",
+          "text": "des Briefes",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Oberbegriff zu ²Steuer, Gebühr (a), Geldbuße, Zehnte",
+      "wordFormation": "ab + Gabe",
+      "tags": [
+        "труд"
+      ],
+      "slug": "abgabe-1"
+    },
+    {
+      "id": "DE00043",
+      "lemma": "Abhilfe",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Abhilfe",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Abhilfe",
+        "pluralNote": "kein Plural",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Abhilfe",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaphɪlfə]"
+      },
+      "ru": {
+        "word": "устранение недостатка, исправление положения",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "թերության վերացում, իրավիճակի շտկում",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "Beseitigung eines Übelstandes",
+      "examplesDe": [
+        {
+          "text": "dringende, schnelle, sofortige, unverzügliche Abhilfe",
+          "lang": "de"
+        },
+        {
+          "text": "Abhilfe tut not",
+          "lang": "de"
+        },
+        {
+          "text": "Abhilfe versprechen",
+          "lang": "de"
+        },
+        {
+          "text": "auf Abhilfe sinnen, dringen, bedacht sein",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "unverzügliche",
+          "partnerPos": "other",
+          "text": "unverzügliche Abhilfe",
+          "lang": "de"
+        },
+        {
+          "partner": "tut",
+          "partnerPos": "other",
+          "text": "Abhilfe tut not",
+          "lang": "de"
+        },
+        {
+          "partner": "versprechen",
+          "partnerPos": "verb",
+          "text": "Abhilfe versprechen",
+          "lang": "de"
+        },
+        {
+          "partner": "auf",
+          "partnerPos": "other",
+          "text": "auf Abhilfe sinnen",
+          "lang": "de"
+        },
+        {
+          "partner": "bedacht",
+          "partnerPos": "other",
+          "text": "bedacht sein",
+          "lang": "de"
+        }
+      ],
+      "wordFormation": "ab + Hilfe",
+      "slug": "abhilfe-1"
+    },
+    {
+      "id": "DE00044",
+      "lemma": "abhängig",
+      "meaningNumber": "1",
+      "pos": "adj",
+      "posRaw": "Adjektiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abhängig",
+        "parts": [
+          {
+            "text": "abhängig",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaphɛŋɪç]",
+        "adjective": {
+          "comparative": "abhängiger",
+          "superlative": "am abhängigsten"
+        }
+      },
+      "ru": {
+        "word": "зависимый, несамостоятельный",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "կախյալ, ոչ ինքնուրույն",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "auf jmdn., etw. angewiesen, an jmdn., etw. gebunden; nicht selbstständig",
+      "examplesDe": [
+        {
+          "text": "eine abhängige Beschäftigung, Erwerbstätigkeit, Stellung",
+          "lang": "de"
+        },
+        {
+          "text": "ein abhängiges Arbeitsverhältnis, Beschäftigungsverhältnis",
+          "lang": "de"
+        },
+        {
+          "text": "ein abhängiger Arbeitnehmer, Lohnarbeiter",
+          "lang": "de"
+        },
+        {
+          "text": "ein abhängiger Satellitenstaat",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "abhängige",
+          "partnerPos": "other",
+          "text": "eine abhängige Beschäftigung",
+          "lang": "de"
+        },
+        {
+          "partner": "abhängiges",
+          "partnerPos": "other",
+          "text": "ein abhängiges Arbeitsverhältnis",
+          "lang": "de"
+        },
+        {
+          "partner": "abhängiger",
+          "partnerPos": "other",
+          "text": "ein abhängiger Arbeitnehmer",
+          "lang": "de"
+        },
+        {
+          "partner": "abhängiger",
+          "partnerPos": "other",
+          "text": "ein abhängiger Satellitenstaat",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "entsprechend der Bedeutung von ¹abhängen",
+      "slug": "abhangig-1"
+    },
+    {
+      "id": "DE00050",
+      "lemma": "abhängig",
+      "meaningNumber": "2b",
+      "pos": "adj",
+      "posRaw": "Adjektiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "abhängig",
+        "parts": [
+          {
+            "text": "abhängig",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaphɛŋɪç]"
+      },
+      "ru": {
+        "word": "придаточный, зависимый (о предложении)",
+        "domain": "лингвистика"
+      },
+      "am": {
+        "word": "երկրորդական, կախյալ (նախադասության մասին)",
+        "domain": "լեզվաբանություն",
+        "needsReview": false
+      },
+      "description": "(vom Satz) einem anderen Satz untergeordnet",
+      "subjectField": "лингвистика",
+      "examplesDe": [
+        {
+          "text": "ein abhängiger Satz (= untergeordneter Satz)",
+          "lang": "de"
+        },
+        {
+          "text": "In all meinen zur Illustration ausgewählten Beispielen ist nun unstrittig, dass der jeweils letzte (und am tiefsten eingebettete) Satz ein abhängiger Satz ist, der von der Konjunktion dass eingeleitet wird.",
+          "lang": "de"
+        },
+        {
+          "text": "Bei mir gibt es einige bewußt komponierte Prosafragmente, die einen einzigen Satz bilden und sich über drei, vier und sogar – in einem der Romane über sieben Seiten des Manuskripts erstrecken. […] Es gibt wohl nichts Schlimmeres im Deutschen […] als einen solchen stilistischen, dunklen, stickigen Abschnitt voller emotionaler Hindernisse",
+          "lang": "de"
+        },
+        {
+          "text": "denn [darin] […] lauert […] die gefährlichste Fallgrube für die deutsche Sprache, nämlich die Grammatik der zusammengesetzten und scheinbar abhängigen Sätze.",
+          "lang": "de"
+        },
+        {
+          "text": "»Wenn ich reich gewesen wäre, hätte ich mir eine Bibliothek gekauft.« Mit solchen Bedingungssätzen behilft sich die Sprache besonders, wenn die psychologische Ursache oder das Motiv durch einen abhängigen Satz ausgedrückt werden soll.",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "stickigen",
+          "partnerPos": "verb",
+          "text": "stickigen Abschnitt voller emotionaler Hindernisse",
+          "lang": "de"
+        },
+        {
+          "partner": "Wenn",
+          "partnerPos": "noun",
+          "text": "Wenn ich reich gewesen wäre",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "entsprechend der Bedeutung von ¹abhängen",
+      "slug": "abhangig-2b"
+    },
+    {
+      "id": "DE00062",
+      "lemma": "ablehnen",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "ablehnen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "lehnen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapleːnən]",
+        "verb": {
+          "present": "lehnt ab",
+          "preterite": "lehnte ab",
+          "participle": "hat abgelehnt",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw., jmdn.)",
+          "reflexive": true,
+          "reflexiveNote": "да (sich + Akk)"
+        }
+      },
+      "ru": {
+        "word": "отклонять, отвергать (что-л. или кого-л.)",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "մերժել, չընդունել (ինչ-որ բան կամ ինչ-որ մեկին)",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "etw., jmdn. abweisen",
+      "examplesDe": [
+        {
+          "text": "etw., jmdn. scharf, schroff, brüsk, leidenschaftlich, rundweg, (kurz) entschlossen, glatt ablehnen",
+          "lang": "de"
+        },
+        {
+          "text": "etw., jmdn. von vornherein, mit Entschiedenheit, Nachdruck, nach reiflicher Überlegung ablehnen",
+          "lang": "de"
+        },
+        {
+          "text": "sich ablehnend verhalten",
+          "lang": "de"
+        },
+        {
+          "text": "ein ablehnendes Gesicht, eine ablehnende Miene, Haltung zeigen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "jmdn",
+          "partnerPos": "other",
+          "text": "jmdn. scharf",
+          "lang": "de"
+        },
+        {
+          "partner": "glatt",
+          "partnerPos": "other",
+          "text": "glatt ablehnen",
+          "lang": "de"
+        },
+        {
+          "partner": "jmdn",
+          "partnerPos": "other",
+          "text": "jmdn. von vornherein",
+          "lang": "de"
+        },
+        {
+          "partner": "mit",
+          "partnerPos": "other",
+          "text": "mit Entschiedenheit",
+          "lang": "de"
+        },
+        {
+          "partner": "nach",
+          "partnerPos": "other",
+          "text": "nach reiflicher Überlegung ablehnen",
+          "lang": "de"
+        },
+        {
+          "partner": "sich",
+          "partnerPos": "other",
+          "text": "sich ablehnend verhalten",
+          "lang": "de"
+        }
+      ],
+      "slug": "ablehnen-1"
+    },
+    {
+      "id": "DE00096",
+      "lemma": "absagen",
+      "meaningNumber": "1a",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "absagen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "sagen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapzaːɡn̩]",
+        "verb": {
+          "present": "sagt ab",
+          "preterite": "sagte ab",
+          "participle": "hat abgesagt",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "отменять мероприятие",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "չեղարկել միջոցառումը",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "eine Veranstaltung nicht stattfinden lassen",
+      "examplesDe": [
+        {
+          "text": "die Sitzung, Konferenz, den Vortrag absagen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Sitzung",
+          "partnerPos": "noun",
+          "text": "die Sitzung",
+          "lang": "de"
+        },
+        {
+          "partner": "Vortrag",
+          "partnerPos": "noun",
+          "text": "den Vortrag absagen",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu zusagen",
+      "slug": "absagen-1a"
+    },
+    {
+      "id": "DE00105",
+      "lemma": "abschließen",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "abschließen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "schließen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapʃliːsn̩]",
+        "verb": {
+          "present": "schließt ab",
+          "preterite": "schloss ab",
+          "participle": "hat abgeschlossen",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.); (vor jmdm.)"
+        }
+      },
+      "ru": {
+        "word": "запирать на ключ",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "կողպել բանալիով",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "etw. mit einem Schlüssel zuschließen",
+      "examplesDe": [
+        {
+          "text": "jmd. schließt (etw.) ab",
+          "lang": "de"
+        },
+        {
+          "text": "die Tür abschließen",
+          "lang": "de"
+        },
+        {
+          "text": "das Zimmer, die Wohnung, das Haus (vor jmdm., hinter sich, von innen) abschließen",
+          "lang": "de"
+        },
+        {
+          "text": "den Schrank, das (Schub)fach, den Koffer abschließen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Tür",
+          "partnerPos": "noun",
+          "text": "die Tür abschließen",
+          "lang": "de"
+        },
+        {
+          "partner": "Zimmer",
+          "partnerPos": "noun",
+          "text": "das Zimmer",
+          "lang": "de"
+        },
+        {
+          "partner": "Wohnung",
+          "partnerPos": "noun",
+          "text": "die Wohnung",
+          "lang": "de"
+        },
+        {
+          "partner": "Schrank",
+          "partnerPos": "noun",
+          "text": "den Schrank",
+          "lang": "de"
+        },
+        {
+          "partner": "Koffer",
+          "partnerPos": "noun",
+          "text": "den Koffer abschließen",
+          "lang": "de"
+        }
+      ],
+      "slug": "abschliessen-1"
+    },
+    {
+      "id": "DE00139",
+      "lemma": "abweichen",
+      "homonym": "I",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "abweichen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "weichen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapvaɪ̯çən]",
+        "verb": {
+          "present": "weicht ab",
+          "preterite": "weichte ab",
+          "participle": "hat abgeweicht",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "размачивать и отделять (что-л. влагой)",
+        "domain": "быт, техника"
+      },
+      "am": {
+        "word": "թրջել և անջատել (ինչ-որ բան խոնավությամբ)",
+        "domain": "կենցաղ, տեխնիկա",
+        "needsReview": false
+      },
+      "description": "etw. durch Feuchtigkeit weich machen und ablösen",
+      "examplesDe": [
+        {
+          "text": "eine Briefmarke, ein Pflaster abweichen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Briefmarke",
+          "partnerPos": "noun",
+          "text": "eine Briefmarke",
+          "lang": "de"
+        },
+        {
+          "partner": "Pflaster",
+          "partnerPos": "noun",
+          "text": "ein Pflaster abweichen",
+          "lang": "de"
+        }
+      ],
+      "slug": "abweichen-i-1"
+    },
+    {
+      "id": "DE00166",
+      "lemma": "Achtsamkeit",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Achtsamkeit",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Achtsamkeit",
+        "pluralNote": "kein Plural",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Achtsamkeit",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaxtzaːmkaɪ̯t]"
+      },
+      "ru": {
+        "word": "внимательность, осознанное восприятие",
+        "domain": "психология, общее"
+      },
+      "am": {
+        "word": "ուշադրություն, գիտակցված ընկալում",
+        "domain": "հոգեբանություն, ընդհանուր",
+        "needsReview": false
+      },
+      "description": "Aufmerksamkeit gegenüber jmdm. oder etw.; bewusste Wahrnehmung, Beachtung von jmdm. oder etw.",
+      "examplesDe": [
+        {
+          "text": "eine besondere Achtsamkeit",
+          "lang": "de"
+        },
+        {
+          "text": "[eine besondere, größere, viel] Achtsamkeit verlangen",
+          "lang": "de"
+        },
+        {
+          "text": "zu [mehr] Achtsamkeit raten, aufrufen",
+          "lang": "de"
+        },
+        {
+          "text": "Achtsamkeit ist zwar ein ziemlich ausgehöhltes Modewort, aber genau darauf kommt es der Naturpädagogik an. Kinder sollen ihre Umwelt bewusst und sinnlich wahrnehmen und dadurch auch mit den anderen Menschen, der Gesellschaft achtsamer umgehen […].",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "besondere",
+          "partnerPos": "other",
+          "text": "eine besondere Achtsamkeit",
+          "lang": "de"
+        },
+        {
+          "partner": "[eine",
+          "partnerPos": "other",
+          "text": "[eine besondere",
+          "lang": "de"
+        },
+        {
+          "partner": "viel]",
+          "partnerPos": "other",
+          "text": "viel] Achtsamkeit verlangen",
+          "lang": "de"
+        },
+        {
+          "partner": "zu",
+          "partnerPos": "other",
+          "text": "zu [mehr] Achtsamkeit raten",
+          "lang": "de"
+        },
+        {
+          "partner": "Gesellschaft",
+          "partnerPos": "noun",
+          "text": "der Gesellschaft achtsamer umgehen […]",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu Achtlosigkeit",
+      "slug": "achtsamkeit-1"
+    },
+    {
+      "id": "DE00202",
+      "lemma": "aktiv",
+      "meaningNumber": "1",
+      "pos": "adj",
+      "posRaw": "Adjektiv",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "aktiv",
+        "parts": [
+          {
+            "text": "aktiv",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[akˈtiːf]",
+        "adjective": {
+          "comparative": "aktiver",
+          "superlative": "am aktivsten"
+        }
+      },
+      "ru": {
+        "word": "активный (в противоположность пассивному)",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "ակտիվ (ի հակադրություն պասիվի)",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "selbst handelnd, tätig, nicht passiv",
+      "examplesDe": [],
+      "collocations": [],
+      "synonyms": "in gegensätzlicher Bedeutung zu passiv",
+      "slug": "aktiv-1"
+    },
+    {
+      "id": "DE00210",
+      "lemma": "aktiv",
+      "meaningNumber": "2",
+      "pos": "adj",
+      "posRaw": "Adjektiv",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "aktiv",
+        "parts": [
+          {
+            "text": "aktiv",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[akˈtiːf]"
+      },
+      "ru": {
+        "word": "действующий спортсмен",
+        "domain": "спорт"
+      },
+      "am": {
+        "word": "գործող մարզիկ",
+        "domain": "սպորտ",
+        "needsReview": false
+      },
+      "description": "Sportler, der an den Übungen und Wettkämpfen einer Sportgemeinschaft teilnimmt",
+      "subjectField": "спорт",
+      "examplesDe": [
+        {
+          "text": "ein aktiver Sportler, ein Aktiver (= Sportler, der an den Übungen und Wettkämpfen einer Sportgemeinschaft teilnimmt)",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "aktiver",
+          "partnerPos": "other",
+          "text": "ein aktiver Sportler",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "in gegensätzlicher Bedeutung zu passiv",
+      "tags": [
+        "общество"
+      ],
+      "slug": "aktiv-2"
+    },
+    {
+      "id": "DE00219",
+      "lemma": "aktuell",
+      "meaningNumber": "1",
+      "pos": "adj",
+      "posRaw": "Adjektiv",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "aktuell",
+        "parts": [
+          {
+            "text": "aktuell",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[aktuˈɛl]",
+        "adjective": {
+          "comparative": "aktueller",
+          "superlative": "am aktuellsten"
+        }
+      },
+      "ru": {
+        "word": "актуальный, значимый для настоящего момента",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "արդիական, ներկա պահի համար նշանակալի",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "gegenwärtig vorhanden, bedeutsam für die unmittelbare Gegenwart, gegenwartsbezogen, ‑nah, zeitnah, zeitgemäß",
+      "examplesDe": [],
+      "collocations": [],
+      "slug": "aktuell-1"
+    },
+    {
+      "id": "DE00258",
+      "lemma": "Amt",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Amt",
+        "article": "das",
+        "genus": "neutrum",
+        "genitive": "des Amt(e)s",
+        "plural": "die Ämter",
+        "parts": [
+          {
+            "text": "das",
+            "kind": "article",
+            "gender": "das"
+          },
+          {
+            "text": "Amt",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Ämt",
+            "kind": "root"
+          },
+          {
+            "text": "er",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈamt]"
+      },
+      "ru": {
+        "word": "должность, пост, круг обязанностей",
+        "domain": "госслужба, высокий стиль"
+      },
+      "am": {
+        "word": "պաշտոն, պոստ, պարտականությունների շրջանակ",
+        "domain": "պետական ծառայություն, բարձր ոճ",
+        "needsReview": false
+      },
+      "description": "Dienststellung, Wirkungskreis",
+      "examplesDe": [
+        {
+          "text": "ein verantwortungsvolles, hohes, öffentliches, weltliches, geistliches Amt",
+          "lang": "de"
+        },
+        {
+          "text": "ein einträgliches Amt",
+          "lang": "de"
+        },
+        {
+          "text": "das Amt des Ministers, Richters, Priesters, Schriftführers, Kassierers",
+          "lang": "de"
+        },
+        {
+          "text": "sein Vorgänger im Amt",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "verantwortungsvolles",
+          "partnerPos": "other",
+          "text": "ein verantwortungsvolles",
+          "lang": "de"
+        },
+        {
+          "partner": "geistliches",
+          "partnerPos": "other",
+          "text": "geistliches Amt",
+          "lang": "de"
+        },
+        {
+          "partner": "einträgliches",
+          "partnerPos": "other",
+          "text": "ein einträgliches Amt",
+          "lang": "de"
+        },
+        {
+          "partner": "Ministers",
+          "partnerPos": "noun",
+          "text": "das Amt des Ministers",
+          "lang": "de"
+        },
+        {
+          "partner": "sein",
+          "partnerPos": "other",
+          "text": "sein Vorgänger im Amt",
+          "lang": "de"
+        }
+      ],
+      "tags": [
+        "труд"
+      ],
+      "slug": "amt-1"
+    },
+    {
+      "id": "DE00274",
+      "lemma": "analysieren",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "analysieren",
+        "parts": [
+          {
+            "text": "analysieren",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[analyˈziːʁən]",
+        "verb": {
+          "present": "analysiert",
+          "preterite": "analysierte",
+          "participle": "hat analysiert",
+          "auxiliary": "haben",
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "анализировать, подвергать анализу",
+        "domain": "наука"
+      },
+      "am": {
+        "word": "վերլուծել, ենթարկել վերլուծության",
+        "domain": "գիտություն",
+        "needsReview": false
+      },
+      "description": "etw. zergliedernd untersuchen",
+      "examplesDe": [
+        {
+          "text": "eine Lösung, einen Stoff chemisch analysieren",
+          "lang": "de"
+        },
+        {
+          "text": "einen Satz analysieren",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Lösung",
+          "partnerPos": "noun",
+          "text": "eine Lösung",
+          "lang": "de"
+        },
+        {
+          "partner": "Stoff",
+          "partnerPos": "noun",
+          "text": "einen Stoff chemisch analysieren",
+          "lang": "de"
+        },
+        {
+          "partner": "Satz",
+          "partnerPos": "noun",
+          "text": "einen Satz analysieren",
+          "lang": "de"
+        }
+      ],
+      "slug": "analysieren-1"
+    },
+    {
+      "id": "DE00310",
+      "lemma": "anheben",
+      "homonym": "I",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "anheben",
+        "parts": [
+          {
+            "text": "an",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "heben",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈanheːbn̩]",
+        "verb": {
+          "present": "hebt an",
+          "preterite": "hob an",
+          "participle": "hat angehoben",
+          "auxiliary": "haben",
+          "separablePrefix": "an",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "приподнимать, поднимать немного",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "մի փոքր բարձրացնել, թեթևակի բարձրացնել",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "etw. ein wenig in die Höhe heben",
+      "examplesDe": [
+        {
+          "text": "jmd., etw. hebt etw. an",
+          "lang": "de"
+        },
+        {
+          "text": "die Kiste, den Schrank, Schreibtisch anheben",
+          "lang": "de"
+        },
+        {
+          "text": "das Glas, die Tasse (zum Trinken) anheben",
+          "lang": "de"
+        },
+        {
+          "text": "die Augenbrauen, Schultern, Knie (leicht) anheben (= hochziehen)",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "etw",
+          "partnerPos": "other",
+          "text": "etw. hebt etw. an",
+          "lang": "de"
+        },
+        {
+          "partner": "Kiste",
+          "partnerPos": "noun",
+          "text": "die Kiste",
+          "lang": "de"
+        },
+        {
+          "partner": "Schrank",
+          "partnerPos": "noun",
+          "text": "den Schrank",
+          "lang": "de"
+        },
+        {
+          "partner": "Schreibtisch",
+          "partnerPos": "noun",
+          "text": "Schreibtisch anheben",
+          "lang": "de"
+        },
+        {
+          "partner": "Glas",
+          "partnerPos": "noun",
+          "text": "das Glas",
+          "lang": "de"
+        },
+        {
+          "partner": "Augenbrauen",
+          "partnerPos": "noun",
+          "text": "die Augenbrauen",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Synonym zu erhöhen",
+      "slug": "anheben-i-1"
+    },
+    {
+      "id": "DE00321",
+      "lemma": "Anlage",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Anlage",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Anlage",
+        "plural": "die Anlagen",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Anlage",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Anlage",
+            "kind": "root"
+          },
+          {
+            "text": "n",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈanlaːɡə]"
+      },
+      "ru": {
+        "word": "планомерное создание, устройство чего-либо",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "ինչ-որ բանի պլանաչափ ստեղծում, կառուցում",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "das planvolle Errichten, Gestalten von etw.",
+      "examplesDe": [
+        {
+          "text": "Dennoch leben die Tiere nach Angaben des WWF durch den zunehmenden Bau von Strassen und Siedlungen und die Anlage von Äckern voneinander isoliert",
+          "lang": "de"
+        },
+        {
+          "text": "das macht es für sie schwerer, einander während der nur wenige Tage dauernden Paarungszeit zu finden.",
+          "lang": "de"
+        },
+        {
+          "text": "In der Klimaschutzdebatte gilt das Aufforsten als eine wirksame Maßnahme, um der Atmosphäre Kohlendioxid zu entziehen. Jetzt aber warnt ein internationales Wissenschaftlerteam davor, allzu blauäugig auf die Anlage von riesigen Plantagen zu setzen.",
+          "lang": "de"
+        },
+        {
+          "text": "Land […] das zur Anlage von Feldern und Gärten geeignet gewesen wäre",
+          "lang": "de"
+        }
+      ],
+      "collocations": [],
+      "slug": "anlage-1"
+    },
+    {
+      "id": "DE00336",
+      "lemma": "Anleitung",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Anleitung",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Anleitung",
+        "plural": "die Anleitungen",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Anleitung",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Anleitung",
+            "kind": "root"
+          },
+          {
+            "text": "en",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈanlaɪ̯tʊŋ]"
+      },
+      "ru": {
+        "word": "инструктаж, руководство",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "հրահանգավորում, ուղեցույց",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "Unterweisung",
+      "examplesDe": [
+        {
+          "text": "jmdm. Anleitungen geben",
+          "lang": "de"
+        },
+        {
+          "text": "methodische Anleitungen",
+          "lang": "de"
+        },
+        {
+          "text": "unter der Anleitung des Lehrers",
+          "lang": "de"
+        },
+        {
+          "text": "etw. mit, ohne Anleitung ausführen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "jmdm",
+          "partnerPos": "other",
+          "text": "jmdm. Anleitungen geben",
+          "lang": "de"
+        },
+        {
+          "partner": "methodische",
+          "partnerPos": "other",
+          "text": "methodische Anleitungen",
+          "lang": "de"
+        },
+        {
+          "partner": "unter",
+          "partnerPos": "other",
+          "text": "unter der Anleitung des Lehrers",
+          "lang": "de"
+        },
+        {
+          "partner": "etw",
+          "partnerPos": "other",
+          "text": "etw. mit",
+          "lang": "de"
+        },
+        {
+          "partner": "ohne",
+          "partnerPos": "other",
+          "text": "ohne Anleitung ausführen",
+          "lang": "de"
+        }
+      ],
+      "tags": [
+        "управление"
+      ],
+      "slug": "anleitung-1"
+    },
+    {
+      "id": "DE00393",
+      "lemma": "Anspruch",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Anspruch",
+        "article": "der",
+        "genus": "maskulin",
+        "genitive": "des Anspruch(e)s",
+        "plural": "die Ansprüche",
+        "parts": [
+          {
+            "text": "der",
+            "kind": "article",
+            "gender": "der"
+          },
+          {
+            "text": "Anspruch",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Ansprüch",
+            "kind": "root"
+          },
+          {
+            "text": "e",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈanʃpʁʊx]"
+      },
+      "ru": {
+        "word": "(обоснованное) требование, притязание",
+        "domain": "право"
+      },
+      "am": {
+        "word": "(հիմնավոր) պահանջ, հավակնություն",
+        "domain": "իրավունք",
+        "needsReview": false
+      },
+      "description": "(berechtigte) Forderung",
+      "examplesDe": [],
+      "collocations": [],
+      "tags": [
+        "право"
+      ],
+      "slug": "anspruch-1"
+    },
+    {
+      "id": "DE00428",
+      "lemma": "antworten",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "A1",
+        "display": "A1"
+      },
+      "de": {
+        "word": "antworten",
+        "parts": [
+          {
+            "text": "antworten",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈantvɔʁtn̩]",
+        "verb": {
+          "present": "antwortet",
+          "preterite": "antwortete",
+          "participle": "hat geantwortet",
+          "auxiliary": "haben",
+          "government": "+Dat (jmdm.); auf etw. (Akk)"
+        }
+      },
+      "ru": {
+        "word": "отвечать",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "պատասխանել",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "(mündlich, schriftlich) erwidern, eine Antwort geben",
+      "examplesDe": [
+        {
+          "text": "einsilbig, kühl, bissig, trocken, schlagfertig, klipp und klar, ausführlich, zerstreut, ausweichend, betreten antworten",
+          "lang": "de"
+        },
+        {
+          "text": "ablehnend, bejahend, zustimmend antworten",
+          "lang": "de"
+        },
+        {
+          "text": "antworte (mir) auf meine Frage!",
+          "lang": "de"
+        },
+        {
+          "text": "ich habe (ihm) noch nicht (auf seine E-Mail) geantwortet",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "klipp",
+          "partnerPos": "other",
+          "text": "klipp und klar",
+          "lang": "de"
+        },
+        {
+          "partner": "betreten",
+          "partnerPos": "verb",
+          "text": "betreten antworten",
+          "lang": "de"
+        },
+        {
+          "partner": "zustimmend",
+          "partnerPos": "other",
+          "text": "zustimmend antworten",
+          "lang": "de"
+        }
+      ],
+      "slug": "antworten-1"
+    },
+    {
+      "id": "DE00469",
+      "lemma": "Apparat",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "Apparat",
+        "article": "der",
+        "genus": "maskulin",
+        "genitive": "des Apparat(e)s",
+        "plural": "die Apparate",
+        "parts": [
+          {
+            "text": "der",
+            "kind": "article",
+            "gender": "der"
+          },
+          {
+            "text": "Apparat",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Apparat",
+            "kind": "root"
+          },
+          {
+            "text": "e",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[apaˈʁaːt]"
+      },
+      "ru": {
+        "word": "аппарат, прибор",
+        "domain": "техника"
+      },
+      "am": {
+        "word": "ապարատ, սարք",
+        "domain": "տեխնիկա",
+        "needsReview": false
+      },
+      "description": "Gerät, das bestimmte Funktionen erfüllt",
+      "examplesDe": [
+        {
+          "text": "Apparate bauen",
+          "lang": "de"
+        },
+        {
+          "text": "den Apparat einschalten, ausschalten, abschalten, anstellen, abstellen",
+          "lang": "de"
+        },
+        {
+          "text": "den Apparat einstellen, bedienen",
+          "lang": "de"
+        },
+        {
+          "text": "der Apparat funktioniert, läuft, spielt",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Apparate",
+          "partnerPos": "noun",
+          "text": "Apparate bauen",
+          "lang": "de"
+        },
+        {
+          "partner": "einschalten",
+          "partnerPos": "verb",
+          "text": "den Apparat einschalten",
+          "lang": "de"
+        },
+        {
+          "partner": "einstellen",
+          "partnerPos": "verb",
+          "text": "den Apparat einstellen",
+          "lang": "de"
+        },
+        {
+          "partner": "funktioniert",
+          "partnerPos": "other",
+          "text": "der Apparat funktioniert",
+          "lang": "de"
+        }
+      ],
+      "wordFormation": "Pa + Rat",
+      "slug": "apparat-1"
+    },
+    {
+      "id": "DE00493",
+      "lemma": "arbeiten",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {
+        "goethe": "A1",
+        "display": "A1"
+      },
+      "de": {
+        "word": "arbeiten",
+        "parts": [
+          {
+            "text": "arbeiten",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaʁbaɪ̯tn̩]",
+        "verb": {
+          "present": "arbeitet",
+          "preterite": "arbeitete",
+          "participle": "hat gearbeitet",
+          "auxiliary": "haben",
+          "government": "intransitiv"
+        }
+      },
+      "ru": {
+        "word": "работать, трудиться",
+        "domain": "общее"
+      },
+      "am": {
+        "word": "աշխատել, տքնել",
+        "domain": "ընդհանուր",
+        "needsReview": false
+      },
+      "description": "(körperlich, geistig) Arbeit leisten, (produktiv) tätig sein",
+      "examplesDe": [
+        {
+          "text": "fleißig, eifrig, emsig, unermüdlich, unverdrossen, beharrlich, gern, ernsthaft, ruhig, sachlich, diszipliniert, begeistert, aktiv, intensiv, sorgfältig, gewissenhaft, zäh, fieberhaft, verbissen, schnell, zügig, flott, flink, angestrengt, angespannt, rastlos, unablässig, schwer, hart, schlecht, flüchtig, liederlich, nachlässig, unlustig, langsam arbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "tüchtig arbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "mit (großer) Hingabe, unter Druck, bis zur Erschöpfung, über seine Kräfte arbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "sie arbeitet für zwei, mit Feuereifer, mit Hochdruck, im Schweiße ihres Angesichts",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "langsam",
+          "partnerPos": "other",
+          "text": "langsam arbeiten",
+          "lang": "de"
+        },
+        {
+          "partner": "tüchtig",
+          "partnerPos": "adj",
+          "text": "tüchtig arbeiten",
+          "lang": "de"
+        },
+        {
+          "partner": "unter",
+          "partnerPos": "other",
+          "text": "unter Druck",
+          "lang": "de"
+        },
+        {
+          "partner": "bis",
+          "partnerPos": "other",
+          "text": "bis zur Erschöpfung",
+          "lang": "de"
+        },
+        {
+          "partner": "über",
+          "partnerPos": "other",
+          "text": "über seine Kräfte arbeiten",
+          "lang": "de"
+        },
+        {
+          "partner": "sie",
+          "partnerPos": "other",
+          "text": "sie arbeitet für zwei",
+          "lang": "de"
+        }
+      ],
+      "tags": [
+        "труд",
+        "экономика"
+      ],
+      "slug": "arbeiten-1"
+    },
+    {
+      "id": "DE00551",
+      "lemma": "Arbeitslosigkeit",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "netzverb": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Arbeitslosigkeit",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Arbeitslosigkeit",
+        "pluralNote": "kein Plural",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Arbeitslosigkeit",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈaʁbaɪ̯t͡sloːzɪçkaɪ̯t]"
+      },
+      "ru": {
+        "word": "безработица",
+        "domain": "экономика, социальная политика"
+      },
+      "am": {
+        "word": "գործազրկություն",
+        "domain": "տնտեսագիտություն, սոցիալական քաղաքականություն",
+        "needsReview": false
+      },
+      "description": "das Arbeitslossein; Fehlen einer Erwerbsarbeit bei Arbeitsfähigkeit",
+      "examplesDe": [
+        {
+          "text": "eine Welle der Arbeitslosigkeit",
+          "lang": "de"
+        },
+        {
+          "text": "die Jahre der Arbeitslosigkeit",
+          "lang": "de"
+        },
+        {
+          "text": "die Arbeitslosigkeit nahm furchtbar, schreckenerregend zu, nahm immer größere Ausmaße an",
+          "lang": "de"
+        },
+        {
+          "text": "zur Arbeitslosigkeit verdammt sein",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Welle",
+          "partnerPos": "noun",
+          "text": "eine Welle der Arbeitslosigkeit",
+          "lang": "de"
+        },
+        {
+          "partner": "Jahre",
+          "partnerPos": "noun",
+          "text": "die Jahre der Arbeitslosigkeit",
+          "lang": "de"
+        },
+        {
+          "partner": "nahm",
+          "partnerPos": "other",
+          "text": "die Arbeitslosigkeit nahm furchtbar",
+          "lang": "de"
+        },
+        {
+          "partner": "schreckenerregend",
+          "partnerPos": "other",
+          "text": "schreckenerregend zu",
+          "lang": "de"
+        },
+        {
+          "partner": "nahm",
+          "partnerPos": "other",
+          "text": "nahm immer größere Ausmaße an",
+          "lang": "de"
+        },
+        {
+          "partner": "zur",
+          "partnerPos": "other",
+          "text": "zur Arbeitslosigkeit verdammt sein",
+          "lang": "de"
+        }
+      ],
+      "tags": [
+        "труд"
+      ],
+      "slug": "arbeitslosigkeit-1"
+    },
+    {
+      "id": "DE00569",
+      "lemma": "Arbeitsplatz",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "A1",
+        "display": "A1"
+      },
+      "de": {
+        "word": "Arbeitsplatz",
+        "article": "der",
+        "genus": "maskulin",
+        "genitive": "des Arbeitsplatzes",
+        "plural": "die Arbeitsplätze",
+        "parts": [
+          {
+            "text": "der",
+            "kind": "article",
+            "gender": "der"
+          },
+          {
+            "text": "Arbeitsplatz",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Arbeitsplätz",
+            "kind": "root"
+          },
+          {
+            "text": "e",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈaʁbaɪ̯t͡sˌplat͡s]"
+      },
+      "ru": {
+        "word": "рабочее место (как место)",
+        "domain": "организация труда, охрана труда"
+      },
+      "am": {
+        "word": "աշխատատեղ (որպես վայր)",
+        "domain": "աշխատանքի կազմակերպում, աշխատանքի պաշտպանություն",
+        "needsReview": false
+      },
+      "description": "Ort, an dem jmd. seine Arbeit verrichtet",
+      "examplesDe": [
+        {
+          "text": "ein schöner, sein einstiger Arbeitsplatz",
+          "lang": "de"
+        },
+        {
+          "text": "die Gestaltung, der Schmuck des Arbeitsplatzes",
+          "lang": "de"
+        },
+        {
+          "text": "seinen Arbeitsplatz aufräumen",
+          "lang": "de"
+        },
+        {
+          "text": "der Erste am Arbeitsplatz sein",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "schöner",
+          "partnerPos": "other",
+          "text": "ein schöner",
+          "lang": "de"
+        },
+        {
+          "partner": "sein",
+          "partnerPos": "other",
+          "text": "sein einstiger Arbeitsplatz",
+          "lang": "de"
+        },
+        {
+          "partner": "Gestaltung",
+          "partnerPos": "noun",
+          "text": "die Gestaltung",
+          "lang": "de"
+        },
+        {
+          "partner": "Schmuck",
+          "partnerPos": "noun",
+          "text": "der Schmuck des Arbeitsplatzes",
+          "lang": "de"
+        },
+        {
+          "partner": "seinen",
+          "partnerPos": "verb",
+          "text": "seinen Arbeitsplatz aufräumen",
+          "lang": "de"
+        },
+        {
+          "partner": "Erste",
+          "partnerPos": "noun",
+          "text": "der Erste am Arbeitsplatz sein",
+          "lang": "de"
+        }
+      ],
+      "wordFormation": "Arbeit + Platz",
+      "tags": [
+        "труд"
+      ],
+      "slug": "arbeitsplatz-1"
+    },
+    {
+      "id": "DE00996",
+      "lemma": "Bank",
+      "homonym": "I",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "A1",
+        "display": "A1"
+      },
+      "de": {
+        "word": "Bank",
+        "article": "die",
+        "genus": "feminin",
+        "genitive": "der Bank",
+        "plural": "die Bänke",
+        "parts": [
+          {
+            "text": "die",
+            "kind": "article",
+            "gender": "die"
+          },
+          {
+            "text": "Bank",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Bänk",
+            "kind": "root"
+          },
+          {
+            "text": "e",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈbaŋk]"
+      },
+      "ru": {
+        "word": "скамья, лавка",
+        "domain": "бытовое"
+      },
+      "am": {
+        "word": "նստարան, նստելատախտակ",
+        "domain": "կենցաղային",
+        "needsReview": false
+      },
+      "description": "Sitz für mehrere Personen nebeneinander, meist aus Holz",
+      "examplesDe": [
+        {
+          "text": "eine Bank im Park, vor dem Haus",
+          "lang": "de"
+        },
+        {
+          "text": "Anlagen mit Bänken",
+          "lang": "de"
+        },
+        {
+          "text": "die Bänke im Zirkus, in den Schulen, Hörsälen",
+          "lang": "de"
+        },
+        {
+          "text": "eine Bank ohne, mit Lehne",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "im",
+          "partnerPos": "other",
+          "text": "eine Bank im Park",
+          "lang": "de"
+        },
+        {
+          "partner": "vor",
+          "partnerPos": "other",
+          "text": "vor dem Haus",
+          "lang": "de"
+        },
+        {
+          "partner": "Anlagen",
+          "partnerPos": "noun",
+          "text": "Anlagen mit Bänken",
+          "lang": "de"
+        },
+        {
+          "partner": "Bänke",
+          "partnerPos": "noun",
+          "text": "die Bänke im Zirkus",
+          "lang": "de"
+        },
+        {
+          "partner": "in",
+          "partnerPos": "other",
+          "text": "in den Schulen",
+          "lang": "de"
+        },
+        {
+          "partner": "ohne",
+          "partnerPos": "other",
+          "text": "eine Bank ohne",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Synonym zu Bankhalter",
+      "slug": "bank-i-1"
+    },
+    {
+      "id": "DE01019",
+      "lemma": "Bauer",
+      "homonym": "I",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Bauer",
+        "article": "der",
+        "genus": "maskulin",
+        "genitive": "des Bauern",
+        "plural": "die Bauern",
+        "parts": [
+          {
+            "text": "der",
+            "kind": "article",
+            "gender": "der"
+          },
+          {
+            "text": "Bauer",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Bauer",
+            "kind": "root"
+          },
+          {
+            "text": "n",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ˈbaʊ̯ɐ]"
+      },
+      "ru": {
+        "word": "крестьянин, фермер",
+        "domain": "сельское хозяйство, социология"
+      },
+      "am": {
+        "word": "գյուղացի, ֆերմեր",
+        "domain": "գյուղատնտեսություն, սոցիոլոգիա",
+        "needsReview": false
+      },
+      "description": "jmd., der Grund und Boden bewirtschaftet, um landwirtschaftliche Produkte zu erzeugen",
+      "examplesDe": [
+        {
+          "text": "der Bauer pflügt, bestellt den Acker, geht sein Feld ab, fährt die Ernte ein, drischt das Korn aus",
+          "lang": "de"
+        },
+        {
+          "text": "der Bauer liefert uns unsere Nahrung",
+          "lang": "de"
+        },
+        {
+          "text": "ein einfacher, kleiner, schlichter, simpler, schlauer, tüchtiger, plumper, vierschrötiger, sesshafter Bauer",
+          "lang": "de"
+        },
+        {
+          "text": "stolze, reiche, (land)arme Bauern",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "pflügt",
+          "partnerPos": "other",
+          "text": "der Bauer pflügt",
+          "lang": "de"
+        },
+        {
+          "partner": "bestellt",
+          "partnerPos": "other",
+          "text": "bestellt den Acker",
+          "lang": "de"
+        },
+        {
+          "partner": "geht",
+          "partnerPos": "other",
+          "text": "geht sein Feld ab",
+          "lang": "de"
+        },
+        {
+          "partner": "fährt",
+          "partnerPos": "other",
+          "text": "fährt die Ernte ein",
+          "lang": "de"
+        },
+        {
+          "partner": "drischt",
+          "partnerPos": "other",
+          "text": "drischt das Korn aus",
+          "lang": "de"
+        },
+        {
+          "partner": "einfacher",
+          "partnerPos": "other",
+          "text": "ein einfacher",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Synonym zu Unter, Wenzel, Bube",
+      "tags": [
+        "экономика"
+      ],
+      "slug": "bauer-i-1"
+    },
+    {
+      "id": "DE01023",
+      "lemma": "Bauer",
+      "homonym": "II",
+      "meaningNumber": "4",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "B1",
+        "display": "B1"
+      },
+      "de": {
+        "word": "Bauer",
+        "article": "das",
+        "genus": "neutrum",
+        "genitive": "des Bauers",
+        "plural": "die Bauer",
+        "parts": [
+          {
+            "text": "das",
+            "kind": "article",
+            "gender": "das"
+          },
+          {
+            "text": "Bauer",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Bauer",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈbaʊ̯ɐ]"
+      },
+      "ru": {
+        "word": "птичья клетка",
+        "domain": "бытовое"
+      },
+      "am": {
+        "word": "թռչնավանդակ",
+        "domain": "կենցաղային",
+        "needsReview": false
+      },
+      "description": "Vogelkäfig",
+      "examplesDe": [
+        {
+          "text": "der Stieglitz, Wellensittich saß in seinem Bauer, hüpfte im Bauer auf und nieder",
+          "lang": "de"
+        },
+        {
+          "text": "ein großes, vergoldetes Bauer",
+          "lang": "de"
+        },
+        {
+          "text": "das Bauer aufmachen, zumachen, mit einem Tuch bedecken",
+          "lang": "de"
+        },
+        {
+          "text": "durch die Stäbe des Bauers blicken",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Stieglitz",
+          "partnerPos": "noun",
+          "text": "der Stieglitz",
+          "lang": "de"
+        },
+        {
+          "partner": "Wellensittich",
+          "partnerPos": "noun",
+          "text": "Wellensittich saß in seinem Bauer",
+          "lang": "de"
+        },
+        {
+          "partner": "großes",
+          "partnerPos": "other",
+          "text": "ein großes",
+          "lang": "de"
+        },
+        {
+          "partner": "vergoldetes",
+          "partnerPos": "other",
+          "text": "vergoldetes Bauer",
+          "lang": "de"
+        },
+        {
+          "partner": "aufmachen",
+          "partnerPos": "verb",
+          "text": "das Bauer aufmachen",
+          "lang": "de"
+        },
+        {
+          "partner": "mit",
+          "partnerPos": "other",
+          "text": "mit einem Tuch bedecken",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "Synonym zu Unter, Wenzel, Bube",
+      "slug": "bauer-ii-4"
+    },
+    {
+      "id": "DE01037",
+      "lemma": "beanspruchen",
+      "meaningNumber": "1a",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "beanspruchen",
+        "parts": [
+          {
+            "text": "be",
+            "kind": "prefix-insep"
+          },
+          {
+            "text": "anspruchen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[bəˈʔanʃpʁʊxn̩]",
+        "verb": {
+          "present": "beansprucht",
+          "preterite": "beanspruchte",
+          "participle": "hat beansprucht",
+          "auxiliary": "haben",
+          "separablePrefix": "be",
+          "separable": false,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "заявлять права на что-л.",
+        "domain": "право"
+      },
+      "am": {
+        "word": "հավակնել որևէ բանի, իր համար պահանջել",
+        "domain": "իրավունք",
+        "needsReview": false
+      },
+      "description": "Anspruch auf etw. (einen Platz, eine Wohnung o. Ä.) erheben, es für sich in Anspruch nehmen",
+      "examplesDe": [
+        {
+          "text": "einen Sitzplatz im Zug, eine Wohnung, ein Quartier beanspruchen",
+          "lang": "de"
+        },
+        {
+          "text": "jeder hatte eine Lebensmittelkarte zu beanspruchen",
+          "lang": "de"
+        },
+        {
+          "text": "Urlaub, Schadenersatz, Rente beanspruchen",
+          "lang": "de"
+        },
+        {
+          "text": "sein Gehalt, Erbe, Recht beanspruchen",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Sitzplatz",
+          "partnerPos": "noun",
+          "text": "einen Sitzplatz im Zug",
+          "lang": "de"
+        },
+        {
+          "partner": "Wohnung",
+          "partnerPos": "noun",
+          "text": "eine Wohnung",
+          "lang": "de"
+        },
+        {
+          "partner": "Quartier",
+          "partnerPos": "noun",
+          "text": "ein Quartier beanspruchen",
+          "lang": "de"
+        },
+        {
+          "partner": "Rente",
+          "partnerPos": "noun",
+          "text": "Rente beanspruchen",
+          "lang": "de"
+        },
+        {
+          "partner": "sein",
+          "partnerPos": "other",
+          "text": "sein Gehalt",
+          "lang": "de"
+        },
+        {
+          "partner": "Recht",
+          "partnerPos": "noun",
+          "text": "Recht beanspruchen",
+          "lang": "de"
+        }
+      ],
+      "slug": "beanspruchen-1a"
+    },
+    {
+      "id": "DE01043",
+      "lemma": "bearbeiten",
+      "meaningNumber": "1a",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "bearbeiten",
+        "parts": [
+          {
+            "text": "be",
+            "kind": "prefix-insep"
+          },
+          {
+            "text": "arbeiten",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[bəˈʔaʁbaɪ̯tn̩]",
+        "verb": {
+          "present": "bearbeitet",
+          "preterite": "bearbeitete",
+          "participle": "hat bearbeitet",
+          "auxiliary": "haben",
+          "separablePrefix": "be",
+          "separable": false,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "обрабатывать (почву, поле)",
+        "domain": "производство"
+      },
+      "am": {
+        "word": "մշակել (հողը, դաշտը)",
+        "domain": "արտադրություն",
+        "needsReview": false
+      },
+      "description": "den Boden, ein Feld (mit Geräten) bestellen, bebauen",
+      "examplesDe": [
+        {
+          "text": "den Boden, das Feld, eine Wiese bearbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "Brachland mit Pflug und Egge bearbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "der Boden ist schwer zu bearbeiten",
+          "lang": "de"
+        },
+        {
+          "text": "frisch bearbeitete Erde",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "Boden",
+          "partnerPos": "noun",
+          "text": "den Boden",
+          "lang": "de"
+        },
+        {
+          "partner": "Feld",
+          "partnerPos": "noun",
+          "text": "das Feld",
+          "lang": "de"
+        },
+        {
+          "partner": "Wiese",
+          "partnerPos": "noun",
+          "text": "eine Wiese bearbeiten",
+          "lang": "de"
+        },
+        {
+          "partner": "frisch",
+          "partnerPos": "adj",
+          "text": "frisch bearbeitete Erde",
+          "lang": "de"
+        }
+      ],
+      "tags": [
+        "труд"
+      ],
+      "slug": "bearbeiten-1a"
+    },
+    {
+      "id": "DE01734",
+      "lemma": "Büro",
+      "meaningNumber": "1",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {
+        "goethe": "A2",
+        "display": "A2"
+      },
+      "de": {
+        "word": "Büro",
+        "article": "das",
+        "genus": "neutrum",
+        "genitive": "des Büros",
+        "plural": "die Büros",
+        "parts": [
+          {
+            "text": "das",
+            "kind": "article",
+            "gender": "das"
+          },
+          {
+            "text": "Büro",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die",
+            "kind": "plural"
+          },
+          {
+            "text": "Büro",
+            "kind": "root"
+          },
+          {
+            "text": "s",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[byˈʁoː]"
+      },
+      "ru": {
+        "word": "офис, рабочее помещение",
+        "domain": "организация труда"
+      },
+      "am": {
+        "word": "գրասենյակ, աշխատանքային տարածք",
+        "domain": "աշխատանքի կազմակերպում",
+        "needsReview": false
+      },
+      "description": "Raum eines Gebäudes oder Bereich, in dem am Schreibtisch oder Computer schriftliche oder verwaltende Arbeiten erledigt werden",
+      "examplesDe": [
+        {
+          "text": "ein geräumiges, winziges, klimatisiertes, mobiles Büro",
+          "lang": "de"
+        },
+        {
+          "text": "ein Büro betreten, verlassen, einrichten, durchsuchen, räumen",
+          "lang": "de"
+        },
+        {
+          "text": "etw. als Büro nutzen",
+          "lang": "de"
+        },
+        {
+          "text": "etw. dient als Büro",
+          "lang": "de"
+        }
+      ],
+      "collocations": [
+        {
+          "partner": "geräumiges",
+          "partnerPos": "other",
+          "text": "ein geräumiges",
+          "lang": "de"
+        },
+        {
+          "partner": "mobiles",
+          "partnerPos": "other",
+          "text": "mobiles Büro",
+          "lang": "de"
+        },
+        {
+          "partner": "betreten",
+          "partnerPos": "verb",
+          "text": "ein Büro betreten",
+          "lang": "de"
+        },
+        {
+          "partner": "etw",
+          "partnerPos": "other",
+          "text": "etw. als Büro nutzen",
+          "lang": "de"
+        },
+        {
+          "partner": "etw",
+          "partnerPos": "other",
+          "text": "etw. dient als Büro",
+          "lang": "de"
+        }
+      ],
+      "synonyms": "siehe auch Arbeitszimmer, Geschäftszimmer, Oberbegriff zu Großraumbüro",
+      "tags": [
+        "труд",
+        "управление",
+        "цифровизация"
+      ],
+      "slug": "buro-1"
+    }
+  ]
+}

@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# Ключи TTS (раздел 7 PROJECT.md) — никогда не коммитить
+.env
+public/audio/
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

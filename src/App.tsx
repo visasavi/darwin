@@ -1,122 +1,72 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useEffect, useState } from "react";
 
-function App() {
-  const [count, setCount] = useState(0)
+import { EmptyState } from "@/components/EmptyState";
+import { NotFound } from "@/components/NotFound";
+import { SearchBar } from "@/components/SearchBar";
+import { Skeleton } from "@/components/ui/skeleton";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { WordCard } from "@/components/WordCard";
+import { loadWords } from "@/lib/data";
+import { search as runSearch, type SearchIndex } from "@/lib/search";
+import type { WordEntry } from "@/types";
+
+type Status =
+  | { kind: "loading" }
+  | { kind: "error"; message: string }
+  | { kind: "ready"; index: SearchIndex };
+
+export default function App() {
+  const [status, setStatus] = useState<Status>({ kind: "loading" });
+  const [query, setQuery] = useState<string | undefined>(undefined);
+  const [result, setResult] = useState<{ entries: WordEntry[]; suggestions: string[] } | undefined>(
+    undefined,
+  );
+
+  useEffect(() => {
+    loadWords()
+      .then(({ index }) => setStatus({ kind: "ready", index }))
+      .catch((err: Error) => setStatus({ kind: "error", message: err.message }));
+  }, []);
+
+  const handleSearch = (value: string) => {
+    setQuery(value);
+    if (status.kind === "ready") {
+      setResult(runSearch(value, status.index));
+    }
+  };
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.tsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <TooltipProvider delay={200}>
+      <div className="mx-auto max-w-2xl px-4 py-8">
+        <SearchBar key={query} onSearch={handleSearch} value={query} />
 
-      <div className="ticks"></div>
+        <div className="mt-6">
+          {status.kind === "loading" && (
+            <div className="space-y-2">
+              <Skeleton className="h-6 w-40" />
+              <Skeleton className="h-24 w-full" />
+            </div>
+          )}
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+          {status.kind === "error" && (
+            <p className="text-sm text-destructive">Ошибка загрузки словаря: {status.message}</p>
+          )}
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+          {status.kind === "ready" && !query && <EmptyState />}
+
+          {status.kind === "ready" && query && result && result.entries.length === 0 && (
+            <NotFound query={query} suggestions={result.suggestions} onPick={handleSearch} />
+          )}
+
+          {status.kind === "ready" && result && result.entries.length > 0 && (
+            <div className="space-y-4">
+              {result.entries.map((entry) => (
+                <WordCard key={entry.id} entry={entry} />
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </TooltipProvider>
+  );
 }
-
-export default App

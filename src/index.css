@@ -81,6 +81,16 @@
     --sidebar-accent-foreground: oklch(0.205 0 0);
     --sidebar-border: oklch(0.922 0 0);
     --sidebar-ring: oklch(0.708 0 0);
+
+    /* Цвета частей слова (раздел 3.2 PROJECT.md). Артикли — цвета из учебников
+       немецкого (der синий, die красный, das зелёный) — не менять. */
+    --part-der: oklch(0.55 0.18 255);
+    --part-die: oklch(0.55 0.2 25);
+    --part-das: oklch(0.55 0.15 150);
+    --part-plural: oklch(0.65 0.18 60);
+    --part-prefix-sep: oklch(0.55 0.2 300);
+    --part-prefix-insep: oklch(0.5 0.1 300);
+    --part-suffix: oklch(0.6 0.12 195);
 }
 
 .dark {
@@ -115,6 +125,14 @@
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(1 0 0 / 10%);
     --sidebar-ring: oklch(0.556 0 0);
+
+    --part-der: oklch(0.72 0.14 255);
+    --part-die: oklch(0.72 0.16 25);
+    --part-das: oklch(0.72 0.13 150);
+    --part-plural: oklch(0.75 0.16 60);
+    --part-prefix-sep: oklch(0.72 0.17 300);
+    --part-prefix-insep: oklch(0.65 0.08 300);
+    --part-suffix: oklch(0.75 0.1 195);
 }
 
 @layer base {

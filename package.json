@@ -1,5 +1,5 @@
 {
-  "name": "scaffold-tmp",
+  "name": "dictionary",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +7,10 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "oxlint",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "build:data": "tsx scripts/build-data.ts",
+    "build:data:full": "tsx scripts/build-data.ts --full",
+    "build:audio": "tsx scripts/build-audio.ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
