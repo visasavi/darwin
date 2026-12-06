@@ -5103,5 +5103,45 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Ressourcenknappheit"
     }
+  },
+  "DE06007": {
+    "examplesDe": "Ohne Rechtsstaatlichkeit, gute Regierungsführung und kluges Ressourcenmanagement kann ressourcenbasierte Entwicklung nicht gelingen.",
+    "_reason": "Добавлен пример из DWDS для Ressourcenmanagement (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Ressourcenmanagement"
+    }
+  },
+  "DE06012": {
+    "examplesDe": "Es ist politisch viel schwieriger, Geld für die Restrukturierung der Banken auszugeben.",
+    "_reason": "Добавлен пример из DWDS для Restrukturierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Restrukturierung"
+    }
+  },
+  "DE06015": {
+    "examplesDe": "Erst nachdem sie mehrere Stunden lang bewusstlos gewesen war, riefen sie den Rettungsdienst.",
+    "_reason": "Добавлен пример из DWDS для Rettungsdienst (значение 1)"
+  },
+  "DE06061": {
+    "examplesDe": "Auf dieser Basis ist auch der Kampf gegen althergebrachte Rollenbilder um einiges komplizierter.",
+    "_reason": "Добавлен пример из DWDS для Rollenbild (значение 1)"
+  },
+  "DE06062": {
+    "examplesDe": "Vielleicht sind sie auch noch zu sehr geprägt von einem längst überholten beruflichen Rollenverständnis.",
+    "_reason": "Добавлен пример из DWDS для Rollenverständnis (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rollenverständnis"
+    }
+  },
+  "DE06063": {
+    "examplesDe": "Doch diese Rollenverteilung behagt dem Trainer ganz und gar nicht.",
+    "_reason": "Добавлен пример из DWDS для Rollenverteilung (значение 1)"
+  },
+  "DE06108": {
+    "examplesDe": "Stihl forderte, die Meldefrist für kurzfristige Beschäftigung von zwei auf vier Monate zu erhöhen, um Saisonbeschäftigung zu erleichtern.",
+    "_reason": "Добавлен пример из DWDS для Saisonbeschäftigung (значение 1)"
   }
 }
