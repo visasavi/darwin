@@ -5311,5 +5311,85 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Sozialstruktur"
     }
+  },
+  "DE06455": {
+    "examplesDe": "Die Sozialwahl kostet nach aktuellen Schätzungen etwa 120 Millionen Mark.",
+    "_reason": "Добавлен пример из DWDS для Sozialwahl (значение 1)"
+  },
+  "DE06458": {
+    "examplesDe": "Er bedeutet den Fund auf der Suche nach einem spezifischen Objekt der Soziologie.",
+    "_reason": "Добавлен пример из DWDS для Soziologie (значение 1)"
+  },
+  "DE06480": {
+    "examplesDe": "Dagegen bleibt es bei der immer wieder heftig umstrittenen Sperrzeit von 24 Uhr.",
+    "_reason": "Добавлен пример из DWDS для Sperrzeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sperrzeit"
+    }
+  },
+  "DE06487": {
+    "examplesDe": "Zu diesem Zeitpunkt hatte der Deutsche Meister den Spielbetrieb bereits weitgehend eingestellt.",
+    "_reason": "Добавлен пример из DWDS для Spielbetrieb (значение 1)"
+  },
+  "DE06490": {
+    "examplesDe": "Ebenfalls rund 980 Millionen DM erwartet sich Knight aus dem Sponsoring.",
+    "_reason": "Добавлен пример из DWDS для Sponsoring (значение 1)"
+  },
+  "DE06517": {
+    "examplesDe": "Durch kulturelle und kreative Angebote wie Tanz, Theater und Musik soll die Sprachkompetenz im Kindergartenalter gefördert werden.",
+    "_reason": "Добавлен пример из DWDS для Sprachkompetenz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sprachkompetenz"
+    }
+  },
+  "DE06544": {
+    "examplesDe": "Nach zwei Jahren können sie das Zweite Staatsexamen ablegen, danach arbeiten sie unbefristet an einer Schule weiter.",
+    "_reason": "Добавлен пример из DWDS для Staatsexamen (значение 1)"
+  },
+  "DE06549": {
+    "examplesDe": "Obwohl die Wahl um sechs Tage verschoben wurde, erwartete dennoch niemand eine Entscheidung über ein neues Staatsoberhaupt.",
+    "_reason": "Добавлен пример из DWDS для Staatsoberhaupt (значение 1)"
+  },
+  "DE06550": {
+    "examplesDe": "Derzeit erhält die Staatsoper rund 37 Millionen Euro im Jahr vom Land.",
+    "_reason": "Добавлен пример из DWDS для Staatsoper (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Staatsoper"
+    }
+  },
+  "DE06551": {
+    "examplesDe": "Wir appellieren an den französischen Staatspräsidenten, seine Entscheidung noch einmal zu überprüfen.",
+    "_reason": "Добавлен пример из DWDS для Staatspräsident (значение 1)"
+  },
+  "DE06552": {
+    "examplesDe": "Das hat die Staatsregierung beschlossen und 31 Millionen Mark dafür spendiert.",
+    "_reason": "Добавлен пример из DWDS для Staatsregierung (значение 1)"
+  },
+  "DE06589": {
+    "examplesDe": "Die Stadtverwaltung richtete eigens klimatisierte Räume für die Öffentlichkeit ein.",
+    "_reason": "Добавлен пример из DWDS для Stadtverwaltung (значение 1)"
+  },
+  "DE06615": {
+    "examplesDe": "Je nach dem Standort ihres Wachstums sind sie qualitativ verschieden.",
+    "_reason": "Добавлен пример из DWDS для Standort (значение 1)"
+  },
+  "DE06617": {
+    "examplesDe": "Wegen der doppelten Ausbeute liegt der Preis an sonnenverwöhnten Standorten deutlich niedriger.",
+    "_reason": "Добавлен пример из DWDS для Standort (значение 3)"
+  },
+  "DE06618": {
+    "examplesDe": "Nur mit der richtigen Standortpolitik werde es gelingen, innovative Unternehmen in der Region zu halten.",
+    "_reason": "Добавлен пример из DWDS для Standortpolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Standortpolitik"
+    }
+  },
+  "DE06619": {
+    "examplesDe": "Dies sei insbesondere auch für die Wirtschaft ein ganz entscheidender Standortvorteil.",
+    "_reason": "Добавлен пример из DWDS для Standortvorteil (значение 1)"
   }
 }
