@@ -3867,5 +3867,85 @@
       "url": "https://www.dwds.de/wb/Kassette"
     },
     "_reason": "Добавлен пример из DWDS для Kassette (значение 3)"
+  },
+  "DE00576": {
+    "examplesDe": "Die jeweils optimale Korrespondenz in der Gestaltung beider Aspekte ist gleichsam zentrale Motivation der Arbeitspädagogik.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Arbeitspädagogik (значение 1)"
+  },
+  "DE00936": {
+    "examplesDe": "Vielen Automobilarbeitern, die bereits Anfang letzten Jahres Opfer des Ölembargos wurden, droht zudem die Aussteuerung aus der Arbeitslosenunterstützung.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Aussteuerung (значение 1)"
+  },
+  "DE01135": {
+    "examplesDe": "Erst der Führer hat dann mit sehr energischen Mitteln auf die Begrenzung dieser Zonen hingewirkt, also es möglichst klein zu machen.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Begrenzung (значение 1)"
+  },
+  "DE01191": {
+    "examplesDe": "In Ihrem eigenen Interesse sollten Sie Ihre Belastbarkeit richtig einschätzen können.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Belastbarkeit (значение 1)"
+  },
+  "DE01292": {
+    "examplesDe": "Jetzt stehen Sie nach erfolgreichem Studium am Beginn Ihrer Berufslaufbahn.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Berufslaufbahn (значение 1)"
+  },
+  "DE02484": {
+    "examplesDe": "Ein Erkenntnis des Verwaltungsgerichtshofes.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Erkenntnis (значение 3)"
+  },
+  "DE02780": {
+    "examplesDe": "Um dieses Ziel zu erreichen, bedarf es bei allen Beteiligten der Bereitschaft zu Flexibilität und Kooperation.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Flexibilität (значение 2)"
+  },
+  "DE02983": {
+    "examplesDe": "Das ist einer der härtesten Führungsstile, die man sich vorstellen kann.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Führungsstil (значение 1)"
+  },
+  "DE02989": {
+    "examplesDe": "Dann muss er aufgrund seiner Fürsorgepflicht eingreifen und Ihnen helfen.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Fürsorgepflicht (значение 1)"
+  },
+  "DE02755": {
+    "examplesDe": "Tom ist gerade zum Filialleiter befördert worden.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Filialleiter (значение 1)"
+  },
+  "DE03374": {
+    "examplesDe": "An der Produktion hat sich die deutsche Großindustrie weitgehend vollkommen desinteressiert gezeigt.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Großindustrie (значение 2)"
+  },
+  "DE03414": {
+    "examplesDe": "Gruppenarbeit scheiterte dort schon daran, dass man die Tische nicht verschieben konnte.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Gruppenarbeit (значение 2)"
+  },
+  "DE03337": {
+    "examplesDe": "Wer konnte, blieb zu Hause oder nutzte die Gleitzeit aus.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Gleitzeit (значение 3)"
+  },
+  "DE03528": {
+    "examplesDe": "Die Europäische Union ist bereit, in diesem Rahmen Hilfestellung zu leisten.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Hilfestellung (значение 2)"
+  },
+  "DE03953": {
+    "examplesDe": "Wir leben in einer Klassengesellschaft, daran hat sich nichts geändert.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Klassengesellschaft (значение 1)"
+  },
+  "DE03814": {
+    "examplesDe": "Sind die Kammern mit dem Material gefüllt, so werden sie mit großen viereckigen Deckeln verschlossen.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Kammer (значение 7)"
+  },
+  "DE03956": {
+    "examplesDe": "Diese Entwicklung zieht eine verstärkte Fragmentierung der regionalen Klassenstrukturen nach sich.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Klassenstruktur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Klassenstruktur"
+    }
+  },
+  "DE03977": {
+    "examplesDe": "Schließlich wird Koalitionsfreiheit für die Arbeiter als ihnen zustehendes natürliches Recht gefordert.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Koalitionsfreiheit (значение 1)"
+  },
+  "DE03981": {
+    "examplesDe": "Dazu ist es erforderlich, Wahrnehmung, Emotionen und Kognitionen zu integrieren.",
+    "_reason": "Добавлен пример из DWDS/внешнего источника для Kognition (значение 1)"
   }
 }
