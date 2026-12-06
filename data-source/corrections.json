@@ -1,6 +1,5 @@
 {
   "_readme": "Ручные правки поверх таблицы data-source/words.xlsx, применяются в scripts/build-data.ts по ID. Не редактируем xlsx напрямую — так правки видны в diff и их можно откатить. Каждая запись может переопределять любое поле верхнего уровня WordEntry (см. src/types.ts) или вложенные ru.word / am.word. См. ITERATIONS.md, итерация 2, раздел «Проверка перевода первых 100 слов».",
-
   "DE00012": {
     "ru.word": "уйти из жизни, быть призванным к Богу",
     "_reason": "В русском переводе было лишнее скобочное пояснение «(к Богу)», хотя в армянском это же уточнение дано прямо в тексте без скобок («կանչվել առ Աստված»). Убрали скобки в русском для единообразия и однозначности."
@@ -9,9 +8,13 @@
     "ru.word": "удовлетворить (малым), отделаться (мелочью, парой слов) от кого-л.",
     "_reason": "Скобочное пояснение «(мелочью, парой слов)» стояло в конце всей фразы, после «от кого-л.», хотя по смыслу относится к глаголу «отделаться». Перенесли пояснение сразу после слова, которое оно поясняет."
   },
-
   "DE00019": {
-    "examplesDe": [{ "text": "Abendarbeit ist die Arbeit zwischen 20 und 23 Uhr.", "lang": "de" }],
+    "examplesDe": [
+      {
+        "text": "Abendarbeit ist die Arbeit zwischen 20 und 23 Uhr.",
+        "lang": "de"
+      }
+    ],
     "source": {
       "label": "Baunex Wissen: Abendarbeit – Definition",
       "url": "https://baunex.ch/wissen/lexikon/abendarbeit"
@@ -20,7 +23,10 @@
   },
   "DE00040": {
     "examplesDe": [
-      { "text": "Wusstest du, dass die Abgabenquote in Deutschland im Jahr 2023 bei rund 40% lag?", "lang": "de" }
+      {
+        "text": "Wusstest du, dass die Abgabenquote in Deutschland im Jahr 2023 bei rund 40% lag?",
+        "lang": "de"
+      }
     ],
     "source": {
       "label": "Wirtschaftspuls Bayern: Abgabenquote – Berechnung und volkswirtschaftliche Bedeutung",
@@ -43,27 +49,42 @@
   },
   "DE00100": {
     "examplesDe": [
-      { "text": "den Hund, die Kaninchen, Hühner abschaffen", "lang": "de" },
-      { "text": "die Todesstrafe, ein Gesetz, eine Steuer abschaffen", "lang": "de" }
+      {
+        "text": "den Hund, die Kaninchen, Hühner abschaffen",
+        "lang": "de"
+      },
+      {
+        "text": "die Todesstrafe, ein Gesetz, eine Steuer abschaffen",
+        "lang": "de"
+      }
     ],
     "_reason": "В таблице не было примера, хотя у DWDS (dwds.de/wb/abschaffen, уже указан как Quelle) для этого значения есть собственные примеры под под-значениями (a)/(b) — таблица их просто не выгрузила. Добавил из того же источника, Quelle не меняется, итерация 4."
   },
-
   "_comment_iteration5": "Итерация 5: у 41 из 47 значений без примера в таблице просто не выгрузились полные предложения-цитаты из корпуса, которые на самом деле ЕСТЬ на странице DWDS (таблица захватила только короткие словарные фразы-коллокации). Проверил каждую страницу DWDS через WebFetch и выбрал по одной настоящей цитате из корпуса для значений ниже — Quelle не меняется (это тот же DWDS, что уже указан).",
-
   "DE00011": {
-    "examplesDe": [{ "text": "Sie haben mich gestern abberufen, und heute soll ich zurückfahren.", "lang": "de" }],
+    "examplesDe": [
+      {
+        "text": "Sie haben mich gestern abberufen, und heute soll ich zurückfahren.",
+        "lang": "de"
+      }
+    ],
     "_reason": "DWDS: корпусный пример, не попавший в таблицу."
   },
   "DE00017": {
     "examplesDe": [
-      { "text": "Die Abbildung veranschaulicht die Zusammenhänge zwischen Kehlkopf, Atemwegen und der Stimmerzeugung.", "lang": "de" }
+      {
+        "text": "Die Abbildung veranschaulicht die Zusammenhänge zwischen Kehlkopf, Atemwegen und der Stimmerzeugung.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: у значения «das Abgebildete, das gedruckte Bild» есть собственные примеры, таблица их не выгрузила."
   },
   "DE00029": {
     "examplesDe": [
-      { "text": "Die Abgabe der Geräte wird den Kunden so einfach wie möglich gemacht, die Öffnungszeiten sind entsprechend lang.", "lang": "de" }
+      {
+        "text": "Die Abgabe der Geräte wird den Kunden so einfach wie möglich gemacht, die Öffnungszeiten sind entsprechend lang.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример для значения «das Abliefern», таблица выгрузила только короткие фразы (они остались в коллокациях)."
   },
@@ -78,12 +99,20 @@
   },
   "DE00042": {
     "examplesDe": [
-      { "text": "Die Überstunden können aber nicht abgegolten werden, sonst würde der Betrieb zusammenbrechen.", "lang": "de" }
+      {
+        "text": "Die Überstunden können aber nicht abgegolten werden, sonst würde der Betrieb zusammenbrechen.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример (изначально Süddeutsche Zeitung, 2001, процитирован в статье DWDS)."
   },
   "DE00043": {
-    "examplesDe": [{ "text": "Schon mit 17 Jahren war C. entschlossen, Abhilfe zu schaffen.", "lang": "de" }],
+    "examplesDe": [
+      {
+        "text": "Schon mit 17 Jahren war C. entschlossen, Abhilfe zu schaffen.",
+        "lang": "de"
+      }
+    ],
     "_reason": "DWDS: корпусный пример («C.» — обезличенное имя, так принято в корпусных цитатах DWDS, как и в других примерах этой таблицы)."
   },
   "DE00044": {
@@ -97,18 +126,29 @@
   },
   "DE00053": {
     "examplesDe": [
-      { "text": "Die Abhängigkeit junger Wissenschaftler vom Wohlwollen ihrer Vorgesetzten birgt hohe Risiken.", "lang": "de" }
+      {
+        "text": "Die Abhängigkeit junger Wissenschaftler vom Wohlwollen ihrer Vorgesetzten birgt hohe Risiken.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример."
   },
   "DE00062": {
     "examplesDe": [
-      { "text": "Es scheint vielmehr, daß man ein Recht dazu hat, die Frage abzulehnen.", "lang": "de" }
+      {
+        "text": "Es scheint vielmehr, daß man ein Recht dazu hat, die Frage abzulehnen.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример (изначально Sigmund Freud, «Das Unbehagen in der Kultur», 1930, процитирован в статье DWDS) для общего значения «отклонять, отвергать»."
   },
   "DE00074": {
-    "examplesDe": [{ "text": "›menschlich‹ ist eine Ableitung von ›Mensch‹.", "lang": "de" }],
+    "examplesDe": [
+      {
+        "text": "›menschlich‹ ist eine Ableitung von ›Mensch‹.",
+        "lang": "de"
+      }
+    ],
     "_reason": "Пример уже был в таблице (Kollokationen), но как короткая фраза без точки — эвристика не распознала его как предложение. Перенёс в «Примеры» вручную: по сути это законченная иллюстративная фраза из DWDS."
   },
   "DE00076": {
@@ -121,7 +161,12 @@
     "_reason": "DWDS: корпусный пример, особенно в тему словаря (труд/трудовое право)."
   },
   "DE00089": {
-    "examplesDe": [{ "text": "Ich hatte mir doch so fest vorgenommen, mit ihm abzurechnen.", "lang": "de" }],
+    "examplesDe": [
+      {
+        "text": "Ich hatte mir doch so fest vorgenommen, mit ihm abzurechnen.",
+        "lang": "de"
+      }
+    ],
     "_reason": "DWDS: корпусный пример для переносного значения «призвать к ответу»."
   },
   "DE00090": {
@@ -135,13 +180,19 @@
   },
   "DE00091": {
     "examplesDe": [
-      { "text": "Eine Absage im letzten Moment sollten Sie natürlich mündlich erledigen.", "lang": "de" }
+      {
+        "text": "Eine Absage im letzten Moment sollten Sie natürlich mündlich erledigen.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример, подходящий именно к общему значению «уведомление, что что-то не состоится»."
   },
   "DE00092": {
     "examplesDe": [
-      { "text": "Am Ende saß er doch nur mit einer liebenswürdig formulierten Absage da.", "lang": "de" }
+      {
+        "text": "Am Ende saß er doch nur mit einer liebenswürdig formulierten Absage da.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример для значения «отказ, отрицательный ответ»."
   },
@@ -165,8 +216,2037 @@
   },
   "DE00086": {
     "examplesDe": [
-      { "text": "Die Zahl der Abmeldungen sank ständig in den vergangenen fünf Jahren.", "lang": "de" }
+      {
+        "text": "Die Zahl der Abmeldungen sank ständig in den vergangenen fünf Jahren.",
+        "lang": "de"
+      }
     ],
     "_reason": "DWDS: корпусный пример (Bild, 21.08.2004, процитирован в статье DWDS)."
+  },
+  "DE00195": {
+    "examplesDe": [
+      {
+        "text": "Sich mit dem Akkordlohn zur Ruhe zu setzen, geht allerdings schon gar nicht.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Akkordlohn (итерация 8, партия 1 из 200)."
+  },
+  "DE00200": {
+    "examplesDe": [
+      {
+        "text": "Die hatten dafür gestimmt, das genossenschaftliche Unternehmen in eine Aktiengesellschaft umzuwandeln.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aktiengesellschaft (итерация 8, партия 1 из 200)."
+  },
+  "DE00201": {
+    "examplesDe": [
+      {
+        "text": "Die Aktionäre erwarten, dass ihre Anlagen so effizient wie möglich gemanagt werden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aktionär (итерация 8, партия 1 из 200)."
+  },
+  "DE00220": {
+    "examplesDe": [
+      {
+        "text": "Und auch der aktuelle Film des Regisseurs zeigt, dass künftig wieder mit ihm zu rechnen ist.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова aktuell (итерация 8, партия 1 из 200)."
+  },
+  "DE00233": {
+    "examplesDe": [
+      {
+        "text": "Wir müssen Formen gemeinschaftlicher Entscheidungsfindung entdecken, die dazu geeignet sind, unsere Allmenden zu managen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Allmende (итерация 8, партия 1 из 200)."
+  },
+  "DE00240": {
+    "examplesDe": [
+      {
+        "text": "Oft steht man im Alltagsleben vor dem Problem, sein Verhalten auf das mögliche Verhalten eines anderen abstimmen zu müssen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Alltagsleben (итерация 8, партия 1 из 200)."
+  },
+  "DE00245": {
+    "examplesDe": [
+      {
+        "text": "Bei den Herren liegt die Altersgrenze jetzt bei etwa 26 Jahren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Altersgrenze (итерация 8, партия 1 из 200)."
+  },
+  "DE00246": {
+    "examplesDe": [
+      {
+        "text": "Das betrifft auch die vorgeschriebene Altersgrenze, die bei 40 Jahren festgelegt wurde.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Altersgrenze (итерация 8, партия 1 из 200)."
+  },
+  "DE00247": {
+    "examplesDe": [
+      {
+        "text": "Die Bereitschaft zu solchem Engagement nimmt in allen Altersklassen zu.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Altersklasse (итерация 8, партия 1 из 200)."
+  },
+  "DE00248": {
+    "examplesDe": [
+      {
+        "text": "In dieser Altersklasse ist auch das Rauchen am stärksten verbreitet.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Altersklasse (итерация 8, партия 1 из 200)."
+  },
+  "DE00268": {
+    "examplesDe": [
+      {
+        "text": "Völlig zutreffend geht das Amtsgericht davon aus, daß die Software zur Abnahme nicht völlig fehlerfrei sein muß.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Amtsgericht (итерация 8, партия 1 из 200)."
+  },
+  "DE00271": {
+    "examplesDe": [
+      {
+        "text": "Aber ich kann mich in meiner Amtszeit von 1985 bis 1989 an keinen derartigen Fall erinnern.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Amtszeit (итерация 8, партия 1 из 200)."
+  },
+  "DE00337": {
+    "examplesDe": [
+      {
+        "text": "Und früh ersetzten sie handwerkliche Ausbildung durch Anlernberufe in der Industrie.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Anlernberuf (итерация 8, партия 1 из 200)."
+  },
+  "DE00518": {
+    "examplesDe": [
+      {
+        "text": "Naturgemäß ist man bestrebt gewesen, die Arbeitsbedingungen so einzurichten, daß kontinuierlich verfahren werden kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsbedingung (итерация 8, партия 1 из 200)."
+  },
+  "DE00522": {
+    "examplesDe": [
+      {
+        "text": "Im Zins, der Bestandteil des Mehrwerts sei, werde dem Arbeiter ein Teil seines Arbeitsertrages vorenthalten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsertrag (итерация 8, партия 1 из 200)."
+  },
+  "DE00535": {
+    "examplesDe": [
+      {
+        "text": "Noch hält anscheinend viele das gute Arbeitsklima eines kleinen Hauses mit fast familiärer Atmosphäre.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsklima (итерация 8, партия 1 из 200)."
+  },
+  "DE00549": {
+    "examplesDe": [
+      {
+        "text": "Die Arbeitslosenversicherung bewahrt nur für eine begrenzte Zeit vor dem sozialen Abstieg.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitslosenversicherung (итерация 8, партия 1 из 200)."
+  },
+  "DE00577": {
+    "examplesDe": [
+      {
+        "text": "An den Schulen werden die zukünftigen Bauern in Fächern wie Betriebsführung, Arbeitspädagogik oder Agrarrecht unterrichtet.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Arbeitspädagogik (итерация 8, партия 1 из 200)."
+  },
+  "DE00579": {
+    "examplesDe": [
+      {
+        "text": "Mit dem Arbeitsrecht nahmen es ihre Chefs nicht so genau.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsrecht (итерация 8, партия 1 из 200)."
+  },
+  "DE00608": {
+    "examplesDe": [
+      {
+        "text": "Tatsächlich hat sich die Art der digitalen Arbeitsvermittlung in den letzten Jahren radikal verändert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsvermittlung (итерация 8, партия 1 из 200)."
+  },
+  "DE00749": {
+    "examplesDe": [
+      {
+        "text": "Schließlich gibt es eine staatliche Aufsichtsbehörde, die jeden solchen Export genehmigen muß.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aufsichtsbehörde (итерация 8, партия 1 из 200)."
+  },
+  "DE00773": {
+    "examplesDe": [
+      {
+        "text": "Die Aufstiegschancen sind natürlich geringer, aber das macht ihm nichts.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aufstiegschance (итерация 8, партия 1 из 200)."
+  },
+  "DE00800": {
+    "examplesDe": [
+      {
+        "text": "Die politische Verantwortung für moderne Ausbildungsberufe liegt letztlich bei der Regierung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ausbildungsberuf (итерация 8, партия 1 из 200)."
+  },
+  "DE00813": {
+    "examplesDe": [
+      {
+        "text": "An den Ausbildungsstätten ist man sich der Probleme durchaus bewusst.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ausbildungsstätte (итерация 8, партия 1 из 200)."
+  },
+  "DE00987": {
+    "examplesDe": [
+      {
+        "text": "Wir Babyboomer sind zwar sehr zahlreich, haben aber wenige Kinder bekommen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Babyboomer (итерация 8, партия 1 из 200)."
+  },
+  "DE01033": {
+    "examplesDe": [
+      {
+        "text": "Es wurde ein modernes Beamtenrecht geschaffen, die Beamten erhielten statt Sporteln jetzt wirkliches Gehalt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beamtenrecht (итерация 8, партия 1 из 200)."
+  },
+  "DE01124": {
+    "examplesDe": [
+      {
+        "text": "Hochbegabung geht mitunter mit Schulproblemen einher, stellten Mitarbeiter des Internationalen Centrums für Begabungsforschung in Münster fest.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Begabungsforschung (итерация 8, партия 1 из 200)."
+  },
+  "DE01134": {
+    "examplesDe": [
+      {
+        "text": "Nun ist Wachstum, bei begrenzten zivilisatorischen Mitteln, nicht unbegrenzt möglich.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова begrenzt (итерация 8, партия 1 из 200)."
+  },
+  "DE01136": {
+    "examplesDe": [
+      {
+        "text": "Sie besteht vielmehr in einer systematischen Aufteilung von Macht zum Zweck ihrer Begrenzung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Begrenzung (итерация 8, партия 1 из 200)."
+  },
+  "DE01192": {
+    "examplesDe": [
+      {
+        "text": "Ich glaube, irgendwo liegt da das Problem der psychischen Belastbarkeit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Belastbarkeit (итерация 8, партия 1 из 200)."
+  },
+  "DE01275": {
+    "examplesDe": [
+      {
+        "text": "Wer heute eine entsprechende Ausbildung beginnt, darf sich über exzellente Berufsaussichten freuen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufsaussicht (итерация 8, партия 1 из 200)."
+  },
+  "DE01282": {
+    "examplesDe": [
+      {
+        "text": "Rund zwei Drittel, die sich für diesen »dritten Bildungsweg« entscheiden, sind berufserfahrene Frauen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова berufserfahren (итерация 8, партия 1 из 200)."
+  },
+  "DE01284": {
+    "examplesDe": [
+      {
+        "text": "Bisher sind 190 Betriebe mit dem Leistungsabzeichen für vorbildliche Berufserziehung ausgezeichnet worden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufserziehung (итерация 8, партия 1 из 200)."
+  },
+  "DE01304": {
+    "examplesDe": [
+      {
+        "text": "Daß einer narrisch wird, ist in diesem Fall auch Berufsrisiko.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufsrisiko (итерация 8, партия 1 из 200)."
+  },
+  "DE01483": {
+    "examplesDe": [
+      {
+        "text": "Der Werbeleiter, der sich nicht um die Betriebsanalyse kümmert, gefährdet dadurch unter Umständen den Werbeerfolg, ja, seine Stellung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsanalyse (итерация 8, партия 1 из 200)."
+  },
+  "DE01489": {
+    "examplesDe": [
+      {
+        "text": "Außerdem gehen die Betriebskosten um ungefähr 80 Millionen Mark zurück.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebskosten (итерация 8, партия 1 из 200)."
+  },
+  "DE01490": {
+    "examplesDe": [
+      {
+        "text": "Ursprünglich glaubte die Betriebsleitung, den Schaden rasch beheben zu können.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsleitung (итерация 8, партия 1 из 200)."
+  },
+  "DE01491": {
+    "examplesDe": [
+      {
+        "text": "Sie führt sich vielmehr als verlängerter Arm der Betriebsleitung auf.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Betriebsleitung (итерация 8, партия 1 из 200)."
+  },
+  "DE01502": {
+    "examplesDe": [
+      {
+        "text": "Für die übrigen Arbeitnehmer finden sich Regelungen zum Bildungsurlaub in Tarifverträgen und Betriebsvereinbarungen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsvereinbarung (итерация 8, партия 1 из 200)."
+  },
+  "DE01504": {
+    "examplesDe": [
+      {
+        "text": "Eine Betriebsversammlung Ende Mai geriet zum Tribunal gegen die drei.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsversammlung (итерация 8, партия 1 из 200)."
+  },
+  "DE01632": {
+    "examplesDe": [
+      {
+        "text": "Außerdem bekommen sie für die Zeit, in der sie gleichzeitig kürzer arbeiten, sogar noch einen finanziellen Bonus.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bonus (итерация 8, партия 1 из 200)."
+  },
+  "DE01637": {
+    "examplesDe": [
+      {
+        "text": "Der Boom, an dem die Stadt zu ersticken drohte, bricht mit einemmal ab.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Boom (итерация 8, партия 1 из 200)."
+  },
+  "DE01638": {
+    "examplesDe": [
+      {
+        "text": "Tatsächlich ist Bossing häufig das Ergebnis von Führungsschwäche und ungesunden Strukturen im Betrieb.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bossing (итерация 8, партия 1 из 200)."
+  },
+  "DE01644": {
+    "examplesDe": [
+      {
+        "text": "Neue Gesetze fordern nicht nur angesichts dieser Massen einen besseren Brandschutz.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Brandschutz (итерация 8, партия 1 из 200)."
+  },
+  "DE01654": {
+    "examplesDe": [
+      {
+        "text": "Ich habe ein Bruttogehalt von 1100 Mark, raus bekomme ich 862 Mark.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bruttogehalt (итерация 8, партия 1 из 200)."
+  },
+  "DE01664": {
+    "examplesDe": [
+      {
+        "text": "Denn der Bundesangestelltentarif (BAT) wird nach mehr als 40 Jahren abgeschafft und durch ein zeitgemäßes System ersetzt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bundesangestelltentarif (итерация 8, партия 1 из 200)."
+  },
+  "DE01754": {
+    "examplesDe": [
+      {
+        "text": "Oft ist es auch sinnvoll, das Zusammenwachsen von Teams zu coachen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова coachen (итерация 8, партия 1 из 200)."
+  },
+  "DE01756": {
+    "examplesDe": [
+      {
+        "text": "Zu seiner Ausführung bediente er sich vor allem der Collage, einer Technik, die in der zeitgenössischen Kunst deutliche Spuren hinterlassen hat.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Collage (итерация 8, партия 1 из 200)."
+  },
+  "DE01758": {
+    "examplesDe": [
+      {
+        "text": "Unter ihnen sollen sich neun seltene kubistische Collagen befinden, deren Wert auf rund 40 Millionen Euro geschätzt wird.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова Collage (итерация 8, партия 1 из 200)."
+  },
+  "DE01759": {
+    "examplesDe": [
+      {
+        "text": "Ich versuche, deutsch in meine literarische Arbeit einzubeziehen, mindestens als Collage.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 3 слова Collage (итерация 8, партия 1 из 200)."
+  },
+  "DE01760": {
+    "examplesDe": [
+      {
+        "text": "Mit der Collage für 22 Musiker wandte sich Ketting von der seriellen Technik ab.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 4 слова Collage (итерация 8, партия 1 из 200)."
+  },
+  "DE01765": {
+    "examplesDe": [
+      {
+        "text": "Ein 750 Quadratkilometer großer Streifen soll eine »papierlose Stadt« beherbergen, die perfekt computerisiert ist.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова computerisieren (итерация 8, партия 1 из 200)."
+  },
+  "DE01766": {
+    "examplesDe": [
+      {
+        "text": "Er hat Tausende von Biographien untersucht und computerisiert, so daß er viele Variablen in immer neuen Anläufen miteinander korrelieren kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова computerisieren (итерация 8, партия 1 из 200)."
+  },
+  "DE01778": {
+    "examplesDe": [
+      {
+        "text": "Doch heute ist das dank moderner Datenverarbeitung kein Problem mehr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Datenverarbeitung (итерация 8, партия 1 из 200)."
+  },
+  "DE01779": {
+    "examplesDe": [
+      {
+        "text": "Außerdem muss die Dauerarbeitslosigkeit in der finanziellen Verantwortung des Bundes bleiben.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Dauerarbeitslosigkeit (итерация 8, партия 1 из 200)."
+  },
+  "DE01783": {
+    "examplesDe": [
+      {
+        "text": "Denn Deflation kann, darüber sind sich die Ökonomen einig, gefährlicher werden als Inflation.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Deflation (итерация 8, партия 1 из 200)."
+  },
+  "DE01827": {
+    "examplesDe": [
+      {
+        "text": "Für die Menschen im Arbeitsprozeß bedeutet dies eine ungeheure Dequalifizierung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Dequalifizierung (итерация 8, партия 1 из 200)."
+  },
+  "DE01883": {
+    "examplesDe": [
+      {
+        "text": "Nur ein Ruhen sei erlaubt, zitiert er mir aus seiner Dienstordnung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Dienstordnung (итерация 8, партия 1 из 200)."
+  },
+  "DE01907": {
+    "examplesDe": [
+      {
+        "text": "In Ihrem Fall greift Ihr Direktionsrecht nicht, weil die Pausen konkret im Vertrag bestimmt wurden, die Mitarbeiter sich hierauf berufen können.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Direktionsrecht (итерация 8, партия 1 из 200)."
+  },
+  "DE01930": {
+    "examplesDe": [
+      {
+        "text": "Dennoch würden sie auf jeden Fall strafrechtlich und auch nach dem Disziplinarrecht verfolgt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Disziplinarrecht (итерация 8, партия 1 из 200)."
+  },
+  "DE02019": {
+    "examplesDe": [
+      {
+        "text": "ein Buch, die Zeitschriftenreihe einbinden",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова einbinden (итерация 8, партия 1 из 200)."
+  },
+  "DE02031": {
+    "examplesDe": [
+      {
+        "text": "Das kleine Werk fällt zwischen den Einfamilienhäusern in der Straße nicht weiter auf.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einfamilienhaus (итерация 8, партия 1 из 200)."
+  },
+  "DE02039": {
+    "examplesDe": [
+      {
+        "text": "die Einführung eines Schlauches, einer Sonde, des Fieberthermometers",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einführung (итерация 8, партия 1 из 200)."
+  },
+  "DE02072": {
+    "examplesDe": [
+      {
+        "text": "Die Länder kontrollierten im Schnitt jährlich nur 15 Prozent der Einkommensmillionäre.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einkommensmillionär (итерация 8, партия 1 из 200)."
+  },
+  "DE02078": {
+    "examplesDe": [
+      {
+        "text": "In der ganzen französischen Bourgeoisie ist die Einkommensteuer geradezu verhaßt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einkommensteuer (итерация 8, партия 1 из 200)."
+  },
+  "DE02080": {
+    "examplesDe": [
+      {
+        "text": "Das Land weist inzwischen eine ähnlich ungleiche Einkommensverteilung auf wie lateinamerikanische Länder.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einkommensverteilung (итерация 8, партия 1 из 200)."
+  },
+  "DE02140": {
+    "examplesDe": [
+      {
+        "text": "seine Ausgaben, Mahlzeiten einschränken",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова einschränken (итерация 8, партия 1 из 200)."
+  },
+  "DE02193": {
+    "examplesDe": [
+      {
+        "text": "Manche der älteren Arbeiter können kaum schreiben, heute gelten dagegen zwölf Jahre Schulbildung als Einstellungsbedingung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einstellungsbedingung (итерация 8, партия 1 из 200)."
+  },
+  "DE02194": {
+    "examplesDe": [
+      {
+        "text": "Diese Jobs bedeuten einen Einstieg für jene, die es früher vielleicht schwer hatten, überhaupt Arbeit zu finden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einstieg (итерация 8, партия 1 из 200)."
+  },
+  "DE02198": {
+    "examplesDe": [
+      {
+        "text": "Ein guter Einstieg sorgt dafür, dass der Leser unbedingt weiterlesen will.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 3 слова Einstieg (итерация 8, партия 1 из 200)."
+  },
+  "DE00818": {
+    "examplesDe": [
+      {
+        "text": "Vielleicht möchte ein 17‑jähriger Jugendlicher ja mal seine 16‑jährige Freundin ins Kino ausführen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 2 слова ausführen (итерация 8, партия 1 из 200)."
+  },
+  "DE00867": {
+    "examplesDe": [
+      {
+        "text": "Für jeden unbesetzten Platz sind pro Monat 100 Mark »Ausgleichsabgabe« zu zahlen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ausgleichsabgabe (итерация 8, партия 1 из 200)."
+  },
+  "DE00188": {
+    "examplesDe": [
+      {
+        "text": "Der Agrarsektor befindet sich zur Zeit in einer sehr dynamischen Phase.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Agrarsektor (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Agrarsektor",
+      "url": "https://www.dwds.de/wb/Agrarsektor"
+    }
+  },
+  "DE00239": {
+    "examplesDe": [
+      {
+        "text": "Es hat sich als richtig erwiesen, in der Alltagsarbeit pragmatisch zu operieren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Alltagsarbeit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Alltagsarbeit",
+      "url": "https://www.dwds.de/wb/Alltagsarbeit"
+    }
+  },
+  "DE00307": {
+    "examplesDe": [
+      {
+        "text": "Auch rund 600 angestellte Lehrer in 20 Schulen legten die Arbeit nieder.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова angestellt (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/angestellt",
+      "url": "https://www.dwds.de/wb/angestellt"
+    }
+  },
+  "DE00199": {
+    "examplesDe": [
+      {
+        "text": "Künftig wollen wir vor allem organisch wachsen, unterstützt von eher kleineren Akquisitionen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Akquisition (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Akquisition",
+      "url": "https://www.dwds.de/wb/Akquisition"
+    }
+  },
+  "DE00251": {
+    "examplesDe": [
+      {
+        "text": "Die selbsternannten Generationssprecher beanspruchten für ihre Alterskohorte nicht weniger als eine historische Mission.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Alterskohorte (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Alterskohorte",
+      "url": "https://www.dwds.de/wb/Alterskohorte"
+    }
+  },
+  "DE00253": {
+    "examplesDe": [
+      {
+        "text": "Kein anderes Land der Welt hat eine derart ungünstige Altersstruktur.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Altersstruktur (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Altersstruktur",
+      "url": "https://www.dwds.de/wb/Altersstruktur"
+    }
+  },
+  "DE00255": {
+    "examplesDe": [
+      {
+        "text": "Eine Volkspartei ist eine schichten‑ und altersübergreifende Interessenvertretung und Identifikationsinstanz.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова altersübergreifend (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/altersübergreifend",
+      "url": "https://www.dwds.de/wb/alters%C3%BCbergreifend"
+    }
+  },
+  "DE00422": {
+    "examplesDe": [
+      {
+        "text": "Auf jeden Fall sollten Sie die Akte nach dem Ende eines Anstellungsverhältnisses nicht sofort vernichten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Anstellungsverhältnis (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Anstellungsverhältnis",
+      "url": "https://www.dwds.de/wb/Anstellungsverh%C3%A4ltnis"
+    }
+  },
+  "DE00448": {
+    "examplesDe": [
+      {
+        "text": "Am bekanntesten ist wohl aufgrund der einfachen Anwendbarkeit die lineare Regression.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Anwendbarkeit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Anwendbarkeit",
+      "url": "https://www.dwds.de/wb/Anwendbarkeit"
+    }
+  },
+  "DE00456": {
+    "examplesDe": [
+      {
+        "text": "Es gibt eine strikte Anwesenheitspflicht, und wer kein Engagement bringt, wird ausgeschlossen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Anwesenheitspflicht (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Anwesenheitspflicht",
+      "url": "https://www.dwds.de/wb/Anwesenheitspflicht"
+    }
+  },
+  "DE00512": {
+    "examplesDe": [
+      {
+        "text": "Aktuell sind 437000 offene Stellen bei den Arbeitsagenturen gemeldet, das sind 62000 weniger als vor einem Jahr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsagentur (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsagentur",
+      "url": "https://www.dwds.de/wb/Arbeitsagentur"
+    }
+  },
+  "DE00514": {
+    "examplesDe": [
+      {
+        "text": "In dieser Zeit hat er viele Arbeitsangebote aus den alten Ländern abgelehnt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsangebot (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsangebot",
+      "url": "https://www.dwds.de/wb/Arbeitsangebot"
+    }
+  },
+  "DE00520": {
+    "examplesDe": [
+      {
+        "text": "Die antiquierten Strukturen spiegeln sich in den Arbeitsergebnissen der Verwaltung wider.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsergebnis (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsergebnis",
+      "url": "https://www.dwds.de/wb/Arbeitsergebnis"
+    }
+  },
+  "DE00556": {
+    "examplesDe": [
+      {
+        "text": "Logisch ist das nicht, aber auch so lässt sich die Arbeitsmarktstatistik aufhellen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsmarktstatistik (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsmarktstatistik",
+      "url": "https://www.dwds.de/wb/Arbeitsmarktstatistik"
+    }
+  },
+  "DE00558": {
+    "examplesDe": [
+      {
+        "text": "Die Beschäftigten dürfen nur begrenzte Zeit pro Tag arbeiten und werden arbeitsmedizinisch betreut.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова arbeitsmedizinisch (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/arbeitsmedizinisch",
+      "url": "https://www.dwds.de/wb/arbeitsmedizinisch"
+    }
+  },
+  "DE00566": {
+    "examplesDe": [
+      {
+        "text": "Das belastet sie, macht sie auf Dauer krank und mindert die Arbeitsmotivation.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsmotivation (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsmotivation",
+      "url": "https://www.dwds.de/wb/Arbeitsmotivation"
+    }
+  },
+  "DE00568": {
+    "examplesDe": [
+      {
+        "text": "Die Auslagerung von Arbeitspaketen war dabei gar nicht neu, aber die Art der Kooperation.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitspaket (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitspaket",
+      "url": "https://www.dwds.de/wb/Arbeitspaket"
+    }
+  },
+  "DE00572": {
+    "examplesDe": [
+      {
+        "text": "Früher sagte man, ein Angestellter bei der Bank, das sei so eine Art Beamter – hundert Prozent Arbeitsplatzsicherheit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsplatzsicherheit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsplatzsicherheit",
+      "url": "https://www.dwds.de/wb/Arbeitsplatzsicherheit"
+    }
+  },
+  "DE00582": {
+    "examplesDe": [
+      {
+        "text": "Wenn wir das nicht wollen, müssen wir jede Arbeit, die nicht gesundheitsschädigend ist oder gegen die Arbeitsschutzgesetze verstößt, als zumutbar betrachten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsschutzgesetz (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsschutzgesetz",
+      "url": "https://www.dwds.de/wb/Arbeitsschutzgesetz"
+    }
+  },
+  "DE00584": {
+    "examplesDe": [
+      {
+        "text": "Dabei hat sich vor allem die Arbeitssituation zuletzt deutlich verbessert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitssituation (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitssituation",
+      "url": "https://www.dwds.de/wb/Arbeitssituation"
+    }
+  },
+  "DE00609": {
+    "examplesDe": [
+      {
+        "text": "Auch er warnt davor, sich mit der hohen Arbeitsverpflichtung zu übernehmen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsverpflichtung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsverpflichtung",
+      "url": "https://www.dwds.de/wb/Arbeitsverpflichtung"
+    }
+  },
+  "DE00611": {
+    "examplesDe": [
+      {
+        "text": "In den letzten zehn Jahren sei das Arbeitsvolumen im Schnitt um 100 Stunden im Jahr gesunken.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitsvolumen (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitsvolumen",
+      "url": "https://www.dwds.de/wb/Arbeitsvolumen"
+    }
+  },
+  "DE00616": {
+    "examplesDe": [
+      {
+        "text": "Dieses Verfahren jedoch entspricht nicht den heutigen Erkenntnissen der arbeitswissenschaftlichen Forschung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова arbeitswissenschaftlich (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/arbeitswissenschaftlich",
+      "url": "https://www.dwds.de/wb/arbeitswissenschaftlich"
+    }
+  },
+  "DE00621": {
+    "examplesDe": [
+      {
+        "text": "Damit das so bleibt, hat er ein neues Arbeitszeitmodell eingeführt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitszeitmodell (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitszeitmodell",
+      "url": "https://www.dwds.de/wb/Arbeitszeitmodell"
+    }
+  },
+  "DE00622": {
+    "examplesDe": [
+      {
+        "text": "Arbeitszeitpolitik muß geschmeidig sein, wenn das sinnvolle Instrument nicht zerstört werden soll.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitszeitpolitik (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitszeitpolitik",
+      "url": "https://www.dwds.de/wb/Arbeitszeitpolitik"
+    }
+  },
+  "DE00623": {
+    "examplesDe": [
+      {
+        "text": "Von den Kirchen hingegen wird ein vorbildliches Verhalten bei Arbeitszeitregelungen erwartet.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitszeitregelung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitszeitregelung",
+      "url": "https://www.dwds.de/wb/Arbeitszeitregelung"
+    }
+  },
+  "DE00626": {
+    "examplesDe": [
+      {
+        "text": "Dadurch sinkt die Arbeitszufriedenheit, und die innere Bindung an den Betrieb wird schwächer.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Arbeitszufriedenheit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Arbeitszufriedenheit",
+      "url": "https://www.dwds.de/wb/Arbeitszufriedenheit"
+    }
+  },
+  "DE00640": {
+    "examplesDe": [
+      {
+        "text": "Selbstverständlich reflektiert man darauf, was die bisherige Armutsforschung an Erkenntnissen zutage gefördert hat.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Armutsforschung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Armutsforschung",
+      "url": "https://www.dwds.de/wb/Armutsforschung"
+    }
+  },
+  "DE00641": {
+    "examplesDe": [
+      {
+        "text": "So war im August letzten Jahres jedes sechste Kind armutsgefährdet.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова armutsgefährdet (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/armutsgefährdet",
+      "url": "https://www.dwds.de/wb/armutsgef%C3%A4hrdet"
+    }
+  },
+  "DE00642": {
+    "examplesDe": [
+      {
+        "text": "Die Armutsgefährdung ist deutlich zurückgegangen, weil neue Jobs geschaffen wurden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Armutsgefährdung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Armutsgefährdung",
+      "url": "https://www.dwds.de/wb/Armutsgef%C3%A4hrdung"
+    }
+  },
+  "DE00648": {
+    "examplesDe": [
+      {
+        "text": "Die Zeit für einen koordinierten Beschluss in der europäischen Asylpolitik war also mehr als reif.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Asylpolitik (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Asylpolitik",
+      "url": "https://www.dwds.de/wb/Asylpolitik"
+    }
+  },
+  "DE00672": {
+    "examplesDe": [
+      {
+        "text": "Doch die Verwaltung wäre nicht die Verwaltung, wenn Mängel in der Aufbauorganisation nicht auf andere Weise überbrückt werden könnten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aufbauorganisation (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Aufbauorganisation",
+      "url": "https://www.dwds.de/wb/Aufbauorganisation"
+    }
+  },
+  "DE00681": {
+    "examplesDe": [
+      {
+        "text": "Manche Stelleninserate tragen extradick auf, weil sich bei sachlicher Aufgabenbeschreibung kaum jemand melden würde.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aufgabenbeschreibung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Aufgabenbeschreibung",
+      "url": "https://www.dwds.de/wb/Aufgabenbeschreibung"
+    }
+  },
+  "DE00682": {
+    "examplesDe": [
+      {
+        "text": "Normalerweise behalten diese Regionen ihre Aufgabenverteilung während des ganzen Lebens bei.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Aufgabenverteilung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Aufgabenverteilung",
+      "url": "https://www.dwds.de/wb/Aufgabenverteilung"
+    }
+  },
+  "DE00775": {
+    "examplesDe": [
+      {
+        "text": "Aufstiegsorientierte Personen kommen meistens aus sozial benachteiligten Schichten, die unbedingt Karriere machen wollen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова aufstiegsorientiert (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/aufstiegsorientiert",
+      "url": "https://www.dwds.de/wb/aufstiegsorientiert"
+    }
+  },
+  "DE00806": {
+    "examplesDe": [
+      {
+        "text": "Gleichwohl sei die Lage auf dem Ausbildungsmarkt wegen der schwierigen wirtschaftlichen Situation angespannt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ausbildungsmarkt (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ausbildungsmarkt",
+      "url": "https://www.dwds.de/wb/Ausbildungsmarkt"
+    }
+  },
+  "DE00812": {
+    "examplesDe": [
+      {
+        "text": "Der größte Teil derer, die nicht ausbildungsreif sind, die keinen oder einen schwachen Schulabschluss haben, ist letztlich an Sprachproblemen gescheitert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова ausbildungsreif (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/ausbildungsreif",
+      "url": "https://www.dwds.de/wb/ausbildungsreif"
+    }
+  },
+  "DE00815": {
+    "examplesDe": [
+      {
+        "text": "Es seien von der Wirtschaft 30000 Stellen versprochen worden, entstanden seien schließlich 53000 Ausbildungsverhältnisse.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ausbildungsverhältnis (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ausbildungsverhältnis",
+      "url": "https://www.dwds.de/wb/Ausbildungsverh%C3%A4ltnis"
+    }
+  },
+  "DE00974": {
+    "examplesDe": [
+      {
+        "text": "Sie alle müssen Überzeugungsarbeit leisten, denn der Automatisierungsgrad in der Flugsicherung ist gering.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Automatisierungsgrad (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Automatisierungsgrad",
+      "url": "https://www.dwds.de/wb/Automatisierungsgrad"
+    }
+  },
+  "DE00991": {
+    "examplesDe": [
+      {
+        "text": "Ich lasse mir die drei schönsten Tage des Jahres nicht durch meine Bachelorarbeit verderben.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bachelorarbeit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bachelorarbeit",
+      "url": "https://www.dwds.de/wb/Bachelorarbeit"
+    }
+  },
+  "DE01015": {
+    "examplesDe": [
+      {
+        "text": "Bevor sie erneut Pläne schmieden, müssen sie nun erst einmal Basisarbeit leisten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Basisarbeit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Basisarbeit",
+      "url": "https://www.dwds.de/wb/Basisarbeit"
+    }
+  },
+  "DE01016": {
+    "examplesDe": [
+      {
+        "text": "Das Basismodul bietet bereits eine vollständige Netzwerkanalyse und Protokolldekodierung für ein einzelnes Segment.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Basismodul (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Basismodul",
+      "url": "https://www.dwds.de/wb/Basismodul"
+    }
+  },
+  "DE01017": {
+    "examplesDe": [
+      {
+        "text": "Ohne Basiswissen steht man auch mit ihnen wie der Ochs vor dem Berg.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Basiswissen (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Basiswissen",
+      "url": "https://www.dwds.de/wb/Basiswissen"
+    }
+  },
+  "DE01025": {
+    "examplesDe": [
+      {
+        "text": "Ebenso wichtig sind die sozialistischen, syndikalistischen Traditionen und die der Bauernbewegung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bauernbewegung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bauernbewegung",
+      "url": "https://www.dwds.de/wb/Bauernbewegung"
+    }
+  },
+  "DE01064": {
+    "examplesDe": [
+      {
+        "text": "Bedarfsanalysen hätten gezeigt, daß die stationäre Pflege nicht ausgebaut werden müsse.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bedarfsanalyse (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bedarfsanalyse",
+      "url": "https://www.dwds.de/wb/Bedarfsanalyse"
+    }
+  },
+  "DE01066": {
+    "examplesDe": [
+      {
+        "text": "Von richtigen Flops mit bedarfsorientiertem Theater weiß Benz bisher nicht zu berichten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова bedarfsorientiert (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/bedarfsorientiert",
+      "url": "https://www.dwds.de/wb/bedarfsorientiert"
+    }
+  },
+  "DE01155": {
+    "examplesDe": [
+      {
+        "text": "Post‑Sprecher Dieter Nawrath bestätigte aber, daß bei der noch 1999 oder spätestens 2000 anstehenden Umgestaltung die Behindertenfreundlichkeit eines der Umbaukriterien sein werde.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Behindertenfreundlichkeit (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Behindertenfreundlichkeit",
+      "url": "https://www.dwds.de/wb/Behindertenfreundlichkeit"
+    }
+  },
+  "DE01216": {
+    "examplesDe": [
+      {
+        "text": "Dann wird die Belegschaftsstärke von jetzt 9500 auf 12500 anwachsen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Belegschaftsstärke (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Belegschaftsstärke",
+      "url": "https://www.dwds.de/wb/Belegschaftsst%C3%A4rke"
+    }
+  },
+  "DE01217": {
+    "examplesDe": [
+      {
+        "text": "Es sei die »längste Belegschaftsversammlung in der Geschichte von Opel« gewesen, hieß es.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Belegschaftsversammlung (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Belegschaftsversammlung",
+      "url": "https://www.dwds.de/wb/Belegschaftsversammlung"
+    }
+  },
+  "DE01238": {
+    "examplesDe": [
+      {
+        "text": "Später luden sie eine Beraterin vom Forum für Gemeinschaftliches Wohnen ein.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beraterin (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beraterin",
+      "url": "https://www.dwds.de/wb/Beraterin"
+    }
+  },
+  "DE01279": {
+    "examplesDe": [
+      {
+        "text": "Passt Nachwuchs jetzt in die Berufsbiografie oder steht erst noch ein Karriereschritt an – bei wem?",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufsbiografie (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufsbiografie",
+      "url": "https://www.dwds.de/wb/Berufsbiografie"
+    }
+  },
+  "DE01281": {
+    "examplesDe": [
+      {
+        "text": "Es spricht nichts dagegen, mit dem Bachelor denjenigen Studenten einen Berufseinstieg zu ermöglichen, die anwendungsorientiert arbeiten wollen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufseinstieg (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufseinstieg",
+      "url": "https://www.dwds.de/wb/Berufseinstieg"
+    }
+  },
+  "DE01285": {
+    "examplesDe": [
+      {
+        "text": "Eine solche Form des Protestes sei unvereinbar mit der ärztlichen Berufsethik.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufsethik (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufsethik",
+      "url": "https://www.dwds.de/wb/Berufsethik"
+    }
+  },
+  "DE01286": {
+    "examplesDe": [
+      {
+        "text": "Es wird endlich eine breite, berufsethische Diskussion über Standards in Gang kommen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова berufsethisch (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/berufsethisch",
+      "url": "https://www.dwds.de/wb/berufsethisch"
+    }
+  },
+  "DE01301": {
+    "examplesDe": [
+      {
+        "text": "Wissenschaftliche, berufspolitische und kommerzielle Anliegen der Medizin müßten stärker verknüpft werden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова berufspolitisch (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/berufspolitisch",
+      "url": "https://www.dwds.de/wb/berufspolitisch"
+    }
+  },
+  "DE01302": {
+    "examplesDe": [
+      {
+        "text": "In seiner 40‑jährigen Berufspraxis sei er nur mit einem vergleichbar »schicksalhaften« Fall konfrontiert gewesen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufspraxis (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufspraxis",
+      "url": "https://www.dwds.de/wb/Berufspraxis"
+    }
+  },
+  "DE01307": {
+    "examplesDe": [
+      {
+        "text": "Tatsächlich werden die Berufsstrukturen immer flüssiger und ihre Entwicklung wird immer schwerer vorherzusagen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufsstruktur (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufsstruktur",
+      "url": "https://www.dwds.de/wb/Berufsstruktur"
+    }
+  },
+  "DE01318": {
+    "examplesDe": [
+      {
+        "text": "Somit tritt man früher in die Berufswelt mit einem festen Gehalt ein.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Berufswelt (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Berufswelt",
+      "url": "https://www.dwds.de/wb/Berufswelt"
+    }
+  },
+  "DE01368": {
+    "examplesDe": [
+      {
+        "text": "Die Dauer der Zahlung staffelt sich dann nach der vorangegangenen Beschäftigungsdauer.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsdauer (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsdauer",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsdauer"
+    }
+  },
+  "DE01369": {
+    "examplesDe": [
+      {
+        "text": "Ähnlich sieht es bei der Zunahme von atypischen Beschäftigungsformen aus.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsform (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsform",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsform"
+    }
+  },
+  "DE01370": {
+    "examplesDe": [
+      {
+        "text": "Worum geht es bei den Fragen, die mit dem Beschäftigungsförderungsgesetz, mit der Teilzeitregelung und mit dem Betriebsverfassungsgesetz verbunden sind?",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsförderungsgesetz (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsförderungsgesetz",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsf%C3%B6rderungsgesetz"
+    }
+  },
+  "DE01371": {
+    "examplesDe": [
+      {
+        "text": "Allerdings sind Beschäftigungsgarantien fast immer zeitlich befristet, und das ist eine wichtige Einschränkung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsgarantie (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsgarantie",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsgarantie"
+    }
+  },
+  "DE01373": {
+    "examplesDe": [
+      {
+        "text": "Die Ursachen der bedrückenden Beschäftigungskrise lassen sich kurzfristig nicht beseitigen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungskrise (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungskrise",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungskrise"
+    }
+  },
+  "DE01380": {
+    "examplesDe": [
+      {
+        "text": "Die berufsbildende Oberschule bereitet in erster Linie auf den Übergang in das Beschäftigungssystem vor.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungssystem (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungssystem",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungssystem"
+    }
+  },
+  "DE01382": {
+    "examplesDe": [
+      {
+        "text": "Die Beschäftigungsverträge gelten jeweils für sieben bis maximal 21 Tage.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsvertrag (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsvertrag",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsvertrag"
+    }
+  },
+  "DE01420": {
+    "examplesDe": [
+      {
+        "text": "In zweiter Linie erst wäre über die künftige Besitzstruktur zu entscheiden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Besitzstruktur (итерация 8, партия 1 из 200).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Besitzstruktur",
+      "url": "https://www.dwds.de/wb/Besitzstruktur"
+    }
+  },
+  "DE01374": {
+    "examplesDe": [
+      {
+        "text": "In beiden Fällen verbessern sich die Beschäftigungsmöglichkeiten nicht, sie verschlechtern sich vielmehr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsmöglichkeit (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsmöglichkeit",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsm%C3%B6glichkeit"
+    }
+  },
+  "DE01375": {
+    "examplesDe": [
+      {
+        "text": "In der Beschäftigungspolitik gibt es bereits eine Koordinierung, und hier haben wir konkrete Ergebnisse.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungspolitik (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungspolitik",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungspolitik"
+    }
+  },
+  "DE01376": {
+    "examplesDe": [
+      {
+        "text": "Gleichwohl waren die beschäftigungspolitischen Erfolge in den beiden vergangenen Jahrzehnten insgesamt eindrucksvoll.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова beschäftigungspolitisch (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/beschäftigungspolitisch",
+      "url": "https://www.dwds.de/wb/besch%C3%A4ftigungspolitisch"
+    }
+  },
+  "DE01379": {
+    "examplesDe": [
+      {
+        "text": "Die Beschäftigungsstruktur hat sich viel stärker zum tertiären Sektor hin verschoben, als bisher angenommen wurde.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Beschäftigungsstruktur (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Beschäftigungsstruktur",
+      "url": "https://www.dwds.de/wb/Besch%C3%A4ftigungsstruktur"
+    }
+  },
+  "DE01494": {
+    "examplesDe": [
+      {
+        "text": "Um das zu vermeiden, braucht sie ein Minimum an Betriebspsychologie.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebspsychologie (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Betriebspsychologie",
+      "url": "https://www.dwds.de/wb/Betriebspsychologie"
+    }
+  },
+  "DE01497": {
+    "examplesDe": [
+      {
+        "text": "Und gemeint sind offensichtlich die zum Teil erstaunlichen Erfolge linker Listen bei den Betriebsratswahlen 1978.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsratswahl (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Betriebsratswahl",
+      "url": "https://www.dwds.de/wb/Betriebsratswahl"
+    }
+  },
+  "DE01500": {
+    "examplesDe": [
+      {
+        "text": "Bald aber waren die Betriebsstrukturen der Expansion nicht mehr gewachsen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Betriebsstruktur (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Betriebsstruktur",
+      "url": "https://www.dwds.de/wb/Betriebsstruktur"
+    }
+  },
+  "DE01547": {
+    "examplesDe": [
+      {
+        "text": "Die Bewerbungsfrist für das Programm, das studienbegleitend ausgerichtet ist, läuft bis zum 9.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bewerbungsfrist (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bewerbungsfrist",
+      "url": "https://www.dwds.de/wb/Bewerbungsfrist"
+    }
+  },
+  "DE01550": {
+    "examplesDe": [
+      {
+        "text": "Außerdem gibt es ein umfangreiches Rahmenprogramm, unter anderem mit täglichen Bewerbungstrainings.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bewerbungstraining (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bewerbungstraining",
+      "url": "https://www.dwds.de/wb/Bewerbungstraining"
+    }
+  },
+  "DE01551": {
+    "examplesDe": [
+      {
+        "text": "Das Bewerbungsverfahren kann sich relativ lange hinziehen, drei Monate sind absolut nicht ungewöhnlich.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bewerbungsverfahren (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bewerbungsverfahren",
+      "url": "https://www.dwds.de/wb/Bewerbungsverfahren"
+    }
+  },
+  "DE01565": {
+    "examplesDe": [
+      {
+        "text": "Auf den kalkulierbaren Bewährungsaufstieg zu einer Professur schauen deutsche Wissenschaftler schon lange mit Neid.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bewährungsaufstieg (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bewährungsaufstieg",
+      "url": "https://www.dwds.de/wb/Bew%C3%A4hrungsaufstieg"
+    }
+  },
+  "DE01591": {
+    "examplesDe": [
+      {
+        "text": "Entschlossen war er am Morgen in seinen Wagen gestiegen und zur Bezirksleitung gefahren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bezirksleitung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bezirksleitung",
+      "url": "https://www.dwds.de/wb/Bezirksleitung"
+    }
+  },
+  "DE01592": {
+    "examplesDe": [
+      {
+        "text": "Ab 55 Jahren sinkt die maximale Bezugsdauer von 32 auf 18 Monate.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bezugsdauer (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bezugsdauer",
+      "url": "https://www.dwds.de/wb/Bezugsdauer"
+    }
+  },
+  "DE01612": {
+    "examplesDe": [
+      {
+        "text": "Man sollte denken, im Zuge der Bildungsexpansion hätte sich das geändert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bildungsexpansion (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bildungsexpansion",
+      "url": "https://www.dwds.de/wb/Bildungsexpansion"
+    }
+  },
+  "DE01617": {
+    "examplesDe": [
+      {
+        "text": "Doch trotz der heftigen Proteste ließ das Parlament die umstrittene Bildungsreform am Abend passieren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bildungsreform (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bildungsreform",
+      "url": "https://www.dwds.de/wb/Bildungsreform"
+    }
+  },
+  "DE01618": {
+    "examplesDe": [
+      {
+        "text": "Die Bildungsrendite eines Studiums liegt zwischen 15 und 20 Prozent, wovon man sonst nur träumen kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bildungsrendite (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bildungsrendite",
+      "url": "https://www.dwds.de/wb/Bildungsrendite"
+    }
+  },
+  "DE01621": {
+    "examplesDe": [
+      {
+        "text": "Sie werden die notorische Bildungsungleichheit nicht abfedern helfen, der Aufwand steht in keinem Verhältnis zum erwartbaren Erfolg.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bildungsungleichheit (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bildungsungleichheit",
+      "url": "https://www.dwds.de/wb/Bildungsungleichheit"
+    }
+  },
+  "DE01624": {
+    "examplesDe": [
+      {
+        "text": "Klaus Klemm ist Professor für Bildungsökonomie an der Universität Essen und kennt die bayerischen Verhältnisse durch seine Studien an den Hauptschulen sehr genau.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bildungsökonomie (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bildungsökonomie",
+      "url": "https://www.dwds.de/wb/Bildungs%C3%B6konomie"
+    }
+  },
+  "DE01629": {
+    "examplesDe": [
+      {
+        "text": "Die Biopolitik hingegen ist erst seit drei Jahren auf der internationalen Agenda.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Biopolitik (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Biopolitik",
+      "url": "https://www.dwds.de/wb/Biopolitik"
+    }
+  },
+  "DE01630": {
+    "examplesDe": [
+      {
+        "text": "Dieser gibt sich, anders als die katholische Kirche, für die evangelische Kirche gemäßigt aufgeschlossen in biopolitischen Fragen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова biopolitisch (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/biopolitisch",
+      "url": "https://www.dwds.de/wb/biopolitisch"
+    }
+  },
+  "DE01636": {
+    "examplesDe": [
+      {
+        "text": "Statt dessen führte sie ein strikt auf Leistung basierendes Bonussystem ein.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bonussystem (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bonussystem",
+      "url": "https://www.dwds.de/wb/Bonussystem"
+    }
+  },
+  "DE01642": {
+    "examplesDe": [
+      {
+        "text": "Verfüge ich über genügend Branchenerfahrung, um mich am Markt zu behaupten?",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Branchenerfahrung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Branchenerfahrung",
+      "url": "https://www.dwds.de/wb/Branchenerfahrung"
+    }
+  },
+  "DE01643": {
+    "examplesDe": [
+      {
+        "text": "Nach einem branchenüblichen Muster überwies er ihnen das Geld auch nicht direkt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова branchenüblich (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/branchenüblich",
+      "url": "https://www.dwds.de/wb/branchen%C3%BCblich"
+    }
+  },
+  "DE01656": {
+    "examplesDe": [
+      {
+        "text": "Frank würde bei ihm etwa elf Euro die Stunde verdienen, bei rund 170 Stunden mache das einen Bruttolohn von 1800 Euro im Monat.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Bruttolohn (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Bruttolohn",
+      "url": "https://www.dwds.de/wb/Bruttolohn"
+    }
+  },
+  "DE01755": {
+    "examplesDe": [
+      {
+        "text": "Im Coaching will sie herausfinden, wie sie ihren Tag besser strukturieren kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Coaching (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Coaching",
+      "url": "https://www.dwds.de/wb/Coaching"
+    }
+  },
+  "DE01774": {
+    "examplesDe": [
+      {
+        "text": "Bei der nicht‑reaktiven Datenerhebung merkt er jedoch nicht, dass sein Verhalten automatisch erfasst wird.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Datenerhebung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Datenerhebung",
+      "url": "https://www.dwds.de/wb/Datenerhebung"
+    }
+  },
+  "DE01881": {
+    "examplesDe": [
+      {
+        "text": "Zudem sind mehr Freundlichkeit im Service und mehr Dienstleistungsmentalität gefordert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Dienstleistungsmentalität (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Dienstleistungsmentalität",
+      "url": "https://www.dwds.de/wb/Dienstleistungsmentalit%C3%A4t"
+    }
+  },
+  "DE01945": {
+    "examplesDe": [
+      {
+        "text": "Nicht alle festen Dozentenstellen sind besetzt, obwohl die Gelder bereits bewilligt sind.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Dozentenstelle (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Dozentenstelle",
+      "url": "https://www.dwds.de/wb/Dozentenstelle"
+    }
+  },
+  "DE01995": {
+    "examplesDe": [
+      {
+        "text": "Eine Effizienzsteigerung ist aber nicht nur über die Größe möglich.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Effizienzsteigerung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Effizienzsteigerung",
+      "url": "https://www.dwds.de/wb/Effizienzsteigerung"
+    }
+  },
+  "DE01998": {
+    "examplesDe": [
+      {
+        "text": "Es gibt weniger Ehrenamtliche, aber die, die weniger werden, machen mehr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ehrenamtliche (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ehrenamtliche",
+      "url": "https://www.dwds.de/wb/Ehrenamtliche"
+    }
+  },
+  "DE01999": {
+    "examplesDe": [
+      {
+        "text": "Die Ehrenamtspauschale, die in Vereinen Schatzmeister, Platzwart oder Eltern für Fahrdienste bekommen, steigt von 500 auf 700 Euro.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ehrenamtspauschale (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ehrenamtspauschale",
+      "url": "https://www.dwds.de/wb/Ehrenamtspauschale"
+    }
+  },
+  "DE02014": {
+    "examplesDe": [
+      {
+        "text": "Da die grafische Oberfläche fehlt, läuft ohne eine gewisse Einarbeitung gar nichts, andererseits lassen sich Abläufe leicht automatisieren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einarbeitung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einarbeitung",
+      "url": "https://www.dwds.de/wb/Einarbeitung"
+    }
+  },
+  "DE02023": {
+    "examplesDe": [
+      {
+        "text": "Nicht jeder dieser Blöcke eignet sich für die Einbindung von Daten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einbindung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einbindung",
+      "url": "https://www.dwds.de/wb/Einbindung"
+    }
+  },
+  "DE02049": {
+    "examplesDe": [
+      {
+        "text": "Danach kann die Police billiger sein als nach der alten Eingruppierung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Eingruppierung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Eingruppierung",
+      "url": "https://www.dwds.de/wb/Eingruppierung"
+    }
+  },
+  "DE02073": {
+    "examplesDe": [
+      {
+        "text": "Die europäische Einkommenspolitik müsse an Wachstum und Stabilität ausgerichtet werden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einkommenspolitik (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einkommenspolitik",
+      "url": "https://www.dwds.de/wb/Einkommenspolitik"
+    }
+  },
+  "DE02074": {
+    "examplesDe": [
+      {
+        "text": "Der Handel mit dem Irak ist die wichtigste Einkommensquelle für viele.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einkommensquelle (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einkommensquelle",
+      "url": "https://www.dwds.de/wb/Einkommensquelle"
+    }
+  },
+  "DE02101": {
+    "examplesDe": [
+      {
+        "text": "Für 2013 beinhaltet der Abschluss eine Einmalzahlung von 550 Euro.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einmalzahlung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einmalzahlung",
+      "url": "https://www.dwds.de/wb/Einmalzahlung"
+    }
+  },
+  "DE02110": {
+    "examplesDe": [
+      {
+        "text": "Mit dieser Einordnung war der Zar nicht zufrieden, er beanspruchte den dritten Platz.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einordnung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einordnung",
+      "url": "https://www.dwds.de/wb/Einordnung"
+    }
+  },
+  "DE02139": {
+    "examplesDe": [
+      {
+        "text": "Erst wenn andere Länder sich bestimmten Missionen anschlössen, könnten sie auch an der Einsatzplanung beteiligt werden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einsatzplanung (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einsatzplanung",
+      "url": "https://www.dwds.de/wb/Einsatzplanung"
+    }
+  },
+  "DE02200": {
+    "examplesDe": [
+      {
+        "text": "Die Einstiegsgehälter liegen oft über 65.000 Euro brutto im Jahr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einstiegsgehalt (итерация 8, партия 1 из 200, часть 2).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einstiegsgehalt",
+      "url": "https://www.dwds.de/wb/Einstiegsgehalt"
+    }
   }
 }
