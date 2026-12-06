@@ -4879,5 +4879,89 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Präsidentschaftswahl"
     }
+  },
+  "DE05662": {
+    "examplesDe": "Trotz der dramatischen Personalsituation halten die Unternehmen an ihren hohen Qualifikationsanforderungen fest.",
+    "_reason": "Добавлен пример из DWDS для Qualifikationsanforderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Qualifikationsanforderung"
+    }
+  },
+  "DE05664": {
+    "examplesDe": "Der Studie zufolge wünschen sich Bewerber vor allem eine genaue Beschreibung des gewünschten Qualifikationsprofils.",
+    "_reason": "Добавлен пример из DWDS для Qualifikationsprofil (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Qualifikationsprofil"
+    }
+  },
+  "DE05689": {
+    "examplesDe": "Aber dieses Verfahren zur Qualitätssicherung kommt nur mühsam in Gang.",
+    "_reason": "Добавлен пример из DWDS для Qualitätssicherung (значение 1)"
+  },
+  "DE05696": {
+    "examplesDe": "Eine steigende Zahl starker deutscher Spieler schafft man nicht durch Quotierung, sie müssen intensiv gefördert werden.",
+    "_reason": "Добавлен пример из DWDS для Quotierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Quotierung"
+    }
+  },
+  "DE05706": {
+    "examplesDe": "Mit ihrem rigorosen Vorgehen in diesem Jahr hat sie zumindest den Weg zur Erneuerung des Radsports glaubhaft beschritten.",
+    "_reason": "Добавлен пример из DWDS для Radsport (значение 1)"
+  },
+  "DE05725": {
+    "examplesDe": "Gegenwärtig arbeiten wir an einem Rahmenplan, der bis Ende des Jahres vorliegen soll.",
+    "_reason": "Добавлен пример из DWDS для Rahmenplan (значение 1)"
+  },
+  "DE05726": {
+    "examplesDe": "Schon lange plädiere er dafür, künftig Rahmentarifverträge zu vereinbaren und den Betrieben möglichst viele Gestaltungsmöglichkeiten zu eröffnen.",
+    "_reason": "Добавлен пример из DWDS для Rahmentarifvertrag (значение 1)"
+  },
+  "DE05751": {
+    "examplesDe": "Die Ratifizierung durch das amerikanische Parlament läßt auf sich warten.",
+    "_reason": "Добавлен пример из DWDS для Ratifizierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Ratifizierung"
+    }
+  },
+  "DE05759": {
+    "examplesDe": "An unseren zivilisatorischen Standards des Rationalen gemessen, mag das richtig sein.",
+    "_reason": "Добавлен пример из DWDS для Rationale (значение 1)"
+  },
+  "DE05767": {
+    "examplesDe": "Wegen des 1998 stark eingebrochenen Ölpreises hat sich der Rationalisierungsdruck verschärft.",
+    "_reason": "Добавлен пример из DWDS для Rationalisierungsdruck (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rationalisierungsdruck"
+    }
+  },
+  "DE05768": {
+    "examplesDe": "Die beiden Partner versprechen sich von ihrem Zusammengehen große Rationalisierungseffekte.",
+    "_reason": "Добавлен пример из DWDS для Rationalisierungseffekt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rationalisierungseffekt"
+    }
+  },
+  "DE05769": {
+    "examplesDe": "Ich bin angenehm überrascht von der Rationalität der Diskussionen mit den europäischen Partnern.",
+    "_reason": "Добавлен пример из DWDS для Rationalität (значение 1)"
+  },
+  "DE05835": {
+    "examplesDe": "Ein Recht ohne effektiven Rechtsschutz aber ist nicht viel wert.",
+    "_reason": "Добавлен пример из DWDS для Rechtsschutz (значение 1)"
+  },
+  "DE05840": {
+    "examplesDe": "Die Pläne schaffen solide, klare Rechtsverhältnisse und sind flexibel genug.",
+    "_reason": "Добавлен пример из DWDS для Rechtsverhältnis (значение 1)"
+  },
+  "DE05841": {
+    "examplesDe": "Jedoch können Rechtsvorschriften auch die Verwendung von Mitteln aus anderen Fonds zulassen.",
+    "_reason": "Добавлен пример из DWDS для Rechtsvorschrift (значение 1)"
   }
 }
