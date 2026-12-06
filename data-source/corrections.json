@@ -3051,5 +3051,545 @@
       }
     ],
     "_reason": "DWDS: корпусный пример для значения 1 слова erhalten (итерация 9)."
+  },
+  "DE02997": {
+    "examplesDe": [
+      {
+        "text": "Der Erfolg der verbesserten Geburtshilfe zeigt sich in der Statistik.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03016": {
+    "examplesDe": [
+      {
+        "text": "Die gehaltlichen Abstufungen zwischen den Mitarbeitern verschiedener Ausbildungsabschlüsse sind eindeutig.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/gehaltlich",
+      "url": "https://www.dwds.de/wb/gehaltlich"
+    }
+  },
+  "DE03024": {
+    "examplesDe": [
+      {
+        "text": "Geisteswissenschaftliche Artikel dagegen, in denen es eher um die Interpretation der Welt geht, lassen oft zu wünschen übrig.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03044": {
+    "examplesDe": [
+      {
+        "text": "Wichtiger als die Geldleistungen ist für viele Betriebe die Produktivität.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03045": {
+    "examplesDe": [
+      {
+        "text": "Erneut heizten sie die Diskussion um ein Ende der lockeren Geldpolitik an.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03092": {
+    "examplesDe": [
+      {
+        "text": "Man bemühe sich bei den Kirchen bereits, wieder mehr Raum für gemeindliche Aktivitäten zurückzubekommen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/gemeindlich",
+      "url": "https://www.dwds.de/wb/gemeindlich"
+    }
+  },
+  "DE03115": {
+    "examplesDe": [
+      {
+        "text": "Aber um der Generationengerechtigkeit willen müssen wir mit den verschiedenen Generationen sprechen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Generationengerechtigkeit",
+      "url": "https://www.dwds.de/wb/Generationengerechtigkeit"
+    }
+  },
+  "DE03121": {
+    "examplesDe": [
+      {
+        "text": "Der Platz war der Länge nach von einem Bach durchschnitten, an dem die Gerber ihre Häute wuschen, um sie anschließend zum Trocknen auszubreiten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03145": {
+    "examplesDe": [
+      {
+        "text": "So was sei nun mal nicht erlaubt in einem Gerichtssaal.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03161": {
+    "examplesDe": [
+      {
+        "text": "Die Gesamtbelegschaft erhöhte sich um rund 4000 auf 109000 Beschäftigte.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gesamtbelegschaft",
+      "url": "https://www.dwds.de/wb/Gesamtbelegschaft"
+    }
+  },
+  "DE03162": {
+    "examplesDe": [
+      {
+        "text": "Tatsächlich belief sich aber die Gesamtbevölkerung 1955 nur auf etwas über zweihundert Millionen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03165": {
+    "examplesDe": [
+      {
+        "text": "Das Gesamteinkommen des Mannes übersteigt zwar 6375 (5400) DM im Monat, nicht jedoch das Einkommen seiner Frau.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gesamteinkommen",
+      "url": "https://www.dwds.de/wb/Gesamteinkommen"
+    }
+  },
+  "DE03166": {
+    "examplesDe": [
+      {
+        "text": "Denn am Ende zählt das Gesamtergebnis, wofür Sie verantwortlich sind.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03172": {
+    "examplesDe": [
+      {
+        "text": "Vielleicht bin ich von dieser persönlichen Erfahrung in meinem Gesamturteil auch zu sehr beeinflußt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gesamturteil",
+      "url": "https://www.dwds.de/wb/Gesamturteil"
+    }
+  },
+  "DE03193": {
+    "examplesDe": [
+      {
+        "text": "Die künftige Professorin solle, wie Ziegler sagt, der Geschlechterhierarchie an der Universität entgegenwirken und entsprechende politische Strategien entwickeln.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Geschlechterhierarchie",
+      "url": "https://www.dwds.de/wb/Geschlechterhierarchie"
+    }
+  },
+  "DE03195": {
+    "examplesDe": [
+      {
+        "text": "Noch nach einem Jahr war ich unfähig, Geschlechtsverkehr zu genießen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03209": {
+    "examplesDe": [
+      {
+        "text": "Weil sich bei diesem Preis kein Geld verdienen läßt, setzen einige Unternehmen bereits auf neue Geschäftsmodelle.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Geschäftsmodell",
+      "url": "https://www.dwds.de/wb/Gesch%C3%A4ftsmodell"
+    }
+  },
+  "DE03211": {
+    "examplesDe": [
+      {
+        "text": "Die Schufa hat zudem angekündigt, fünf ihrer 14 Geschäftsstellen zu schließen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03237": {
+    "examplesDe": [
+      {
+        "text": "Der Gesetzgeber setzt den Rahmen, in dem der Bürger agieren kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03238": {
+    "examplesDe": [
+      {
+        "text": "Die Gesetzgebung setzt die Normen, nach denen das Leben sich richten soll.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03261": {
+    "examplesDe": [
+      {
+        "text": "Sie begrüße auch die stärker als bisher zum Ausdruck kommende vorbeugende Gesundheitsfürsorge.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03262": {
+    "examplesDe": [
+      {
+        "text": "Viele Unternehmen bieten für ihre Beschäftigten Kurse im Rahmen ihres betrieblichen Gesundheitsmanagements an.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gesundheitsmanagement",
+      "url": "https://www.dwds.de/wb/Gesundheitsmanagement"
+    }
+  },
+  "DE03271": {
+    "examplesDe": [
+      {
+        "text": "Organisationen, die unser Interesse wahrnahmen, gab es nicht, ebensowenig gab es eine Gewerbeaufsicht.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03273": {
+    "examplesDe": [
+      {
+        "text": "Die Gewerbeordnung sieht vor, dass Nachbarn gehört werden müssen, die sich durch Lärm gestört fühlen könnten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03274": {
+    "examplesDe": [
+      {
+        "text": "Er habe 1999 zu den Gründern des Gewerbevereins gehört und später das Amt des Vorsitzenden übernommen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03281": {
+    "examplesDe": [
+      {
+        "text": "Manchmal brachte ich die Gewerkschaftsbeiträge meines Vaters für ihn in die Stadt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gewerkschaftsbeitrag",
+      "url": "https://www.dwds.de/wb/Gewerkschaftsbeitrag"
+    }
+  },
+  "DE03282": {
+    "examplesDe": [
+      {
+        "text": "Sie sind doch nun einmal die führenden Männer der Gewerkschaftsbewegung, sagte er sich.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03284": {
+    "examplesDe": [
+      {
+        "text": "Er riet seinem Vater, einem von den Nazis verfolgten Gewerkschaftssekretär, den Sohn künstlerisch ausbilden zu lassen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03289": {
+    "examplesDe": [
+      {
+        "text": "Durch wachsende Gewinnbeteiligungen stehen sie dabei komfortabel auf eigenen Füßen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03303": {
+    "examplesDe": [
+      {
+        "text": "Dabei kann es passieren, dass ein Star gar nicht kommt, so geschehen früher bei Gewinnerin Lady Gaga.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gewinnerin",
+      "url": "https://www.dwds.de/wb/Gewinnerin"
+    }
+  },
+  "DE03304": {
+    "examplesDe": [
+      {
+        "text": "Ihr Ziel ist offensichtlich die eigene Gewinnmaximierung auf Kosten ihrer Kunden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03335": {
+    "examplesDe": [
+      {
+        "text": "Zwischen 7 und 9 Uhr sowie 15 und 18 Uhr ist Gleitzeit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03366": {
+    "examplesDe": [
+      {
+        "text": "In vielen Regionen liege die Konzentration an schädlichen Gasen weit über den zulässigen Grenzwerten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03373": {
+    "examplesDe": [
+      {
+        "text": "Die Großindustrie hat es leicht, sich billig Geld zu verschaffen, so durch Ausgabe von Obligationen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03413": {
+    "examplesDe": [
+      {
+        "text": "Seit Beginn der achtziger Jahre geistert der Begriff »Gruppenarbeit« umher.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03415": {
+    "examplesDe": [
+      {
+        "text": "Doch mehr als 80 waren nie gleichzeitig beisammen, dafür sorgte allein die lebhafte Gruppendynamik.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03418": {
+    "examplesDe": [
+      {
+        "text": "Viele Gruppenleitungen haben noch nicht erkannt, daß es unbedingt notwendig ist, sich intensiver als bisher mit der Jugendarbeit zu beschäftigen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Gruppenleitung",
+      "url": "https://www.dwds.de/wb/Gruppenleitung"
+    }
+  },
+  "DE03419": {
+    "examplesDe": [
+      {
+        "text": "Erfahrung ist immer schon gedeutet; die kommunikativen Muster, nach denen dies geschieht, werden gruppenspezifisch erlernt und tradiert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/gruppenspezifisch",
+      "url": "https://www.dwds.de/wb/gruppenspezifisch"
+    }
+  },
+  "DE03436": {
+    "examplesDe": [
+      {
+        "text": "Bis Ende des Jahres ist er bestimmt noch beschäftigt, denn er setzt auf reine Handarbeit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03447": {
+    "examplesDe": [
+      {
+        "text": "Organisiert wurden die diskreten Treffen bis 1985 von der deutsch‑südafrikanischen Handelskammer.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Handelskammer",
+      "url": "https://www.dwds.de/wb/Handelskammer"
+    }
+  },
+  "DE03449": {
+    "examplesDe": [
+      {
+        "text": "Mit dem Rollenspiel sollen die Teilnehmer vorwiegend ihre soziale Handlungskompetenz entwickeln.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Handlungskompetenz",
+      "url": "https://www.dwds.de/wb/Handlungskompetenz"
+    }
+  },
+  "DE03454": {
+    "examplesDe": [
+      {
+        "text": "Schlechte Kritiken bekamen vor allem auch die Berater der Handwerkskammern.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03458": {
+    "examplesDe": [
+      {
+        "text": "Im Hauptberuf arbeitet er seit vier Jahren als systemischer Coach.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03460": {
+    "examplesDe": [
+      {
+        "text": "Das Vertagen wird zur Hauptbeschäftigung, aber das Vertagen allein löst noch keine Probleme.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03461": {
+    "examplesDe": [
+      {
+        "text": "Dieses Jahr ist er als bester Hauptdarsteller in dem Film »Flight« nominiert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03462": {
+    "examplesDe": [
+      {
+        "text": "Zuletzt hatte er die siebte Klasse der Hauptschule nicht geschafft.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03463": {
+    "examplesDe": [
+      {
+        "text": "Die wirtschaftliche Haupttätigkeit ist die Suche nach Ölvorkommen und deren Ausbeutung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Haupttätigkeit",
+      "url": "https://www.dwds.de/wb/Hauptt%C3%A4tigkeit"
+    }
+  },
+  "DE03488": {
+    "examplesDe": [
+      {
+        "text": "So konnte ein Heimarbeiter im Monat durchschnittlich 50 bis 60 Mark verdienen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03493": {
+    "examplesDe": [
+      {
+        "text": "Um zusammenzuleben, haben beide zum ersten Mal in ihrem Leben ihre Heimatorte verlassen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход)."
+  },
+  "DE03496": {
+    "examplesDe": [
+      {
+        "text": "In der Funktionsschwemme der Alleskönner geht zumeist der fürs Heimbüro erhoffte Komfort baden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Heimbüro",
+      "url": "https://www.dwds.de/wb/Heimb%C3%BCro"
+    }
+  },
+  "DE03520": {
+    "examplesDe": [
+      {
+        "text": "Von einer bestimmten Hierarchiestufe an empfiehlt es sich, sogenannte Visionen zu entwickeln.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Hierarchiestufe",
+      "url": "https://www.dwds.de/wb/Hierarchiestufe"
+    }
+  },
+  "DE03117": {
+    "examplesDe": [
+      {
+        "text": "Immerhin besitzen sie einen kleinen Generator, den wollen sie anwerfen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (итерация 9)."
   }
 }
