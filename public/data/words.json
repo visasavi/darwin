@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:20:10.477Z",
+  "generatedAt": "2026-12-06T13:37:16.873Z",
   "sourceFile": "data-source/words.xlsx",
   "count": 100,
   "entries": [
@@ -691,7 +691,12 @@
         "needsReview": false
       },
       "description": "jmdn. von seinem Posten zurückrufen",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Sie haben mich gestern abberufen, und heute soll ich zurückfahren.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Botschafter",
@@ -1159,7 +1164,12 @@
         "needsReview": false
       },
       "description": "das Abgebildete, das gedruckte Bild",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Die Abbildung veranschaulicht die Zusammenhänge zwischen Kehlkopf, Atemwegen und der Stimmerzeugung.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "farbige",
@@ -1711,7 +1721,12 @@
         "needsReview": false
       },
       "description": "einmalige Zahlung (oder Überlassung von Vermögenswerten), mit der Rechtsansprüche abgegolten werden",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Wenn sie innerhalb der festgesetzten Zeit keinen Mann gefunden haben, bekommen sie eine Lebensrente oder eine einmalige Abfindung.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "fürstliche",
@@ -2037,7 +2052,12 @@
         "needsReview": false
       },
       "description": "das Abliefern (einer Sache o. Ä. an einer dafür bestimmten Stelle)",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Die Abgabe der Geräte wird den Kunden so einfach wie möglich gemacht, die Öffnungszeiten sind entsprechend lang.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Arbeit",
@@ -2375,7 +2395,12 @@
         "needsReview": false
       },
       "description": "einmalig oder regelmäßig von einer staatlichen Institution erhobener Pflichtbeitrag zur Finanzierung des öffentlichen Gemeinwesens",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Unter dem Druck westlicher Sanktionen konkretisiert Russlands Regierung Pläne, das eigene Haushaltsloch durch Abgaben von Großunternehmen zumindest teilweise zu stopfen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "zweckgebundene",
@@ -3055,7 +3080,12 @@
         "needsReview": false
       },
       "description": "eine Schuld, einen Anspruch, eine Leistung durch eine Zahlung o. Ä. ausgleichen",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Die Überstunden können aber nicht abgegolten werden, sonst würde der Betrieb zusammenbrechen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Ansprüche",
@@ -3112,7 +3142,12 @@
         "needsReview": false
       },
       "description": "Beseitigung eines Übelstandes",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Schon mit 17 Jahren war C. entschlossen, Abhilfe zu schaffen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "dringende",
@@ -3180,7 +3215,12 @@
         "needsReview": false
       },
       "description": "auf jmdn., etw. angewiesen, an jmdn., etw. gebunden; nicht selbstständig",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Damals war es [Ungarn] ein Satellitenstaat […]: abhängig von der Sowjetunion, organisiert nach ihrem totalitären Muster.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Beschäftigung",
@@ -3792,7 +3832,12 @@
       },
       "description": "als einschränkend empfundene Unselbstständigkeit, zum Nachteil gereichende Unmündigkeit, Unfreiheit; Position der benachteiligten Seite in einem Verhältnis zwischen Menschen, Organisationen usw., in dem Rechte, Pflichten und Partizipationsmöglichkeiten sehr unausgewogen verteilt sind",
       "styleLevel": "уже",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Die Abhängigkeit junger Wissenschaftler vom Wohlwollen ihrer Vorgesetzten birgt hohe Risiken.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "koloniale",
@@ -4479,7 +4524,12 @@
         "needsReview": false
       },
       "description": "etw., jmdn. abweisen",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Es scheint vielmehr, daß man ein Recht dazu hat, die Frage abzulehnen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "scharf",
@@ -5304,7 +5354,12 @@
       },
       "description": "abgeleitetes Wort",
       "subjectField": "лингвистика",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "›menschlich‹ ist eine Ableitung von ›Mensch‹.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "›menschlich‹",
@@ -5440,7 +5495,12 @@
       },
       "description": "mündliche oder schriftliche Aufforderung zur Unterlassung eines bestimmten (vertragswidrigen oder auf andere Weise rechtswidrigen) Verhaltens",
       "subjectField": "право",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Durch eine Abmahnung beanstandet ein Arbeitgeber angebliche Vertragsverstöße oder Leistungsmängel des Arbeitnehmers und weist ihn darauf hin, dass im Wiederholungsfall der Bestand des Arbeitsverhältnisses gefährdet ist.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "vorherige",
@@ -6154,7 +6214,12 @@
         "needsReview": false
       },
       "description": "Meldung eines Wegganges bei der amtlichen Stelle",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Die Zahl der Abmeldungen sank ständig in den vergangenen fünf Jahren.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Meldebehörde",
@@ -6352,7 +6417,12 @@
       },
       "description": "jmdn. zur Rechenschaft ziehen",
       "styleLevel": "перен.",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Ich hatte mir doch so fest vorgenommen, mit ihm abzurechnen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "Kerl",
@@ -6417,7 +6487,12 @@
         "needsReview": false
       },
       "description": "Herabsetzung der Rüstung eines Landes",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Das alles ist noch keine Abrüstung, aber der einzig realistische Weg für eine gewaltfreiere Welt.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "allgemeine",
@@ -6501,7 +6576,12 @@
         "needsReview": false
       },
       "description": "das Absagen; Mitteilung, dass etw. nicht stattfindet oder dass man nicht kommt",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Eine Absage im letzten Moment sollten Sie natürlich mündlich erledigen.",
+          "lang": "de"
+        }
+      ],
       "collocations": [],
       "synonyms": "siehe auch sagen",
       "wordFormation": "ab + Sage",
@@ -6561,7 +6641,12 @@
         "needsReview": false
       },
       "description": "abschlägiger Bescheid",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Am Ende saß er doch nur mit einer liebenswürdig formulierten Absage da.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "telegrafische",
@@ -6630,7 +6715,12 @@
       },
       "description": "Zurückweisung",
       "styleLevel": "высок.",
-      "examplesDe": [],
+      "examplesDe": [
+        {
+          "text": "Bei ihm war es eine logische Folge seiner radikalen Absage an jede Form natürlicher Theologie.",
+          "lang": "de"
+        }
+      ],
       "collocations": [
         {
           "partner": "entschiedene",

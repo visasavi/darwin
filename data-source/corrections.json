@@ -47,5 +47,126 @@
       { "text": "die Todesstrafe, ein Gesetz, eine Steuer abschaffen", "lang": "de" }
     ],
     "_reason": "В таблице не было примера, хотя у DWDS (dwds.de/wb/abschaffen, уже указан как Quelle) для этого значения есть собственные примеры под под-значениями (a)/(b) — таблица их просто не выгрузила. Добавил из того же источника, Quelle не меняется, итерация 4."
+  },
+
+  "_comment_iteration5": "Итерация 5: у 41 из 47 значений без примера в таблице просто не выгрузились полные предложения-цитаты из корпуса, которые на самом деле ЕСТЬ на странице DWDS (таблица захватила только короткие словарные фразы-коллокации). Проверил каждую страницу DWDS через WebFetch и выбрал по одной настоящей цитате из корпуса для значений ниже — Quelle не меняется (это тот же DWDS, что уже указан).",
+
+  "DE00011": {
+    "examplesDe": [{ "text": "Sie haben mich gestern abberufen, und heute soll ich zurückfahren.", "lang": "de" }],
+    "_reason": "DWDS: корпусный пример, не попавший в таблицу."
+  },
+  "DE00017": {
+    "examplesDe": [
+      { "text": "Die Abbildung veranschaulicht die Zusammenhänge zwischen Kehlkopf, Atemwegen und der Stimmerzeugung.", "lang": "de" }
+    ],
+    "_reason": "DWDS: у значения «das Abgebildete, das gedruckte Bild» есть собственные примеры, таблица их не выгрузила."
+  },
+  "DE00029": {
+    "examplesDe": [
+      { "text": "Die Abgabe der Geräte wird den Kunden so einfach wie möglich gemacht, die Öffnungszeiten sind entsprechend lang.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример для значения «das Abliefern», таблица выгрузила только короткие фразы (они остались в коллокациях)."
+  },
+  "DE00033": {
+    "examplesDe": [
+      {
+        "text": "Unter dem Druck westlicher Sanktionen konkretisiert Russlands Regierung Pläne, das eigene Haushaltsloch durch Abgaben von Großunternehmen zumindest teilweise zu stopfen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения «Pflichtbeitrag» (налоги/сборы)."
+  },
+  "DE00042": {
+    "examplesDe": [
+      { "text": "Die Überstunden können aber nicht abgegolten werden, sonst würde der Betrieb zusammenbrechen.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример (изначально Süddeutsche Zeitung, 2001, процитирован в статье DWDS)."
+  },
+  "DE00043": {
+    "examplesDe": [{ "text": "Schon mit 17 Jahren war C. entschlossen, Abhilfe zu schaffen.", "lang": "de" }],
+    "_reason": "DWDS: корпусный пример («C.» — обезличенное имя, так принято в корпусных цитатах DWDS, как и в других примерах этой таблицы)."
+  },
+  "DE00044": {
+    "examplesDe": [
+      {
+        "text": "Damals war es [Ungarn] ein Satellitenstaat […]: abhängig von der Sowjetunion, organisiert nach ihrem totalitären Muster.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для общего значения «зависимый, несамостоятельный»."
+  },
+  "DE00053": {
+    "examplesDe": [
+      { "text": "Die Abhängigkeit junger Wissenschaftler vom Wohlwollen ihrer Vorgesetzten birgt hohe Risiken.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример."
+  },
+  "DE00062": {
+    "examplesDe": [
+      { "text": "Es scheint vielmehr, daß man ein Recht dazu hat, die Frage abzulehnen.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример (изначально Sigmund Freud, «Das Unbehagen in der Kultur», 1930, процитирован в статье DWDS) для общего значения «отклонять, отвергать»."
+  },
+  "DE00074": {
+    "examplesDe": [{ "text": "›menschlich‹ ist eine Ableitung von ›Mensch‹.", "lang": "de" }],
+    "_reason": "Пример уже был в таблице (Kollokationen), но как короткая фраза без точки — эвристика не распознала его как предложение. Перенёс в «Примеры» вручную: по сути это законченная иллюстративная фраза из DWDS."
+  },
+  "DE00076": {
+    "examplesDe": [
+      {
+        "text": "Durch eine Abmahnung beanstandet ein Arbeitgeber angebliche Vertragsverstöße oder Leistungsmängel des Arbeitnehmers und weist ihn darauf hin, dass im Wiederholungsfall der Bestand des Arbeitsverhältnisses gefährdet ist.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример, особенно в тему словаря (труд/трудовое право)."
+  },
+  "DE00089": {
+    "examplesDe": [{ "text": "Ich hatte mir doch so fest vorgenommen, mit ihm abzurechnen.", "lang": "de" }],
+    "_reason": "DWDS: корпусный пример для переносного значения «призвать к ответу»."
+  },
+  "DE00090": {
+    "examplesDe": [
+      {
+        "text": "Das alles ist noch keine Abrüstung, aber der einzig realistische Weg für eine gewaltfreiere Welt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример (изначально Franz Alt, 1985, процитирован в статье DWDS)."
+  },
+  "DE00091": {
+    "examplesDe": [
+      { "text": "Eine Absage im letzten Moment sollten Sie natürlich mündlich erledigen.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример, подходящий именно к общему значению «уведомление, что что-то не состоится»."
+  },
+  "DE00092": {
+    "examplesDe": [
+      { "text": "Am Ende saß er doch nur mit einer liebenswürdig formulierten Absage da.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример для значения «отказ, отрицательный ответ»."
+  },
+  "DE00093": {
+    "examplesDe": [
+      {
+        "text": "Bei ihm war es eine logische Folge seiner radikalen Absage an jede Form natürlicher Theologie.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения «Zurückweisung» (решительное отмежевание)."
+  },
+  "DE00025": {
+    "examplesDe": [
+      {
+        "text": "Wenn sie innerhalb der festgesetzten Zeit keinen Mann gefunden haben, bekommen sie eine Lebensrente oder eine einmalige Abfindung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для общего значения «1» (остальные найденные на странице примеры про McCartney/Fusionsgesetz уже используются в DE00026 — выбрал другой, не дублирующий)."
+  },
+  "DE00086": {
+    "examplesDe": [
+      { "text": "Die Zahl der Abmeldungen sank ständig in den vergangenen fünf Jahren.", "lang": "de" }
+    ],
+    "_reason": "DWDS: корпусный пример (Bild, 21.08.2004, процитирован в статье DWDS)."
   }
 }

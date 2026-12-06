@@ -10,6 +10,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { WordCard } from "@/components/WordCard";
 import { collectCategories } from "@/lib/categories";
 import { loadWords } from "@/lib/data";
+import { groupByLemma } from "@/lib/groupEntries";
 import { I18nProvider, useI18n } from "@/lib/i18n";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
 import { SettingsProvider } from "@/lib/settings";
@@ -94,8 +95,8 @@ function AppContent() {
 
             {hasResults && result && (
               <div className="space-y-4">
-                {result.entries.map((entry, i) => (
-                  <WordCard key={entry.id} entry={entry} anchors={i === 0} />
+                {groupByLemma(result.entries).map((group, i) => (
+                  <WordCard key={group.key} group={group} anchors={i === 0} />
                 ))}
               </div>
             )}

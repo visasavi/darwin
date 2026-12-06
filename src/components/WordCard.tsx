@@ -2,6 +2,12 @@
 // коллокации. Пустые блоки не рендерятся. Раскладка в две колонки на
 // широких экранах (раздел «Дашборд», ITERATIONS.md итерация 3) — больше
 // видно за один экран, без лишней прокрутки.
+//
+// Одна карточка = одно слово (лемма), а не одна строка таблицы: если у слова
+// несколько значений, все они показываются внутри одной карточки, пронумерованные
+// как в исходном словаре (1, 1a, 2, 3aα…) — запрос пользователя, итерация 5,
+// см. ITERATIONS.md. Homonym (I/II) — это разные слова, для них отдельные карточки
+// (группировка — см. src/lib/groupEntries.ts).
 
 import { AudioButton } from "@/components/AudioButton";
 import { CollocationGraph } from "@/components/CollocationGraph";
@@ -13,12 +19,13 @@ import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { TranslationRow } from "@/components/TranslationRow";
 import { WordParts } from "@/components/WordParts";
+import type { LemmaGroup } from "@/lib/groupEntries";
 import { useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 import type { WordEntry } from "@/types";
 
 // id секций для якорей оглавления слева (Sidebar.tsx) — проставляются только
-// на первой карточке результата, см. App.tsx.
+// на первом значении первой карточки результата, см. App.tsx.
 export const SECTION_IDS = {
   translations: "section-translations",
   description: "section-description",
@@ -60,7 +67,17 @@ function GrammarLine({ entry }: { entry: WordEntry }) {
   return <div className="pl-10 text-xs text-muted-foreground">{bits.join(" · ")}</div>;
 }
 
-export function WordCard({ entry, anchors = false }: { entry: WordEntry; anchors?: boolean }) {
+// Одно значение слова (одна строка исходной таблицы) — со своим переводом,
+// описанием, примерами и коллокациями, т.к. всё это у разных значений своё.
+function MeaningBlock({
+  entry,
+  anchors,
+  numberLabel,
+}: {
+  entry: WordEntry;
+  anchors: boolean;
+  numberLabel?: string; // "1a", "3aα" и т.д. — показывается, только если значений больше одного
+}) {
   const { t } = useI18n();
   const { showRu, showAm } = useSettings();
 
@@ -80,134 +97,163 @@ export function WordCard({ entry, anchors = false }: { entry: WordEntry; anchors
   const id = (key: keyof typeof SECTION_IDS) => (anchors ? SECTION_IDS[key] : undefined);
 
   return (
-    <Card>
-      <CardContent className="space-y-4 lg:grid lg:grid-cols-2 lg:gap-x-8 lg:gap-y-0 lg:space-y-0">
-        <div className="lg:col-span-2">
-          <div className="flex items-center gap-2">
-            <h2 className="text-2xl font-medium">
-              <WordParts parts={entry.de.parts ?? [{ text: entry.lemma, kind: "root" }]} />
-            </h2>
-            <LevelBadge level={entry.level} />
-          </div>
+    <div className="space-y-4 lg:grid lg:grid-cols-2 lg:gap-x-8 lg:gap-y-0 lg:space-y-0">
+      {numberLabel && (
+        <div className="lg:col-span-2 flex items-center gap-2">
+          <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-muted text-xs font-medium">
+            {numberLabel}
+          </span>
           {entry.pos !== "other" && (
-            <div className="text-sm text-muted-foreground">{POS_LABEL[entry.pos]}</div>
+            <span className="text-sm text-muted-foreground">{POS_LABEL[entry.pos]}</span>
           )}
+          <LevelBadge level={entry.level} />
         </div>
+      )}
 
-        <div className="lg:col-span-2">
-          <Separator className="my-4" />
-        </div>
-
-        {/* Левая колонка: переводы + описание + доп. сведения */}
-        <div className="space-y-4">
-          <div id={id("translations")} className="space-y-3">
-            <div className="text-xs font-medium tracking-wide text-muted-foreground">
-              {t("sectionTranslations")}
+      {/* Левая колонка: переводы + описание + доп. сведения */}
+      <div className="space-y-4">
+        <div id={id("translations")} className="space-y-3">
+          {!numberLabel && (
+            <div className="flex items-center gap-2">
+              {entry.pos !== "other" && (
+                <span className="text-sm text-muted-foreground">{POS_LABEL[entry.pos]}</span>
+              )}
+              <LevelBadge level={entry.level} />
             </div>
-
-            <TranslationRow
-              lang="DE"
-              word={<WordParts parts={entry.de.parts ?? [{ text: entry.de.word, kind: "root" }]} />}
-              transcription={entry.de.transcription}
-              audio={<AudioButton entry={entry} lang="de" />}
-              extra={
-                <>
-                  {entry.de.pluralParts && (
-                    <div>
-                      {t("pluralLabel")} <WordParts parts={entry.de.pluralParts} />
-                    </div>
-                  )}
-                  {entry.de.pluralNote && <div>{entry.de.pluralNote}</div>}
-                </>
-              }
-            />
-            <GrammarLine entry={entry} />
-
-            {showRuRow && (
-              <TranslationRow
-                lang="RU"
-                word={entry.ru.word}
-                audio={<AudioButton entry={entry} lang="ru" />}
-              />
-            )}
-
-            {showAmRow && (
-              <TranslationRow
-                lang="AM"
-                word={
-                  entry.am.needsReview ? (
-                    <Tooltip>
-                      <TooltipTrigger
-                        render={<span className="cursor-help underline decoration-dotted" />}
-                      >
-                        {entry.am.word}
-                      </TooltipTrigger>
-                      <TooltipContent>{t("needsReviewTooltip")}</TooltipContent>
-                    </Tooltip>
-                  ) : (
-                    entry.am.word
-                  )
-                }
-                audio={<AudioButton entry={entry} lang="am" />}
-              />
-            )}
+          )}
+          <div className="text-xs font-medium tracking-wide text-muted-foreground">
+            {t("sectionTranslations")}
           </div>
 
-          <Separator />
-
-          <div id={id("description")} className="space-y-1">
-            <div className="text-xs font-medium tracking-wide text-muted-foreground">
-              {t("sectionDescription")}
-            </div>
-            <p className="text-sm">{entry.description}</p>
-            {entry.note && <p className="text-sm text-muted-foreground">{entry.note}</p>}
-          </div>
-
-          {hasExtra && (
-            <>
-              <Separator />
-              <div id={id("extra")} className="space-y-1 text-sm text-muted-foreground">
-                <div className="text-xs font-medium tracking-wide text-muted-foreground">
-                  {t("sectionExtra")}
-                </div>
-                {entry.synonyms && <div>{t("synonymsLabel")} {entry.synonyms}</div>}
-                {entry.antonyms && <div>{t("antonymsLabel")} {entry.antonyms}</div>}
-                {entry.wordFormation && <div>{t("wordFormationLabel")} {entry.wordFormation}</div>}
-                {entry.tags && entry.tags.length > 0 && (
-                  <div>{t("topicLabel")} {entry.tags.join(", ")}</div>
+          <TranslationRow
+            lang="DE"
+            word={<WordParts parts={entry.de.parts ?? [{ text: entry.de.word, kind: "root" }]} />}
+            transcription={entry.de.transcription}
+            audio={<AudioButton entry={entry} lang="de" />}
+            extra={
+              <>
+                {entry.de.pluralParts && (
+                  <div>
+                    {t("pluralLabel")} <WordParts parts={entry.de.pluralParts} />
+                  </div>
                 )}
-              </div>
-            </>
+                {entry.de.pluralNote && <div>{entry.de.pluralNote}</div>}
+              </>
+            }
+          />
+          <GrammarLine entry={entry} />
+
+          {showRuRow && (
+            <TranslationRow
+              lang="RU"
+              word={entry.ru.word}
+              audio={<AudioButton entry={entry} lang="ru" />}
+            />
+          )}
+
+          {showAmRow && (
+            <TranslationRow
+              lang="AM"
+              word={
+                entry.am.needsReview ? (
+                  <Tooltip>
+                    <TooltipTrigger
+                      render={<span className="cursor-help underline decoration-dotted" />}
+                    >
+                      {entry.am.word}
+                    </TooltipTrigger>
+                    <TooltipContent>{t("needsReviewTooltip")}</TooltipContent>
+                  </Tooltip>
+                ) : (
+                  entry.am.word
+                )
+              }
+              audio={<AudioButton entry={entry} lang="am" />}
+            />
           )}
         </div>
 
-        {/* Правая колонка: примеры + коллокации */}
-        <div className="mt-4 space-y-4 lg:mt-0 lg:border-l lg:pl-8">
-          {entry.examplesDe.length > 0 && (
-            <div id={id("examples")} className="space-y-1">
+        <Separator />
+
+        <div id={id("description")} className="space-y-1">
+          <div className="text-xs font-medium tracking-wide text-muted-foreground">
+            {t("sectionDescription")}
+          </div>
+          <p className="text-sm">{entry.description}</p>
+          {entry.note && <p className="text-sm text-muted-foreground">{entry.note}</p>}
+        </div>
+
+        {hasExtra && (
+          <>
+            <Separator />
+            <div id={id("extra")} className="space-y-1 text-sm text-muted-foreground">
               <div className="text-xs font-medium tracking-wide text-muted-foreground">
-                {t("sectionExamples")}
+                {t("sectionExtra")}
               </div>
-              <ExampleList examples={entry.examplesDe} />
-              <SourceNote source={entry.source} />
+              {entry.synonyms && <div>{t("synonymsLabel")} {entry.synonyms}</div>}
+              {entry.antonyms && <div>{t("antonymsLabel")} {entry.antonyms}</div>}
+              {entry.wordFormation && <div>{t("wordFormationLabel")} {entry.wordFormation}</div>}
+              {entry.tags && entry.tags.length > 0 && (
+                <div>{t("topicLabel")} {entry.tags.join(", ")}</div>
+              )}
             </div>
-          )}
+          </>
+        )}
+      </div>
 
-          {entry.examplesDe.length > 0 && entry.collocations.length > 0 && <Separator />}
-
-          {entry.collocations.length > 0 && (
-            <div id={id("collocations")} className="space-y-2">
-              <div className="text-xs font-medium tracking-wide text-muted-foreground">
-                {t("sectionCollocations")}
-              </div>
-              <CollocationGraph word={entry.lemma} collocations={entry.collocations} />
+      {/* Правая колонка: примеры + коллокации */}
+      <div className="mt-4 space-y-4 lg:mt-0 lg:border-l lg:pl-8">
+        {entry.examplesDe.length > 0 && (
+          <div id={id("examples")} className="space-y-1">
+            <div className="text-xs font-medium tracking-wide text-muted-foreground">
+              {t("sectionExamples")}
             </div>
-          )}
-        </div>
+            <ExampleList examples={entry.examplesDe} />
+            <SourceNote source={entry.source} />
+          </div>
+        )}
 
-        <div className="lg:col-span-2">
-          <PartsLegend />
-        </div>
+        {entry.examplesDe.length > 0 && entry.collocations.length > 0 && <Separator />}
+
+        {entry.collocations.length > 0 && (
+          <div id={id("collocations")} className="space-y-2">
+            <div className="text-xs font-medium tracking-wide text-muted-foreground">
+              {t("sectionCollocations")}
+            </div>
+            <CollocationGraph word={entry.lemma} collocations={entry.collocations} />
+          </div>
+        )}
+      </div>
+    </div>
+  );
+}
+
+export function WordCard({ group, anchors = false }: { group: LemmaGroup; anchors?: boolean }) {
+  const { meanings, lemma } = group;
+  const headerEntry = meanings.find((m) => m.de.word === lemma) ?? meanings[0];
+  const multiple = meanings.length > 1;
+
+  return (
+    <Card>
+      <CardContent className="space-y-4">
+        <h2 className="text-2xl font-medium">
+          <WordParts parts={headerEntry.de.parts ?? [{ text: lemma, kind: "root" }]} />
+        </h2>
+
+        <Separator />
+
+        {meanings.map((entry, i) => (
+          <div key={entry.id}>
+            {i > 0 && <Separator className="my-4" />}
+            <MeaningBlock
+              entry={entry}
+              anchors={anchors && i === 0}
+              numberLabel={multiple ? (entry.meaningNumber ?? String(i + 1)) : undefined}
+            />
+          </div>
+        ))}
+
+        <PartsLegend />
       </CardContent>
     </Card>
   );
