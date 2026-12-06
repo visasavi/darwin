@@ -2248,5 +2248,808 @@
       "label": "DWDS: dwds.de/wb/Einstiegsgehalt",
       "url": "https://www.dwds.de/wb/Einstiegsgehalt"
     }
+  },
+  "DE00219": {
+    "examplesDe": [
+      {
+        "text": "So wurde die Frage nach dem Tempo der industriellen Entwicklung schon damals aktuell.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова aktuell (итерация 9, сплошной проход)."
+  },
+  "DE01948": {
+    "examplesDe": [
+      {
+        "text": "jmdm. den dringenden Rat geben, etw. zu tun",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова dringend (итерация 9, сплошной проход)."
+  },
+  "DE02208": {
+    "examplesDe": [
+      {
+        "text": "Aber zu einem Einwanderungsgesetz hat man sich wiederum nicht verstehen können.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einwanderungsgesetz (итерация 9, сплошной проход)."
+  },
+  "DE02209": {
+    "examplesDe": [
+      {
+        "text": "Die Organisation hält nicht nur die Einwanderungspolitik für dringend reformbedürftig.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einwanderungspolitik (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einwanderungspolitik",
+      "url": "https://www.dwds.de/wb/Einwanderungspolitik"
+    }
+  },
+  "DE02210": {
+    "examplesDe": [
+      {
+        "text": "Die normale Einwanderungsquote für Chinesen beträgt nur 105 im Jahr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einwanderungsquote (итерация 9, сплошной проход)."
+  },
+  "DE02214": {
+    "examplesDe": [
+      {
+        "text": "Rund 1000 Einzelarbeiten zeitgenössischer und ganz junger Künstler hat er in den vergangenen sieben Jahren erworben.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Einzelarbeit (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Einzelarbeit",
+      "url": "https://www.dwds.de/wb/Einzelarbeit"
+    }
+  },
+  "DE02226": {
+    "examplesDe": [
+      {
+        "text": "Für die Aufnahme in den elitären Club haben sie 24500 Dollar hingeblättert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова elitär (итерация 9, сплошной проход)."
+  },
+  "DE02232": {
+    "examplesDe": [
+      {
+        "text": "Die Intention auf Veränderung findet sich allerdings bei emanzipatorischer Psychologie ebenso wie bei traditioneller.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова emanzipatorisch (итерация 9, сплошной проход)."
+  },
+  "DE02275": {
+    "examplesDe": [
+      {
+        "text": "Es zahlt sich aus, in die Steigerung der Energieeffizienz zu investieren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Energieeffizienz (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Energieeffizienz",
+      "url": "https://www.dwds.de/wb/Energieeffizienz"
+    }
+  },
+  "DE02286": {
+    "examplesDe": [
+      {
+        "text": "Wir müssen die wirtschaftlichen Prozesse im ganzen Land entbürokratisieren und beschleunigen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова entbürokratisieren (итерация 9, сплошной проход)."
+  },
+  "DE02287": {
+    "examplesDe": [
+      {
+        "text": "Ebenso zögerlich agiert die neue Regierung auf dem Gebiet der Entbürokratisierung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entbürokratisierung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entbürokratisierung",
+      "url": "https://www.dwds.de/wb/Entb%C3%BCrokratisierung"
+    }
+  },
+  "DE02305": {
+    "examplesDe": [
+      {
+        "text": "So bleibt aber als echte Entgelterhöhung für alle nicht viel übrig.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entgelterhöhung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entgelterhöhung",
+      "url": "https://www.dwds.de/wb/Entgelterh%C3%B6hung"
+    }
+  },
+  "DE02306": {
+    "examplesDe": [
+      {
+        "text": "Den Aufwand für die volle Entgeltfortzahlung bezifferte das zweitgrößte deutsche Unternehmen auf 380 Millionen Mark im Jahr.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entgeltfortzahlung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entgeltfortzahlung",
+      "url": "https://www.dwds.de/wb/Entgeltfortzahlung"
+    }
+  },
+  "DE02307": {
+    "examplesDe": [
+      {
+        "text": "Die IG Metall fordert in Haus‑Tarifverhandlungen eine Erhöhung aller Entgeltgruppen um 200 Euro.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entgeltgruppe (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entgeltgruppe",
+      "url": "https://www.dwds.de/wb/Entgeltgruppe"
+    }
+  },
+  "DE02311": {
+    "examplesDe": [
+      {
+        "text": "Da entgrenzt sich die reine Musik, da lehnt sie sich weit über die Grenzen hinaus.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова entgrenzen (итерация 9, сплошной проход)."
+  },
+  "DE02321": {
+    "examplesDe": [
+      {
+        "text": "Melden Unternehmen einen Verlust oder Gewinnrückgang, rollen auch gleich die Entlassungswellen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entlassungswelle (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entlassungswelle",
+      "url": "https://www.dwds.de/wb/Entlassungswelle"
+    }
+  },
+  "DE02345": {
+    "examplesDe": [
+      {
+        "text": "Die umstrittene außenpolitische Entscheidungskompetenz der Regierung soll in der Verfassung verankert werden und dadurch gerichtlich nicht mehr anfechtbar sein.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entscheidungskompetenz (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entscheidungskompetenz",
+      "url": "https://www.dwds.de/wb/Entscheidungskompetenz"
+    }
+  },
+  "DE02352": {
+    "examplesDe": [
+      {
+        "text": "Im Raum hatte die rekordverdächtige Entschädigungssumme von 900000 Euro gestanden.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entschädigungssumme (итерация 9, сплошной проход)."
+  },
+  "DE02380": {
+    "examplesDe": [
+      {
+        "text": "Offiziell weist China seit langem eine extrem hohe Entwicklungsdynamik auf.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Entwicklungsdynamik (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Entwicklungsdynamik",
+      "url": "https://www.dwds.de/wb/Entwicklungsdynamik"
+    }
+  },
+  "DE02396": {
+    "examplesDe": [
+      {
+        "text": "Für die Erarbeitung einer solchen Standardisierung hatte die Industrie bisher nur sechs Monate Zeit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erarbeitung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erarbeitung",
+      "url": "https://www.dwds.de/wb/Erarbeitung"
+    }
+  },
+  "DE02528": {
+    "examplesDe": [
+      {
+        "text": "Tatsächlich stellte die Erreichbarkeit der Server ein großes Problem in unseren automatisierten Tests dar.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erreichbarkeit (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erreichbarkeit",
+      "url": "https://www.dwds.de/wb/Erreichbarkeit"
+    }
+  },
+  "DE02539": {
+    "examplesDe": [
+      {
+        "text": "Von den neuen Betrieben mit den Ersatzarbeitsplätzen war allerdings nichts zu sehen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ersatzarbeitsplatz (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ersatzarbeitsplatz",
+      "url": "https://www.dwds.de/wb/Ersatzarbeitsplatz"
+    }
+  },
+  "DE02550": {
+    "examplesDe": [
+      {
+        "text": "Das alles soll die Erstellungskosten im Vergleich zu konventionellen Bauten um 30 Prozent senken sollen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erstellungskosten (итерация 9, сплошной проход)."
+  },
+  "DE02553": {
+    "examplesDe": [
+      {
+        "text": "Auch für die kommenden Jahre scheint die günstige Ertragsentwicklung gesichert zu sein.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ertragsentwicklung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ertragsentwicklung",
+      "url": "https://www.dwds.de/wb/Ertragsentwicklung"
+    }
+  },
+  "DE02576": {
+    "examplesDe": [
+      {
+        "text": "Es zeige sich darin einmal eine stärkere Erwerbsbeteiligung von Frauen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbsbeteiligung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erwerbsbeteiligung",
+      "url": "https://www.dwds.de/wb/Erwerbsbeteiligung"
+    }
+  },
+  "DE02577": {
+    "examplesDe": [
+      {
+        "text": "Gerade für diese Frauen wäre aber eine kontinuierliche Erwerbsbiografie besonders wichtig.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbsbiografie (итерация 9, сплошной проход)."
+  },
+  "DE02586": {
+    "examplesDe": [
+      {
+        "text": "Sie haben danach einen niedrigeren Erwerbsstatus als Männer und sind in besonders gesicherten und ertragreichen Arbeitsverhältnissen unterrepräsentiert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbsstatus (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erwerbsstatus",
+      "url": "https://www.dwds.de/wb/Erwerbsstatus"
+    }
+  },
+  "DE02587": {
+    "examplesDe": [
+      {
+        "text": "Aber man muß die Ausbildungsplätze auch dort anbieten, wo sie entlang unserer Erwerbsstruktur nötig und möglich sind.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbsstruktur (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erwerbsstruktur",
+      "url": "https://www.dwds.de/wb/Erwerbsstruktur"
+    }
+  },
+  "DE02590": {
+    "examplesDe": [
+      {
+        "text": "Ihre Erwerbstätigenquote entspricht bei weitem nicht der der Männer, obwohl es so sein könnte, da die Betreuung ja gesichert ist.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbstätigenquote (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erwerbstätigenquote",
+      "url": "https://www.dwds.de/wb/Erwerbst%C3%A4tigenquote"
+    }
+  },
+  "DE02591": {
+    "examplesDe": [
+      {
+        "text": "Seit mehr als drei Jahren ist er nun schon erwerbsunfähig, sagt die Ärztin.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова erwerbsunfähig (итерация 9, сплошной проход)."
+  },
+  "DE02593": {
+    "examplesDe": [
+      {
+        "text": "So werden wir bei der Rentenreform selbstverständlich die Zunahme der sogenannten unsteten Erwerbsverläufe angemessen berücksichtigen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erwerbsverlauf (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Erwerbsverlauf",
+      "url": "https://www.dwds.de/wb/Erwerbsverlauf"
+    }
+  },
+  "DE02602": {
+    "examplesDe": [
+      {
+        "text": "Das Erziehungsgeld wird zunächst 10 Monate lang, von 1988 an für ein volles Jahr gezahlt.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Erziehungsgeld (итерация 9, сплошной проход)."
+  },
+  "DE02607": {
+    "examplesDe": [
+      {
+        "text": "Ich schlage vor, wir legen unsere Ergebnisse der Ethikkommission vor.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Ethikkommission (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Ethikkommission",
+      "url": "https://www.dwds.de/wb/Ethikkommission"
+    }
+  },
+  "DE02621": {
+    "examplesDe": [
+      {
+        "text": "Der Hörer mag sich im Mitfühlen erschöpfen, für den Spieler wird es existenziell.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова existenziell (итерация 9, сплошной проход)."
+  },
+  "DE02624": {
+    "examplesDe": [
+      {
+        "text": "Die Arbeiter kämpften mit massiven Überstunden und ihr Lohn sei nicht existenzsichernd.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова existenzsichernd (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/existenzsichernd",
+      "url": "https://www.dwds.de/wb/existenzsichernd"
+    }
+  },
+  "DE02634": {
+    "examplesDe": [
+      {
+        "text": "Nun bleiben die Fragen, wie aussichtsreich derlei Expansionsstrategien sind und wie stabil ein solches System sein kann.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Expansionsstrategie (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Expansionsstrategie",
+      "url": "https://www.dwds.de/wb/Expansionsstrategie"
+    }
+  },
+  "DE02642": {
+    "examplesDe": [
+      {
+        "text": "Nur wo Expertenwissen sinnvoll gebündelt wird, gibt es größere Chancen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Expertenwissen (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Expertenwissen",
+      "url": "https://www.dwds.de/wb/Expertenwissen"
+    }
+  },
+  "DE02645": {
+    "examplesDe": [
+      {
+        "text": "Und bei der Exploration von Ölvorkommen müssen wir auch in immer neuen Regionen aktiv werden, beispielsweise jetzt am Kaspischen Meer.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Exploration (итерация 9, сплошной проход)."
+  },
+  "DE02646": {
+    "examplesDe": [
+      {
+        "text": "Die explorativen Methoden bemühen sich, die Distanz des Therapeuten zum neurotischen Kind zielgerichtet zu verkleinern.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова explorativ (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/explorativ",
+      "url": "https://www.dwds.de/wb/explorativ"
+    }
+  },
+  "DE02677": {
+    "examplesDe": [
+      {
+        "text": "Um dem Fachkräftemangel entgegenzuwirken, hat die Stadt im Oktober 2021 die Koordinierungsstelle für Fachkräftegewinnung und ‑bindung im Stadtschulamt eingerichtet.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fachkräftegewinnung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Fachkräftegewinnung",
+      "url": "https://www.dwds.de/wb/Fachkr%C3%A4ftegewinnung"
+    }
+  },
+  "DE02685": {
+    "examplesDe": [
+      {
+        "text": "Dort kann man aus einer bundesweiten Liste eine nahe gelegene Fahrschule auswählen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fahrschule (итерация 9, сплошной проход)."
+  },
+  "DE02701": {
+    "examplesDe": [
+      {
+        "text": "Die Mütter tragen, wie es so schön heißt, die Last der Familienarbeit.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Familienarbeit (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Familienarbeit",
+      "url": "https://www.dwds.de/wb/Familienarbeit"
+    }
+  },
+  "DE02702": {
+    "examplesDe": [
+      {
+        "text": "Es gibt Dinge, die die Lohnunterschiede zwischen Frauen und Männern verringern könnten: Transparenz bei den Löhnen, Rechtsanspruch auf einen Ganztagsschulplatz, die Familienarbeitszeit, die Aufwertung sozialer Berufe.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Familienarbeitszeit (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Familienarbeitszeit",
+      "url": "https://www.dwds.de/wb/Familienarbeitszeit"
+    }
+  },
+  "DE02703": {
+    "examplesDe": [
+      {
+        "text": "Der Trend gehe hin zu einer familienbewussten Arbeitszeitgestaltung, die Männern und Frauen mehr Optionen gibt, ihre Arbeits‑ und Lebenszeit zu gestalten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова familienbewusst (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/familienbewusst",
+      "url": "https://www.dwds.de/wb/familienbewusst"
+    }
+  },
+  "DE02704": {
+    "examplesDe": [
+      {
+        "text": "Mit dem Verkauf, der ebenfalls in den Händen der Frauen liegt, tragen sie nicht unerheblich zum Familieneinkommen bei.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Familieneinkommen (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Familieneinkommen",
+      "url": "https://www.dwds.de/wb/Familieneinkommen"
+    }
+  },
+  "DE02712": {
+    "examplesDe": [
+      {
+        "text": "Das freudige Ereignis, dachte sie sich, könnte man eigentlich gleich familienpolitisch nützen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова familienpolitisch (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/familienpolitisch",
+      "url": "https://www.dwds.de/wb/familienpolitisch"
+    }
+  },
+  "DE02717": {
+    "examplesDe": [
+      {
+        "text": "Das spart Kosten, schließlich lassen sich die krankheitsbedingten Fehlzeiten so nahezu auf Null bringen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fehlzeit (итерация 9, сплошной проход)."
+  },
+  "DE02727": {
+    "examplesDe": [
+      {
+        "text": "Zwar sei in bestimmten Bereichen Feiertagsarbeit zum Wohle der Allgemeinheit notwendig und gesellschaftlich akzeptiert.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Feiertagsarbeit (итерация 9, сплошной проход)."
+  },
+  "DE02736": {
+    "examplesDe": [
+      {
+        "text": "Bei der Deutschen Bahn wird die Lage im Fernverkehr immer kritischer.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fernverkehr (итерация 9, сплошной проход)."
+  },
+  "DE02749": {
+    "examplesDe": [
+      {
+        "text": "Wir zahlen Festlöhne, das Personal hat bei Regen einfach frei.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Festlohn (итерация 9, сплошной проход)."
+  },
+  "DE02757": {
+    "examplesDe": [
+      {
+        "text": "Wer im Norden ein Haus für 200000 Euro kauft, muss zusätzlich 13000 Euro an das Finanzamt überweisen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Finanzamt (итерация 9, сплошной проход)."
+  },
+  "DE02764": {
+    "examplesDe": [
+      {
+        "text": "Da es sich nahezu unbegrenzt Geld besorgen kann, kommt auch die Regierung nie ernsthaft in Finanzierungsschwierigkeiten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Finanzierungsschwierigkeit (итерация 9, сплошной проход)."
+  },
+  "DE02767": {
+    "examplesDe": [
+      {
+        "text": "Ein liberaler Finanzmarkt ist ein wichtiges Instrument, diese Ziele zu erreichen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Finanzmarkt (итерация 9, сплошной проход)."
+  },
+  "DE02769": {
+    "examplesDe": [
+      {
+        "text": "Das Finanzministerium in Den Haag dementierte die Darstellung des Blattes.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Finanzministerium (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Finanzministerium",
+      "url": "https://www.dwds.de/wb/Finanzministerium"
+    }
+  },
+  "DE02779": {
+    "examplesDe": [
+      {
+        "text": "Um dieses Ziel zu erreichen, bedarf es bei allen Beteiligten der Bereitschaft zu Flexibilität und Kooperation.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Flexibilität (итерация 9, сплошной проход)."
+  },
+  "DE02786": {
+    "examplesDe": [
+      {
+        "text": "Wenn sich im Kind ein Fließbandarbeiter herausgestellt hat, dann ist die ihm verpaßte Ausbildung tatsächlich zu weiten Teilen eine »unnötige Belastung«.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fließbandarbeiter (итерация 9, сплошной проход)."
+  },
+  "DE02798": {
+    "examplesDe": [
+      {
+        "text": "Auch in den Flüchtlingslagern seien die Frauen vor Übergriffen nicht sicher.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Flüchtlingslager (итерация 9, сплошной проход)."
+  },
+  "DE02817": {
+    "examplesDe": [
+      {
+        "text": "Ziel der Forschungsförderung müsse es sein, das Wachstum der Unternehmen zu stimulieren.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Forschungsförderung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Forschungsförderung",
+      "url": "https://www.dwds.de/wb/Forschungsf%C3%B6rderung"
+    }
+  },
+  "DE02818": {
+    "examplesDe": [
+      {
+        "text": "Zu einer leistungsstärkeren Forschungslandschaft kommen wir aber nicht allein mit solchen punktuellen Fusionen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Forschungslandschaft (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Forschungslandschaft",
+      "url": "https://www.dwds.de/wb/Forschungslandschaft"
+    }
+  },
+  "DE02821": {
+    "examplesDe": [
+      {
+        "text": "Der Ast krachte dem Forstarbeiter auf den Kopf, er war sofort tot.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Forstarbeiter (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Forstarbeiter",
+      "url": "https://www.dwds.de/wb/Forstarbeiter"
+    }
+  },
+  "DE02827": {
+    "examplesDe": [
+      {
+        "text": "Man denke nur an die im neuen Gesetz vorgeschriebenen Fortbildungsmaßnahmen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fortbildungsmaßnahme (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Fortbildungsmaßnahme",
+      "url": "https://www.dwds.de/wb/Fortbildungsma%C3%9Fnahme"
+    }
+  },
+  "DE02828": {
+    "examplesDe": [
+      {
+        "text": "Gleichzeitig ringt man darum, den Frauenanteil in diesen Fächern zu erhöhen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Frauenanteil (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Frauenanteil",
+      "url": "https://www.dwds.de/wb/Frauenanteil"
+    }
+  },
+  "DE02831": {
+    "examplesDe": [
+      {
+        "text": "Vor allem in den kaufmännischen Berufen vollzieht sich zur Zeit ein bemerkenswerter Übergang von der Männer – zur Frauenbeschäftigung.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Frauenbeschäftigung (итерация 9, сплошной проход)."
+  },
+  "DE02832": {
+    "examplesDe": [
+      {
+        "text": "Entsprechend kritisch betrachtet die Wirtschaftsfrau herkömmliche Frauenförderpläne, diese seien meistens Pläne zur Vereinbarkeit von Beruf und Familie.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Frauenförderplan (итерация 9, сплошной проход)."
+  },
+  "DE02841": {
+    "examplesDe": [
+      {
+        "text": "Er begreift es als seine Aufgabe, den Studenten Erfahrungen aus seiner künstlerischen Freiberuflichkeit weiterzugeben.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Freiberuflichkeit (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Freiberuflichkeit",
+      "url": "https://www.dwds.de/wb/Freiberuflichkeit"
+    }
+  },
+  "DE02889": {
+    "examplesDe": [
+      {
+        "text": "Die Konzentration der Wirtschaft nimmt mit jeder Fusion weiter zu.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fusion (итерация 9, сплошной проход)."
+  },
+  "DE02897": {
+    "examplesDe": [
+      {
+        "text": "Von 1987 bis 1990 rollte eine regelrechte Fusionswelle, seit 1993 verlangsamte sich die Konzentration.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Fusionswelle (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Fusionswelle",
+      "url": "https://www.dwds.de/wb/Fusionswelle"
+    }
+  },
+  "DE02912": {
+    "examplesDe": [
+      {
+        "text": "Doch die strengeren Förderrichtlinien der Länder lösen nur ein Teil des Problems.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Förderrichtlinie (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Förderrichtlinie",
+      "url": "https://www.dwds.de/wb/F%C3%B6rderrichtlinie"
+    }
+  },
+  "DE02973": {
+    "examplesDe": [
+      {
+        "text": "Er gilt als Mann ohne Führungserfahrung in Unternehmen, aber mit guten politischen Kontakten.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Führungserfahrung (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Führungserfahrung",
+      "url": "https://www.dwds.de/wb/F%C3%BChrungserfahrung"
+    }
+  },
+  "DE02974": {
+    "examplesDe": [
+      {
+        "text": "Zur Führungskompetenz gehört es, Lehrern zu helfen, ihre Leistung einschätzen zu lernen.",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова Führungskompetenz (итерация 9, сплошной проход).",
+    "source": {
+      "label": "DWDS: dwds.de/wb/Führungskompetenz",
+      "url": "https://www.dwds.de/wb/F%C3%BChrungskompetenz"
+    }
+  },
+  "DE02446": {
+    "examplesDe": [
+      {
+        "text": "Geld, ein Geschenk, etw. zum Geburtstag, neue Waren erhalten",
+        "lang": "de"
+      }
+    ],
+    "_reason": "DWDS: корпусный пример для значения 1 слова erhalten (итерация 9)."
   }
 }
