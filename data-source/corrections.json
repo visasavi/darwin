@@ -4395,5 +4395,117 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Marktregulierung"
     }
+  },
+  "DE04665": {
+    "examplesDe": "Die Wiener Börse arbeitet derzeit auch an einer völlig neue Marktsegmentierung, die in spätestens drei Monaten stehen soll.",
+    "_reason": "Добавлен пример из DWDS для Marktsegmentierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Marktsegmentierung"
+    }
+  },
+  "DE04690": {
+    "examplesDe": "Denn die bisherige Matrixorganisation mit geteilter regionaler und divisionaler Führung war zu kompliziert und erforderte zu hohen Abstimmungsbedarf.",
+    "_reason": "Добавлен пример из DWDS для Matrixorganisation (значение 1)"
+  },
+  "DE04711": {
+    "examplesDe": "Nur wenn eine Mehrarbeitsvergütung im Arbeits- oder Tarifvertrag festgeschrieben ist.",
+    "_reason": "Добавлен пример из DWDS для Mehrarbeitsvergütung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mehrarbeitsvergütung"
+    }
+  },
+  "DE04715": {
+    "examplesDe": "Die Regierung hat bisher nur zugesagt, die Mehrwertsteuer im kommenden Jahr zu erhöhen.",
+    "_reason": "Добавлен пример из DWDS для Mehrwertsteuer (значение 1)"
+  },
+  "DE04774": {
+    "examplesDe": "Im Ergebnis haben sie unter anderem ein Mentorenprogramm aufgelegt, durch das sich die Studenten erstmals regelmäßig mit ihren Professoren treffen können.",
+    "_reason": "Добавлен пример из DWDS для Mentorenprogramm (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mentorenprogramm"
+    }
+  },
+  "DE04776": {
+    "examplesDe": "Meritokratie, die ausschließlich auf Leistung und nicht etwa auf Herkunft aufbaut, scheint doch eine gute Idee zu sein.",
+    "_reason": "Добавлен пример из DWDS для Meritokratie (значение 1)"
+  },
+  "DE04781": {
+    "examplesDe": "Die jungen Führungskräfte kommen meist mit guter Fachkompetenz, aber mit geringer Methodenkompetenz ins Unternehmen.",
+    "_reason": "Добавлен пример из DWDS для Methodenkompetenz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Methodenkompetenz"
+    }
+  },
+  "DE04795": {
+    "examplesDe": "Böhmer appellierte an die Länder, Schulen mit einem hohen Migrantenanteil konsequent stärker zu unterstützen.",
+    "_reason": "Добавлен пример из DWDS для Migrantenanteil (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Migrantenanteil"
+    }
+  },
+  "DE04818": {
+    "examplesDe": "Die Minderheitenpolitik der chinesischen Regierung hat versucht, dieser Wahrnehmung etwas entgegenzusetzen.",
+    "_reason": "Добавлен пример из DWDS для Minderheitenpolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Minderheitenpolitik"
+    }
+  },
+  "DE04819": {
+    "examplesDe": "In seinem Rahmen galt zu Beginn eine tägliche Mindestarbeitszeit von vier Stunden.",
+    "_reason": "Добавлен пример из DWDS для Mindestarbeitszeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mindestarbeitszeit"
+    }
+  },
+  "DE04822": {
+    "examplesDe": "Danach sollte Schröder der Koalition ein Mindestlohngesetz in Aussicht stellen.",
+    "_reason": "Добавлен пример из DWDS для Mindestlohngesetz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mindestlohngesetz"
+    }
+  },
+  "DE04823": {
+    "examplesDe": "Die neun Mitglieder der »Mindestlohnkommission« sollen auf fünf Jahre bestellt werden.",
+    "_reason": "Добавлен пример из DWDS для Mindestlohnkommission (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mindestlohnkommission"
+    }
+  },
+  "DE04825": {
+    "examplesDe": "Seit zwei Jahren gibt es daher immer mehr Minijobber, derzeit sind es knapp acht Millionen.",
+    "_reason": "Добавлен пример из DWDS для Minijobber (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Minijobber"
+    }
+  },
+  "DE04860": {
+    "examplesDe": "Die Mitarbeiterzufriedenheit hat eine große Bedeutung bei den deutschen Start-ups.",
+    "_reason": "Добавлен пример из DWDS для Mitarbeiterzufriedenheit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mitarbeiterzufriedenheit"
+    }
+  },
+  "DE04864": {
+    "examplesDe": "Das Mitbestimmungsgesetz aus dem Jahre 1972 reicht ihm daher längst nicht mehr aus.",
+    "_reason": "Добавлен пример из DWDS для Mitbestimmungsgesetz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Mitbestimmungsgesetz"
+    }
+  },
+  "DE04894": {
+    "examplesDe": "Bonn trage Mitverantwortung für die Handlungen der Regierung, die sie zu lange gestützt habe.",
+    "_reason": "Добавлен пример из DWDS для Mitverantwortung (значение 1)"
   }
 }
