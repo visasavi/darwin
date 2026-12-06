@@ -6351,5 +6351,133 @@
   "DE06958": {
     "examplesDe": "Wenn sie tolerant sind, so werden auch wir tolerant sein.",
     "_reason": "Добавлен пример из DWDS для tolerant (значение 1)"
+  },
+  "DE07159": {
+    "examplesDe": "Der Sinn der unternehmerischen Tätigkeit bestehe nicht nur im persönlichen Erfolg, er liege im Gemeinwohl.",
+    "_reason": "Добавлен пример из DWDS для unternehmerisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/unternehmerisch"
+    }
+  },
+  "DE07558": {
+    "examplesDe": "Gesetzlich verpflichtend sei das aber erst für das Jahr 2003.",
+    "_reason": "Добавлен пример из DWDS для verpflichtend (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/verpflichtend"
+    }
+  },
+  "DE07569": {
+    "examplesDe": "Oder er läßt sich verrenten und bekommt dann das Angebot, in einer Werkstätte für geistig Behinderte mitzuarbeiten.",
+    "_reason": "Добавлен пример из DWDS для verrenten (значение 1)"
+  },
+  "DE07628": {
+    "examplesDe": "Denn wer sich nicht um diesen Komplex kümmert, wird automatisch versicherungspflichtig.",
+    "_reason": "Добавлен пример из DWDS для versicherungspflichtig (значение 1)"
+  },
+  "DE07629": {
+    "examplesDe": "Ab 800 Euro gibt es dann nur noch komplett versicherungspflichtige Jobs.",
+    "_reason": "Добавлен пример из DWDS для versicherungspflichtig (значение 2)"
+  },
+  "DE07659": {
+    "examplesDe": "Der Aufbau Ost müsse auch über das Jahr 2004 hinaus verstetigt werden.",
+    "_reason": "Добавлен пример из DWDS для verstetigen (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/verstetigen"
+    }
+  },
+  "DE07672": {
+    "examplesDe": "Was du heute kannst vertagen, vertage nicht erst morgen, lautet das Motto.",
+    "_reason": "Добавлен пример из DWDS для vertagen (значение 1)"
+  },
+  "DE07673": {
+    "examplesDe": "Um fünf Uhr nachmittags vertagte sich das Haus auf Montag vormittag elf Uhr.",
+    "_reason": "Добавлен пример из DWDS для vertagen (значение 2)"
+  },
+  "DE08125": {
+    "examplesDe": "Die weltwirtschaftlichen Signale, die wir zur Zeit empfangen, stimmen bekanntlich nicht nur optimistisch.",
+    "_reason": "Добавлен пример из DWDS для weltwirtschaftlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/weltwirtschaftlich"
+    }
+  },
+  "DE08252": {
+    "examplesDe": "Der Autor versteht sein Buch aber auch als eine »wirtschaftspolitische Therapie«.",
+    "_reason": "Добавлен пример из DWDS для wirtschaftspolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/wirtschaftspolitisch"
+    }
+  },
+  "DE08270": {
+    "examplesDe": "In einem Land fast ohne wohlfahrtsstaatliche Einrichtungen führt der Jobverlust häufig ins soziale Abseits.",
+    "_reason": "Добавлен пример из DWDS для wohlfahrtsstaatlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/wohlfahrtsstaatlich"
+    }
+  },
+  "DE08416": {
+    "examplesDe": "Um ihn von dort zu vertreiben, ist zivilgesellschaftliches Engagement nötig.",
+    "_reason": "Добавлен пример из DWDS для zivilgesellschaftlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/zivilgesellschaftlich"
+    }
+  },
+  "DE08606": {
+    "examplesDe": "Ebenso wie bei der Beihilfe gilt der Grundsatz der Äquivalenz.",
+    "_reason": "Добавлен пример из DWDS для Äquivalenz (значение 1)"
+  },
+  "DE08621": {
+    "examplesDe": "Warum wehrt man sich so gegen eine gewisse Ökonomisierung der Bildung?",
+    "_reason": "Добавлен пример из DWDS для Ökonomisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Ökonomisierung"
+    }
+  },
+  "DE08620": {
+    "examplesDe": "Die Patienten ökonomisieren ihre Bewegungen und damit den Arbeitsaufwand ihres Herzmuskels.",
+    "_reason": "Добавлен пример из DWDS для ökonomisieren (значение 1)"
+  },
+  "DE08625": {
+    "examplesDe": "Die Überarbeitung (zur Version 2.0) wird wohl nicht mehr rechtzeitig fertig.",
+    "_reason": "Добавлен пример из DWDS для Überarbeitung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Überarbeitung"
+    }
+  },
+  "DE08630": {
+    "examplesDe": "Statt der Überforderung der ersten Tage macht sich endlich eine entspannte Routine breit.",
+    "_reason": "Добавлен пример из DWDS для Überforderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Überforderung"
+    }
+  },
+  "DE08644": {
+    "examplesDe": "Die Sängerin wurde in die Solistenklasse übernommen.",
+    "_reason": "Добавлен пример из DWDS для übernehmen (значение 2)"
+  },
+  "DE08655": {
+    "examplesDe": "Bei einer genauen Überprüfung stellten sich in der Organisation viele Mängel heraus.",
+    "_reason": "Добавлен пример из DWDS для Überprüfung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Überprüfung"
+    }
+  },
+  "DE08663": {
+    "examplesDe": "Mit der Aktion forderten die Piloten eine neue Arbeitszeitregelung und bessere Entlohnung von Überzeit.",
+    "_reason": "Добавлен пример из DWDS для Überzeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Überzeit"
+    }
   }
 }
