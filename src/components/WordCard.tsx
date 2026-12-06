@@ -271,7 +271,7 @@ function MeaningGroupBlock({
       {/* Правая колонка: примеры + коллокации */}
       <div className="mt-5 space-y-5 lg:mt-0 lg:border-l lg:pl-10">
         {examples.length > 0 && (
-          <div className="space-y-2 rounded-lg bg-[color-mix(in_oklch,var(--accent-examples),transparent_94%)] p-3">
+          <div className="space-y-2 rounded-lg bg-[color-mix(in_oklch,var(--accent-examples),transparent_82%)] p-3">
             <SectionLabel accent="var(--accent-examples)">{t("sectionExamples")}</SectionLabel>
             <ExampleList examples={examples} />
             <SourceNote source={source} />
