@@ -6183,5 +6183,173 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Zählung"
     }
+  },
+  "DE04069": {
+    "examplesDe": "Um so schlimmer wirkten sich dann konjunkturell bedingte Umkehrprozesse aus.",
+    "_reason": "Добавлен пример из DWDS для konjunkturell (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/konjunkturell"
+    }
+  },
+  "DE04511": {
+    "examplesDe": "Es geht dabei um mehr als nur um logistische Probleme.",
+    "_reason": "Добавлен пример из DWDS для logistisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/logistisch"
+    }
+  },
+  "DE04530": {
+    "examplesDe": "Die akademische Welt bot sich natürlich an, und auch die Forschung war ein lohnendes Ziel.",
+    "_reason": "Добавлен пример из DWDS для lohnend (значение 1)"
+  },
+  "DE04549": {
+    "examplesDe": "Ich halte es auch für einen Fehler, die lohnpolitische Zurückhaltung aufzugeben.",
+    "_reason": "Добавлен пример из DWDS для lohnpolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/lohnpolitisch"
+    }
+  },
+  "DE04777": {
+    "examplesDe": "Das alles ergibt nicht das Bild der Universität in einer meritokratischen Gesellschaft.",
+    "_reason": "Добавлен пример из DWDS для meritokratisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/meritokratisch"
+    }
+  },
+  "DE04944": {
+    "examplesDe": "Die Zahl politisch motivierter Taten von Rechts verdoppelte sich allerdings von 27 auf 61.",
+    "_reason": "Добавлен пример из DWDS для motiviert (значение 1)"
+  },
+  "DE05007": {
+    "examplesDe": "Er gehörte zu den Führern der jungen Bewegung in der nationalökonomischen Wissenschaft.",
+    "_reason": "Добавлен пример из DWDS для nationalökonomisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/nationalökonomisch"
+    }
+  },
+  "DE05177": {
+    "examplesDe": "Es geht um viel Geld, wen interessieren da ordnungspolitische Bedenken?",
+    "_reason": "Добавлен пример из DWDS для ordnungspolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/ordnungspolitisch"
+    }
+  },
+  "DE05235": {
+    "examplesDe": "Anne steht paradigmatisch für die Doppelmoral in der amerikanischen Kultur.",
+    "_reason": "Добавлен пример из DWDS для paradigmatisch (значение 1)"
+  },
+  "DE05306": {
+    "examplesDe": "Sie waren damit dem personalpolitischen Mainstream mindestens ein Jahrzehnt voraus.",
+    "_reason": "Добавлен пример из DWDS для personalpolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/personalpolitisch"
+    }
+  },
+  "DE05522": {
+    "examplesDe": "Ich gebe zu, vor 17 Jahren mit professionellen Spielern verkehrt zu haben.",
+    "_reason": "Добавлен пример из DWDS для professionell (значение 1)"
+  },
+  "DE05524": {
+    "examplesDe": "Erst 1980 brachte sie ihre erste professionell aufgenommene Platte heraus.",
+    "_reason": "Добавлен пример из DWDS для professionell (значение 2)"
+  },
+  "DE05674": {
+    "examplesDe": "Besonders betroffen sind gering qualifizierte Angestellte, dabei handelt es sich überwiegend um Frauen.",
+    "_reason": "Добавлен пример из DWDS для qualifiziert (значение 2)"
+  },
+  "DE05675": {
+    "examplesDe": "Eine qualifizierte Mehrheit läßt sich bei geheimer Abstimmung nicht erzwingen.",
+    "_reason": "Добавлен пример из DWDS для qualifiziert (значение 3)"
+  },
+  "DE05695": {
+    "examplesDe": "Dabei werden täglich ab 13 Uhr die teilnehmenden Banken aus ihren Handelsabteilungen heraus marktgerechte Kurse quotieren.",
+    "_reason": "Добавлен пример из DWDS для quotieren (значение 1)"
+  },
+  "DE05970": {
+    "examplesDe": "Die große Koalition setzt damit ungeniert die rentenpolitische Tradition der letzten Jahre und Jahrzehnte fort.",
+    "_reason": "Добавлен пример из DWDS для rentenpolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/rentenpolitisch"
+    }
+  },
+  "DE06094": {
+    "examplesDe": "Der Kongress rügt das Weiße Haus für mangelnde Transparenz der Einsätze.",
+    "_reason": "Добавлен пример из DWDS для rügen (значение 1)"
+  },
+  "DE06096": {
+    "examplesDe": "Man könnte meine Terminologie rügen, und man hätte recht damit.",
+    "_reason": "Добавлен пример из DWDS для rügen (значение 2)"
+  },
+  "DE06441": {
+    "examplesDe": "Sozialpolitische Gesetze gab es damals so gut wie überhaupt noch nicht.",
+    "_reason": "Добавлен пример из DWDS для sozialpolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/sozialpolitisch"
+    }
+  },
+  "DE06444": {
+    "examplesDe": "Diese Hilfen zu streichen, sei schon rein sozialrechtlich gar nicht möglich.",
+    "_reason": "Добавлен пример из DWDS для sozialrechtlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/sozialrechtlich"
+    }
+  },
+  "DE06448": {
+    "examplesDe": "Wir verabschieden uns auch gerade von unseren guten sozialstaatlichen Traditionen.",
+    "_reason": "Добавлен пример из DWDS для sozialstaatlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/sozialstaatlich"
+    }
+  },
+  "DE06450": {
+    "examplesDe": "Die sozialstrukturelle Analyse ist unmittelbar politisch relevant – auch in der entwickelten sozialistischen Gesellschaft.",
+    "_reason": "Добавлен пример из DWDS для sozialstrukturell (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/sozialstrukturell"
+    }
+  },
+  "DE06457": {
+    "examplesDe": "Sozialwissenschaftliche Untersuchungen, die hier weiterhelfen könnten, gibt es so gut wie nicht.",
+    "_reason": "Добавлен пример из DWDS для sozialwissenschaftlich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/sozialwissenschaftlich"
+    }
+  },
+  "DE06459": {
+    "examplesDe": "Vor Jahren hatte ich in einem großen chemischen Werk soziologische Untersuchungen durchzuführen.",
+    "_reason": "Добавлен пример из DWDS для soziologisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/soziologisch"
+    }
+  },
+  "DE06711": {
+    "examplesDe": "Welche steuerpolitischen Entscheidungen wird es in diesem Jahr noch geben?",
+    "_reason": "Добавлен пример из DWDS для steuerpolitisch (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/steuerpolitisch"
+    }
+  },
+  "DE06916": {
+    "examplesDe": "Der Euro könnte davon tendenziell profitieren, hieß es von Händlern.",
+    "_reason": "Добавлен пример из DWDS для tendenziell (значение 1)"
+  },
+  "DE06958": {
+    "examplesDe": "Wenn sie tolerant sind, so werden auch wir tolerant sein.",
+    "_reason": "Добавлен пример из DWDS для tolerant (значение 1)"
   }
 }
