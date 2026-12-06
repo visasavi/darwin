@@ -5627,5 +5627,65 @@
   "DE07108": {
     "examplesDe": "Im vergangenen Jahr habe die Universitätsbibliothek damit begonnen, Bücher auszusondern, die nicht mehr gebraucht werden.",
     "_reason": "Добавлен пример из DWDS для Universitätsbibliothek (значение 1)"
+  },
+  "DE07141": {
+    "examplesDe": "Nicht nur Überforderung am einen Ende der Kurve, sondern auch Unterforderung am anderen lässt die Leistung sinken.",
+    "_reason": "Добавлен пример из DWDS для Unterforderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unterforderung"
+    }
+  },
+  "DE07153": {
+    "examplesDe": "Die Unternehmensleitung kündigte für das laufende Jahr Verluste in Höhe von rund 40 Millionen Euro an.",
+    "_reason": "Добавлен пример из DWDS для Unternehmensleitung (значение 1)"
+  },
+  "DE07154": {
+    "examplesDe": "Hier schlägt auch die veränderte Unternehmensorganisation auf den Arbeitsmarkt durch.",
+    "_reason": "Добавлен пример из DWDS для Unternehmensorganisation (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unternehmensorganisation"
+    }
+  },
+  "DE07155": {
+    "examplesDe": "Zur Unternehmensphilosophie gehört die Strategie, den Kunden alles bis hin zum Service aus einer Hand zu bieten.",
+    "_reason": "Добавлен пример из DWDS для Unternehmensphilosophie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unternehmensphilosophie"
+    }
+  },
+  "DE07156": {
+    "examplesDe": "Ausschlaggebend für den Erfolg einer Unternehmenspolitik ist letztlich der nachhaltig erzielte Gewinn.",
+    "_reason": "Добавлен пример из DWDS для Unternehmenspolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unternehmenspolitik"
+    }
+  },
+  "DE07157": {
+    "examplesDe": "Eine andere Unternehmensstruktur ist jedoch notwendig, wenn sie weiter konkurrenzfähig bleiben sollen.",
+    "_reason": "Добавлен пример из DWDS для Unternehmensstruktur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unternehmensstruktur"
+    }
+  },
+  "DE07175": {
+    "examplesDe": "Doch die wirtschaftliche Kontrolle zieht auch die politische Unterordnung nach sich.",
+    "_reason": "Добавлен пример из DWDS для Unterordnung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unterordnung"
+    }
+  },
+  "DE07205": {
+    "examplesDe": "Man muß davon ausgehen, daß diese Unterstützungsleistungen in einer Zeit geboren wurden, als das Netz der sozialen Sicherung wesentlich dünner geknüpft war.",
+    "_reason": "Добавлен пример из DWDS для Unterstützungsleistung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Unterstützungsleistung"
+    }
   }
 }
