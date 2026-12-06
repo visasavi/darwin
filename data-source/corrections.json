@@ -5143,5 +5143,81 @@
   "DE06108": {
     "examplesDe": "Stihl forderte, die Meldefrist für kurzfristige Beschäftigung von zwei auf vier Monate zu erhöhen, um Saisonbeschäftigung zu erleichtern.",
     "_reason": "Добавлен пример из DWDS для Saisonbeschäftigung (значение 1)"
+  },
+  "DE06158": {
+    "examplesDe": "Dafür ist die Schichtarbeit in der großen Industrie zur Normalität geworden.",
+    "_reason": "Добавлен пример из DWDS для Schichtarbeit (значение 1)"
+  },
+  "DE06159": {
+    "examplesDe": "Die mit am stärksten belasteten Gruppen sind sicherlich die Schichtarbeiter.",
+    "_reason": "Добавлен пример из DWDS для Schichtarbeiter (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Schichtarbeiter"
+    }
+  },
+  "DE06162": {
+    "examplesDe": "Der Rückbau sei am Anfang für manche auch eine seelische Belastung gewesen, sagt der Schichtleiter.",
+    "_reason": "Добавлен пример из DWDS для Schichtleiter (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Schichtleiter"
+    }
+  },
+  "DE06163": {
+    "examplesDe": "Dabei mißachteten sie die tatsächliche soziale Schichtung auf dem Land.",
+    "_reason": "Добавлен пример из DWDS для Schichtung (значение 1)"
+  },
+  "DE06164": {
+    "examplesDe": "Durch die Schichtzulagen verdient Vater Stratmann natürlich mehr als vor vier Jahren.",
+    "_reason": "Добавлен пример из DWDS для Schichtzulage (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Schichtzulage"
+    }
+  },
+  "DE06173": {
+    "examplesDe": "In manchen Ländern ist es üblich, eigens von der Regierung ernannte Beamte oder Gerichte mit der Schlichtung zu betrauen.",
+    "_reason": "Добавлен пример из DWDS для Schlichtung (значение 1)"
+  },
+  "DE06177": {
+    "examplesDe": "Das Beherrschen der deutschen Sprache gilt als »Schlüsselkompetenz« für das soziale Zusammenleben.",
+    "_reason": "Добавлен пример из DWDS для Schlüsselkompetenz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Schlüsselkompetenz"
+    }
+  },
+  "DE06178": {
+    "examplesDe": "Neben dem fachlichen Wissen sollen die Studenten auch »Schlüsselqualifikationen« lernen.",
+    "_reason": "Добавлен пример из DWDS для Schlüsselqualifikation (значение 1)"
+  },
+  "DE06184": {
+    "examplesDe": "Erreicht wurde in der vergangenen Nacht wieder einmal nur eine weitere kleine Schonfrist.",
+    "_reason": "Добавлен пример из DWDS для Schonfrist (значение 1)"
+  },
+  "DE06260": {
+    "examplesDe": "Mit der steigenden Zahl von gelisteten Unternehmen komme es zu einer stärkeren Segmentierung.",
+    "_reason": "Добавлен пример из DWDS для Segmentierung (значение 1)"
+  },
+  "DE06263": {
+    "examplesDe": "Auch nach dem Seitenwechsel kämpften beide Teams verbissen um jeden Ball.",
+    "_reason": "Добавлен пример из DWDS для Seitenwechsel (значение 1)"
+  },
+  "DE06281": {
+    "examplesDe": "Ich- bzw. Selbstkompetenz bezeichnet die Fähigkeit, für sich selbst verantwortlich handeln zu können.",
+    "_reason": "Добавлен пример из DWDS для Selbstkompetenz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Selbstkompetenz"
+    }
+  },
+  "DE06282": {
+    "examplesDe": "Sie stärkt bei Frauen wie auch bei Männern das Selbstwertgefühl.",
+    "_reason": "Добавлен пример из DWDS для Selbstwertgefühl (значение 1)"
+  },
+  "DE06335": {
+    "examplesDe": "Zudem ließen sich die Akten des Sicherheitsdienstes für eine massenhafte Überprüfung gar nicht mehr heranziehen.",
+    "_reason": "Добавлен пример из DWDS для Sicherheitsdienst (значение 1)"
   }
 }
