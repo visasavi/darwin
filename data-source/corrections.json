@@ -4683,5 +4683,113 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Pensionsfonds"
     }
+  },
+  "DE05295": {
+    "examplesDe": "Solche Angebote lassen sich natürlich nur mit großem Personalaufwand realisieren.",
+    "_reason": "Добавлен пример из DWDS для Personalaufwand (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalaufwand"
+    }
+  },
+  "DE05296": {
+    "examplesDe": "Es ist also wichtig, den Personalausweis stets bei sich zu tragen.",
+    "_reason": "Добавлен пример из DWDS для Personalausweis (значение 1)"
+  },
+  "DE05297": {
+    "examplesDe": "Die Entwicklung des Personalbedarfs verläuft allerdings von Fach zu Fach sehr unterschiedlich.",
+    "_reason": "Добавлен пример из DWDS для Personalbedarf (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalbedarf"
+    }
+  },
+  "DE05300": {
+    "examplesDe": "Einkommenserhöhungen über den Produktivitätsfortschritt hinaus führten aber zu weiteren Personalfreisetzungen.",
+    "_reason": "Добавлен пример из DWDS для Personalfreisetzung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalfreisetzung"
+    }
+  },
+  "DE05301": {
+    "examplesDe": "Er hilft uns im Management, bei der Personalführung oder der Organisation.",
+    "_reason": "Добавлен пример из DWDS для Personalführung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalführung"
+    }
+  },
+  "DE05302": {
+    "examplesDe": "Dazu habe man unter anderem ein Programm zur Personalgewinnung aufgelegt.",
+    "_reason": "Добавлен пример из DWDS для Personalgewinnung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalgewinnung"
+    }
+  },
+  "DE05304": {
+    "examplesDe": "Bei ihrer Personalplanung dürften die Unternehmen nicht nur die nächsten drei Jahre im Auge haben.",
+    "_reason": "Добавлен пример из DWDS для Personalplanung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalplanung"
+    }
+  },
+  "DE05309": {
+    "examplesDe": "Die neue Technik soll die gut 20 bisher in der Personalverwaltung verwendeten Verfahren ablösen und Doppelarbeit vermeiden helfen.",
+    "_reason": "Добавлен пример из DWDS для Personalverwaltung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Personalverwaltung"
+    }
+  },
+  "DE05310": {
+    "examplesDe": "Zunächst belegen die Teilnehmer Kurse in Marketing, Personalwesen oder elektronisches Publizieren.",
+    "_reason": "Добавлен пример из DWDS для Personalwesen (значение 1)"
+  },
+  "DE05353": {
+    "examplesDe": "Diese Pflichtmitgliedschaft ist verankert in einem Gesetz, nach dem der DIHT-Präsident verpflichtet ist, für die Interessen der gewerblichen Wirtschaft einzutreten.",
+    "_reason": "Добавлен пример из DWDS для Pflichtmitgliedschaft (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Pflichtmitgliedschaft"
+    }
+  },
+  "DE05356": {
+    "examplesDe": "Die Piratenpartei kritisierte die Entscheidung als das falsche Signal zur falschen Zeit.",
+    "_reason": "Добавлен пример из DWDS для Piratenpartei (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Piratenpartei"
+    }
+  },
+  "DE05390": {
+    "examplesDe": "Nun sollen in Kooperation mit dem Bezirk die Flächen zur Planungsreife entwickelt werden.",
+    "_reason": "Добавлен пример из DWDS для Planungsreife (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Planungsreife"
+    }
+  },
+  "DE05391": {
+    "examplesDe": "Es gilt, lokalen, regionalen, nationalen, letztlich europäisch verorteten Journalismus zu stärken, als Gegengewicht zu globalen Plattformökonomien.",
+    "_reason": "Добавлен пример из DWDS для Plattformökonomie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Plattformökonomie"
+    }
+  },
+  "DE05394": {
+    "examplesDe": "Die Pluralisierung der Gesellschaft macht vor der konservativen Kirche Polens nicht halt.",
+    "_reason": "Добавлен пример из DWDS для Pluralisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Pluralisierung"
+    }
+  },
+  "DE05407": {
+    "examplesDe": "Die Politikwissenschaft hat sich in den vergangenen Jahren so stark internationalisiert wie wenige andere Fächer.",
+    "_reason": "Добавлен пример из DWDS для Politikwissenschaft (значение 1)"
   }
 }
