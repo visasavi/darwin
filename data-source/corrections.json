@@ -5867,5 +5867,45 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Vertrauensschutz"
     }
+  },
+  "DE02718": {
+    "examplesDe": "Zweimal im Jahr wertet die Stadt die Fehlzeiten ihrer Angestellten aus.",
+    "_reason": "Добавлен пример из DWDS для Fehlzeit (значение 2)"
+  },
+  "DE04107": {
+    "examplesDe": "Und was ist mit der Kostenexplosion bei neuen medizinischen Entwicklungen?",
+    "_reason": "Добавлен пример из DWDS для Kostenexplosion (значение 1)"
+  },
+  "DE04940": {
+    "examplesDe": "Von ihnen geht oft die Motivation aus, im Museum mehr darüber zu erfahren.",
+    "_reason": "Добавлен пример из DWDS для Motivation (значение 1)"
+  },
+  "DE06553": {
+    "examplesDe": "Doch die bayrische Staatsregierung steckt lieber den Kopf in den Sand.",
+    "_reason": "Добавлен пример из DWDS для Staatsregierung (значение 2)"
+  },
+  "DE06808": {
+    "examplesDe": "Die Fähigkeit des Arbeitersiedlers, seine Subsistenz sicherzustellen, macht ihn preiswert.",
+    "_reason": "Добавлен пример из DWDS для Subsistenz (значение 2)"
+  },
+  "DE07061": {
+    "examplesDe": "Das tat sie auch, es wurde eine endlose Reise, Umleitungen im Dunkeln führten in die Irre.",
+    "_reason": "Добавлен пример из DWDS для Umleitung (значение 2)"
+  },
+  "DE07755": {
+    "examplesDe": "Die Verfassung sieht vor, dass die Länder einem Gesetz zustimmen müssen, wenn darin auch die Einrichtung von Verwaltungsbehörden geregelt wird.",
+    "_reason": "Добавлен пример из DWDS для Verwaltungsbehörde (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verwaltungsbehörde"
+    }
+  },
+  "DE07786": {
+    "examplesDe": "Außerdem muss der Kunde in diesem Fall beim alten Anbieter eine so genannte Verzichtserklärung abgeben.",
+    "_reason": "Добавлен пример из DWDS для Verzichtserklärung (значение 1)"
+  },
+  "DE07804": {
+    "examplesDe": "Demnach stellt die ÖVP den Kanzler, die FPÖ den Vizekanzler.",
+    "_reason": "Добавлен пример из DWDS для Vizekanzler (значение 1)"
   }
 }
