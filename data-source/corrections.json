@@ -5807,5 +5807,65 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Versicherungspflichtgrenze"
     }
+  },
+  "DE07631": {
+    "examplesDe": "Mit einem genossenschaftlich organisierten Versicherungssystem würde der Präsident seinen Kritikern nun entgegenkommen.",
+    "_reason": "Добавлен пример из DWDS для Versicherungssystem (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versicherungssystem"
+    }
+  },
+  "DE07632": {
+    "examplesDe": "Die berufsständischen Versorgungswerke beteiligen sich ganz oder hochgradig an den Kosten der Rehabilitation bei uns.",
+    "_reason": "Добавлен пример из DWDS для Versorgungswerk (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versorgungswerk"
+    }
+  },
+  "DE07633": {
+    "examplesDe": "Die staatliche Förderung gilt allerdings nicht für alle Versorgungszusagen, die vom Unternehmen finanziert werden.",
+    "_reason": "Добавлен пример из DWDS для Versorgungszusage (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Versorgungszusage"
+    }
+  },
+  "DE07687": {
+    "examplesDe": "Dabei geht es heute wahrlich nicht mehr um ein veraltetes Verständnis von Verteilungsgerechtigkeit.",
+    "_reason": "Добавлен пример из DWDS для Verteilungsgerechtigkeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Verteilungsgerechtigkeit"
+    }
+  },
+  "DE07699": {
+    "examplesDe": "Mit der richtigen Vertragsgestaltung lässt sich legal jedoch zumindest ein Teil der Abgabe vermeiden.",
+    "_reason": "Добавлен пример из DWDS для Vertragsgestaltung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vertragsgestaltung"
+    }
+  },
+  "DE07701": {
+    "examplesDe": "Zur Vertretung der außenwirtschaftlichen Interessen arbeiten die Vertragsparteien eng zusammen.",
+    "_reason": "Добавлен пример из DWDS для Vertragspartei (значение 1)"
+  },
+  "DE07705": {
+    "examplesDe": "Wie sehen Sie in diesem Zusammenhang die Vertrauensarbeitszeit, bei der die Mitarbeiter selbst ihre Arbeitszeit festlegen können?",
+    "_reason": "Добавлен пример из DWDS для Vertrauensarbeitszeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vertrauensarbeitszeit"
+    }
+  },
+  "DE07709": {
+    "examplesDe": "Als Vertrauensschutz ist für die bisherigen Beamten eine Übergangsphase von sieben Jahren vorgesehen.",
+    "_reason": "Добавлен пример из DWDS для Vertrauensschutz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vertrauensschutz"
+    }
   }
 }
