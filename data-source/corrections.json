@@ -5219,5 +5219,97 @@
   "DE06335": {
     "examplesDe": "Zudem ließen sich die Akten des Sicherheitsdienstes für eine massenhafte Überprüfung gar nicht mehr heranziehen.",
     "_reason": "Добавлен пример из DWDS для Sicherheitsdienst (значение 1)"
+  },
+  "DE06336": {
+    "examplesDe": "Dabei hat die bundesdeutsche Sicherheitspolitik immerhin zwei gewichtige Erfolge zu verzeichnen.",
+    "_reason": "Добавлен пример из DWDS для Sicherheitspolitik (значение 1)"
+  },
+  "DE06400": {
+    "examplesDe": "Wenn hier das Solidaritätsprinzip gelten soll, muß es auch konsequent durchgeführt werden.",
+    "_reason": "Добавлен пример из DWDS для Solidaritätsprinzip (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Solidaritätsprinzip"
+    }
+  },
+  "DE06415": {
+    "examplesDe": "Der Koran legt nur grob fest, wofür Gläubige die Sozialabgabe zahlen müssen.",
+    "_reason": "Добавлен пример из DWDS для Sozialabgabe (значение 1)"
+  },
+  "DE06417": {
+    "examplesDe": "Um dem wachsenden Problem zu begegnen, forderte der VBE einen deutlichen Ausbau der Sozialarbeit an den Schulen.",
+    "_reason": "Добавлен пример из DWDS для Sozialarbeit (значение 1)"
+  },
+  "DE06418": {
+    "examplesDe": "Die 1000 Stellen für Sozialarbeiter an Schulen sind wirklich nötig.",
+    "_reason": "Добавлен пример из DWDS для Sozialarbeiter (значение 1)"
+  },
+  "DE06419": {
+    "examplesDe": "Andere Überlegungen zielen darauf ab, die Finanzierung der Sozialausgaben auf eine breitere Basis zu stellen.",
+    "_reason": "Добавлен пример из DWDS для Sozialausgabe (значение 1)"
+  },
+  "DE06421": {
+    "examplesDe": "Ohne Frauen würde etwa die gesamte ehrenamtliche Arbeit im Sozialbereich zusammenbrechen.",
+    "_reason": "Добавлен пример из DWDS для Sozialbereich (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sozialbereich"
+    }
+  },
+  "DE06422": {
+    "examplesDe": "Aber sind die Sozialdemokraten nicht längst auf dem dritten Weg?",
+    "_reason": "Добавлен пример из DWDS для Sozialdemokrat (значение 1)"
+  },
+  "DE06433": {
+    "examplesDe": "Das Defizit frisst sich jetzt in die Reserven der staatlichen Sozialkasse hinein.",
+    "_reason": "Добавлен пример из DWDS для Sozialkasse (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sozialkasse"
+    }
+  },
+  "DE06434": {
+    "examplesDe": "Das heißt, ohne eine gewisse Sozialkompetenz nützt technische Brillanz nur bedingt.",
+    "_reason": "Добавлен пример из DWDS для Sozialkompetenz (значение 1)"
+  },
+  "DE06436": {
+    "examplesDe": "Außerdem müssen wir ihnen außer dem vom Betrieb zu zahlenden Lohn eben einen Soziallohn geben.",
+    "_reason": "Добавлен пример из DWDS для Soziallohn (значение 1)"
+  },
+  "DE06437": {
+    "examplesDe": "Bislang hat sie noch keine Regierung wirklich als Sozialpartner akzeptiert.",
+    "_reason": "Добавлен пример из DWDS для Sozialpartner (значение 1)"
+  },
+  "DE06438": {
+    "examplesDe": "Aber Sozialpartnerschaft ist heute mehr denn je ein tarifpolitisches Muß.",
+    "_reason": "Добавлен пример из DWDS для Sozialpartnerschaft (значение 1)"
+  },
+  "DE06439": {
+    "examplesDe": "Sich selbst ersparen die Unternehmen mit diesem Verfahren aufwendige Sozialpläne.",
+    "_reason": "Добавлен пример из DWDS для Sozialplan (значение 1)"
+  },
+  "DE06445": {
+    "examplesDe": "Die schmerzhaften Sozialreformen, die die Regierung in Gang gesetzt hat, sind dringend notwendig.",
+    "_reason": "Добавлен пример из DWDS для Sozialreform (значение 1)"
+  },
+  "DE06446": {
+    "examplesDe": "Indem wir nach Leistung differenzieren, differenzieren wir eben immer auch fast automatisch nach Sozialschicht.",
+    "_reason": "Добавлен пример из DWDS для Sozialschicht (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sozialschicht"
+    }
+  },
+  "DE06447": {
+    "examplesDe": "Aber ist dies ein tauglicher Weg, den Sozialstaat in wesentlichen Teilen zu ersetzen?",
+    "_reason": "Добавлен пример из DWDS для Sozialstaat (значение 1)"
+  },
+  "DE06449": {
+    "examplesDe": "Das eigentliche Problem der neuen östlichen Länder liegt in ihrer beschädigten Sozialstruktur.",
+    "_reason": "Добавлен пример из DWDS для Sozialstruktur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sozialstruktur"
+    }
   }
 }
