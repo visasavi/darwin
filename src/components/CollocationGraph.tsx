@@ -7,6 +7,7 @@ import { useEffect, useRef, useState } from "react";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { PosFilter } from "@/components/PosFilter";
 import { layout } from "@/lib/graphLayout";
+import { useI18n } from "@/lib/i18n";
 import type { Collocation, PartOfSpeech } from "@/types";
 
 // Цвета узлов графа намеренно отличаются от оттенков, занятых цветами частей слова
@@ -20,13 +21,16 @@ const POS_COLOR: Record<PartOfSpeech, string> = {
   other: "oklch(0.7 0 0)",
 };
 
-const POS_LABEL: Record<PartOfSpeech, string> = {
-  noun: "сущ.",
-  verb: "глаг.",
-  adj: "прил.",
-  adv: "нареч.",
-  other: "другое",
-};
+function usePosLabel(): Record<PartOfSpeech, string> {
+  const { t } = useI18n();
+  return {
+    noun: t("posFilterNoun"),
+    verb: t("posFilterVerb"),
+    adj: t("posFilterAdj"),
+    adv: t("posFilterAdv"),
+    other: t("posOther"),
+  };
+}
 
 const MAX_VISIBLE = 12;
 const SIZE = { width: 340, height: 300 };
@@ -46,6 +50,7 @@ function CollocationDetails({ c }: { c: Collocation }) {
 }
 
 function GraphLegend({ available }: { available: Set<PartOfSpeech> }) {
+  const posLabel = usePosLabel();
   return (
     <div className="flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted-foreground">
       {Array.from(available).map((pos) => (
@@ -54,7 +59,7 @@ function GraphLegend({ available }: { available: Set<PartOfSpeech> }) {
             className="inline-block size-2.5 rounded-full border-2"
             style={{ borderColor: POS_COLOR[pos] }}
           />
-          {POS_LABEL[pos]}
+          {posLabel[pos]}
         </span>
       ))}
     </div>
@@ -62,6 +67,7 @@ function GraphLegend({ available }: { available: Set<PartOfSpeech> }) {
 }
 
 function GroupedList({ collocations }: { collocations: Collocation[] }) {
+  const posLabel = usePosLabel();
   const groups = new Map<PartOfSpeech, Collocation[]>();
   for (const c of collocations) {
     const list = groups.get(c.partnerPos);
@@ -73,7 +79,7 @@ function GroupedList({ collocations }: { collocations: Collocation[] }) {
     <div className="space-y-3">
       {Array.from(groups.entries()).map(([pos, items]) => (
         <div key={pos}>
-          <div className="text-xs font-medium text-muted-foreground">{POS_LABEL[pos]}</div>
+          <div className="text-xs font-medium text-muted-foreground">{posLabel[pos]}</div>
           <ul className="space-y-1">
             {items.map((c, i) => (
               <li key={i} className="text-sm">
@@ -99,6 +105,7 @@ export function CollocationGraph({
   const [showAll, setShowAll] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const [narrow, setNarrow] = useState(false);
+  const { t } = useI18n();
 
   useEffect(() => {
     const el = containerRef.current;
@@ -199,7 +206,7 @@ export function CollocationGraph({
           onClick={() => setShowAll(true)}
           className="text-sm text-muted-foreground underline hover:text-foreground"
         >
-          Ещё ({filtered.length - visible.length})
+          {t("moreButton", { n: String(filtered.length - visible.length) })}
         </button>
       )}
 

@@ -1,15 +1,8 @@
 // Фильтр по части речи над графом коллокаций (раздел 3.1 PROJECT.md).
 
 import { Button } from "@/components/ui/button";
+import { useI18n } from "@/lib/i18n";
 import type { PartOfSpeech } from "@/types";
-
-const OPTIONS: { value: PartOfSpeech | "all"; label: string }[] = [
-  { value: "all", label: "Все" },
-  { value: "noun", label: "сущ." },
-  { value: "verb", label: "глаг." },
-  { value: "adj", label: "прил." },
-  { value: "adv", label: "нареч." },
-];
 
 export function PosFilter({
   value,
@@ -20,7 +13,17 @@ export function PosFilter({
   onChange: (value: PartOfSpeech | "all") => void;
   available: Set<PartOfSpeech>;
 }) {
-  const options = OPTIONS.filter((o) => o.value === "all" || available.has(o.value));
+  const { t } = useI18n();
+
+  const allOptions: { value: PartOfSpeech | "all"; label: string }[] = [
+    { value: "all", label: t("posFilterAll") },
+    { value: "noun", label: t("posFilterNoun") },
+    { value: "verb", label: t("posFilterVerb") },
+    { value: "adj", label: t("posFilterAdj") },
+    { value: "adv", label: t("posFilterAdv") },
+  ];
+  const options = allOptions.filter((o) => o.value === "all" || available.has(o.value));
+
   if (options.length <= 2) return null;
 
   return (

@@ -4,9 +4,11 @@
 
 import { Badge } from "@/components/ui/badge";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { useI18n } from "@/lib/i18n";
 import type { Level } from "@/types";
 
 export function LevelBadge({ level }: { level: Level }) {
+  const { t } = useI18n();
   if (!level.display) return null;
 
   const source = level.display === level.goethe ? "Goethe-Zertifikat" : "Netzverb";
@@ -16,7 +18,7 @@ export function LevelBadge({ level }: { level: Level }) {
       <TooltipTrigger render={<Badge variant="secondary" className="cursor-help" />}>
         {level.display}
       </TooltipTrigger>
-      <TooltipContent>Источник уровня: {source}</TooltipContent>
+      <TooltipContent>{t("levelSourceTooltip", { source })}</TooltipContent>
     </Tooltip>
   );
 }

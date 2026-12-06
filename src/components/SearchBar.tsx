@@ -4,6 +4,7 @@ import { useState } from "react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { useI18n } from "@/lib/i18n";
 
 // Родитель может задать стартовый текст через `value` (клик по подсказке "не найдено")
 // и принудительно пересоздать поле с новым значением, передав `key={value}` при рендере —
@@ -16,6 +17,7 @@ export function SearchBar({
   value?: string;
 }) {
   const [query, setQuery] = useState(value ?? "");
+  const { t } = useI18n();
 
   const submit = () => {
     const trimmed = query.trim();
@@ -30,12 +32,12 @@ export function SearchBar({
         onKeyDown={(e) => {
           if (e.key === "Enter") submit();
         }}
-        placeholder="Введите слово…"
-        aria-label="Поиск слова"
+        placeholder={t("searchPlaceholder")}
+        aria-label={t("searchAriaLabel")}
         className="flex-1"
       />
       <Button type="button" onClick={submit}>
-        ОК
+        {t("searchButton")}
       </Button>
     </div>
   );

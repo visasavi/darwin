@@ -2,6 +2,7 @@
 // окончание мн. ч. — фиксированными цветами из CSS-переменных темы.
 
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
+import { useI18n } from "@/lib/i18n";
 import type { WordPart } from "@/types";
 
 const COLOR_VAR: Record<WordPart["kind"], string | undefined> = {
@@ -19,26 +20,29 @@ const GENDER_COLOR: Record<"der" | "die" | "das", string> = {
   das: "var(--part-das)",
 };
 
-const HINT: Record<WordPart["kind"], (part: WordPart) => string> = {
-  article: (p) =>
-    p.gender === "der"
-      ? "der: мужской род"
-      : p.gender === "die"
-        ? "die: женский род"
-        : "das: средний род",
-  plural: () => "форма множественного числа",
-  "prefix-sep": () => "отделяемая приставка",
-  "prefix-insep": () => "неотделяемая приставка",
-  root: () => "корень",
-  suffix: () => "суффикс / окончание",
-};
-
 function colorFor(part: WordPart): string | undefined {
   if (part.kind === "article" && part.gender) return GENDER_COLOR[part.gender];
   return COLOR_VAR[part.kind];
 }
 
 export function WordParts({ parts, className }: { parts: WordPart[]; className?: string }) {
+  const { t } = useI18n();
+
+  const hint = (part: WordPart): string => {
+    if (part.kind === "article") {
+      return part.gender === "der"
+        ? t("articleDer")
+        : part.gender === "die"
+          ? t("articleDie")
+          : t("articleDas");
+    }
+    if (part.kind === "plural") return t("pluralHint");
+    if (part.kind === "prefix-sep") return t("prefixSepHint");
+    if (part.kind === "prefix-insep") return t("prefixInsepHint");
+    if (part.kind === "suffix") return t("suffixHint");
+    return t("rootHint");
+  };
+
   return (
     <span className={className}>
       {parts.map((part, i) => {
@@ -52,7 +56,7 @@ export function WordParts({ parts, className }: { parts: WordPart[]; className?:
             >
               {text}
             </TooltipTrigger>
-            <TooltipContent>{HINT[part.kind](part)}</TooltipContent>
+            <TooltipContent>{hint(part)}</TooltipContent>
           </Tooltip>
         );
       })}

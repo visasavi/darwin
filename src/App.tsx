@@ -3,11 +3,14 @@ import { useEffect, useState } from "react";
 import { EmptyState } from "@/components/EmptyState";
 import { NotFound } from "@/components/NotFound";
 import { SearchBar } from "@/components/SearchBar";
+import { Sidebar } from "@/components/Sidebar";
 import { Skeleton } from "@/components/ui/skeleton";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { WordCard } from "@/components/WordCard";
 import { loadWords } from "@/lib/data";
+import { I18nProvider, useI18n } from "@/lib/i18n";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
+import { SettingsProvider } from "@/lib/settings";
 import type { WordEntry } from "@/types";
 
 type Status =
@@ -15,7 +18,8 @@ type Status =
   | { kind: "error"; message: string }
   | { kind: "ready"; index: SearchIndex };
 
-export default function App() {
+function AppContent() {
+  const { t } = useI18n();
   const [status, setStatus] = useState<Status>({ kind: "loading" });
   const [query, setQuery] = useState<string | undefined>(undefined);
   const [result, setResult] = useState<{ entries: WordEntry[]; suggestions: string[] } | undefined>(
@@ -35,38 +39,58 @@ export default function App() {
     }
   };
 
+  const hasResults = status.kind === "ready" && result && result.entries.length > 0;
+
   return (
-    <TooltipProvider delay={200}>
-      <div className="mx-auto max-w-2xl px-4 py-8">
-        <SearchBar key={query} onSearch={handleSearch} value={query} />
+    <div className="flex min-h-screen flex-col md:flex-row">
+      <Sidebar showToc={Boolean(hasResults)} />
 
-        <div className="mt-6">
-          {status.kind === "loading" && (
-            <div className="space-y-2">
-              <Skeleton className="h-6 w-40" />
-              <Skeleton className="h-24 w-full" />
-            </div>
-          )}
+      <main className="flex-1 px-4 py-8 md:px-8">
+        <div className="mx-auto max-w-5xl">
+          <SearchBar key={query} onSearch={handleSearch} value={query} />
 
-          {status.kind === "error" && (
-            <p className="text-sm text-destructive">Ошибка загрузки словаря: {status.message}</p>
-          )}
+          <div className="mt-6">
+            {status.kind === "loading" && (
+              <div className="space-y-2">
+                <Skeleton className="h-6 w-40" />
+                <Skeleton className="h-24 w-full" />
+              </div>
+            )}
 
-          {status.kind === "ready" && !query && <EmptyState />}
+            {status.kind === "error" && (
+              <p className="text-sm text-destructive">
+                {t("loadError")} {status.message}
+              </p>
+            )}
 
-          {status.kind === "ready" && query && result && result.entries.length === 0 && (
-            <NotFound query={query} suggestions={result.suggestions} onPick={handleSearch} />
-          )}
+            {status.kind === "ready" && !query && <EmptyState />}
 
-          {status.kind === "ready" && result && result.entries.length > 0 && (
-            <div className="space-y-4">
-              {result.entries.map((entry) => (
-                <WordCard key={entry.id} entry={entry} />
-              ))}
-            </div>
-          )}
+            {status.kind === "ready" && query && result && result.entries.length === 0 && (
+              <NotFound query={query} suggestions={result.suggestions} onPick={handleSearch} />
+            )}
+
+            {hasResults && result && (
+              <div className="space-y-4">
+                {result.entries.map((entry, i) => (
+                  <WordCard key={entry.id} entry={entry} anchors={i === 0} />
+                ))}
+              </div>
+            )}
+          </div>
         </div>
-      </div>
-    </TooltipProvider>
+      </main>
+    </div>
+  );
+}
+
+export default function App() {
+  return (
+    <I18nProvider>
+      <SettingsProvider>
+        <TooltipProvider delay={200}>
+          <AppContent />
+        </TooltipProvider>
+      </SettingsProvider>
+    </I18nProvider>
   );
 }
