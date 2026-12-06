@@ -4507,5 +4507,97 @@
   "DE04894": {
     "examplesDe": "Bonn trage Mitverantwortung für die Handlungen der Regierung, die sie zu lange gestützt habe.",
     "_reason": "Добавлен пример из DWDS для Mitverantwortung (значение 1)"
+  },
+  "DE04932": {
+    "examplesDe": "Das Auswechseln sei eine normale Modernisierungsmaßnahme, und die zahle nun einmal der Mieter.",
+    "_reason": "Добавлен пример из DWDS для Modernisierungsmaßnahme (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Modernisierungsmaßnahme"
+    }
+  },
+  "DE04957": {
+    "examplesDe": "Statt einer antiken Statue hat der Mann eine zwei Jahre alte Nachbildung erworben, zum stolzen Preis von 100.000 Euro.",
+    "_reason": "Добавлен пример из DWDS для Nachbildung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Nachbildung"
+    }
+  },
+  "DE04962": {
+    "examplesDe": "Der Volkswirt spricht von Außenhandelsdefiziten, von der Dollarabwertung und von horizontal verlaufenden Nachfragefunktionen.",
+    "_reason": "Добавлен пример из DWDS для Nachfragefunktion (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Nachfragefunktion"
+    }
+  },
+  "DE04973": {
+    "examplesDe": "Die neue Bundesregierung wird eine nationale Nachhaltigkeitsstrategie mit konkreten Zielen erarbeiten.",
+    "_reason": "Добавлен пример из DWDS для Nachhaltigkeitsstrategie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Nachhaltigkeitsstrategie"
+    }
+  },
+  "DE04986": {
+    "examplesDe": "So findet sich in seiner Agenda an hervorgehobener Stelle der Plan zum Ausbau des öffentlichen Nahverkehrs.",
+    "_reason": "Добавлен пример из DWDS для Nahverkehr (значение 1)"
+  },
+  "DE05011": {
+    "examplesDe": "Der Park liegt in einem stillen Tal, mitten in einem Naturschutzgebiet.",
+    "_reason": "Добавлен пример из DWDS для Naturschutzgebiet (значение 1)"
+  },
+  "DE05016": {
+    "examplesDe": "Wer von uns nicht Vermögen hat, ist gezwungen, eine Nebenbeschäftigung zu suchen.",
+    "_reason": "Добавлен пример из DWDS для Nebenbeschäftigung (значение 1)"
+  },
+  "DE05018": {
+    "examplesDe": "Insgesamt hat der Politiker für Nebentätigkeiten damit mehr als 85.000 Euro eingenommen.",
+    "_reason": "Добавлен пример из DWDS для Nebentätigkeit (значение 1)"
+  },
+  "DE04994": {
+    "examplesDe": "Mittlerweile ist sie die Nummer zwei im Tor der Nationalmannschaft.",
+    "_reason": "Добавлен пример из DWDS для Nationalmannschaft (значение 1)"
+  },
+  "DE05003": {
+    "examplesDe": "Rund drei Millionen Euro soll der 26 Jahre alte Nationalspieler pro Jahr verdient haben.",
+    "_reason": "Добавлен пример из DWDS для Nationalspieler (значение 1)"
+  },
+  "DE05004": {
+    "examplesDe": "Das höchste Organ, vor dem die Regierung ihre Arbeit verantwortet, ist die Nationalversammlung.",
+    "_reason": "Добавлен пример из DWDS для Nationalversammlung (значение 1)"
+  },
+  "DE05006": {
+    "examplesDe": "Die Nationalökonomie wurde von einer vor allem beschreibenden zu einer auch berechnenden Wissenschaft.",
+    "_reason": "Добавлен пример из DWDS для Nationalökonomie (значение 1)"
+  },
+  "DE05024": {
+    "examplesDe": "Zudem sollte die monatliche Rate nicht mehr als ein Sechstel des Nettogehalts ausmachen.",
+    "_reason": "Добавлен пример из DWDS для Nettogehalt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Nettogehalt"
+    }
+  },
+  "DE05025": {
+    "examplesDe": "Ein Nettolohn von höchstens 14 Mark pro Stunde sei nicht gerade attraktiv.",
+    "_reason": "Добавлен пример из DWDS для Nettolohn (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Nettolohn"
+    }
+  },
+  "DE05035": {
+    "examplesDe": "Immer höhere Anforderungen durch neue Arbeitsformen wie Telearbeit, virtuelle Teams und Netzwerkorganisationen machen es jedoch immer schwieriger, die Balance zwischen Berufs- und Privatleben zu erhalten.",
+    "_reason": "Добавлен пример из DWDS для Netzwerkorganisation (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Netzwerkorganisation"
+    }
+  },
+  "DE04993": {
+    "examplesDe": "Heute zählt die Legion nur noch 8500 Mann aus 107 Nationalitäten.",
+    "_reason": "Добавлен пример из DWDS для Nationalität (значение 2)"
   }
 }
