@@ -5055,5 +5055,53 @@
   "DE05952": {
     "examplesDe": "Dem Religionsunterricht geht es weit besser als den großen Kirchen.",
     "_reason": "Добавлен пример из DWDS для Religionsunterricht (значение 1)"
+  },
+  "DE05963": {
+    "examplesDe": "Allein bei der staatlichen Rentenanstalt tut sich dieses Jahr ein Loch von 48 Milliarden Mark auf.",
+    "_reason": "Добавлен пример из DWDS для Rentenanstalt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rentenanstalt"
+    }
+  },
+  "DE05965": {
+    "examplesDe": "Ab dem Jahr 2031 liegt der Renteneintritt dann bei vollen 67 Jahren.",
+    "_reason": "Добавлен пример из DWDS для Renteneintritt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Renteneintritt"
+    }
+  },
+  "DE05967": {
+    "examplesDe": "Langfristig müsse aber über eine neue Berechnung der Rentenhöhe nachgedacht werden.",
+    "_reason": "Добавлен пример из DWDS для Rentenhöhe (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Rentenhöhe"
+    }
+  },
+  "DE05971": {
+    "examplesDe": "Der Kern der Rentenreform ist der Aufbau einer kapitalgedeckten Altersvorsorge.",
+    "_reason": "Добавлен пример из DWDS для Rentenreform (значение 1)"
+  },
+  "DE05976": {
+    "examplesDe": "Denn auch mit deutschen Rentenwerten ließ sich in letzter Zeit gutes Geld verdienen.",
+    "_reason": "Добавлен пример из DWDS для Rentenwert (значение 1)"
+  },
+  "DE05986": {
+    "examplesDe": "So steht der Repräsentation des Volkes eine der deutschen Länder gegenüber.",
+    "_reason": "Добавлен пример из DWDS для Repräsentation (значение 11)"
+  },
+  "DE05988": {
+    "examplesDe": "Und dazu noch dient die Oper seit dem Barock, worin sie erst breit aufblühte, dem Fest, der Repräsentation, dem gehobenen Dasein.",
+    "_reason": "Добавлен пример из DWDS для Repräsentation (значение 13)"
+  },
+  "DE06006": {
+    "examplesDe": "Wer das Stichwort Ressourcenknappheit hört, denkt wohl zuerst an Öl und Gas.",
+    "_reason": "Добавлен пример из DWDS для Ressourcenknappheit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Ressourcenknappheit"
+    }
   }
 }
