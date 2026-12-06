@@ -1,6 +1,6 @@
 // Таблица (data-source/words.xlsx) → public/data/words.json.
-// Запуск: npm run build:data            — первые 100 строк (проверены вручную, итерация 2)
-//         npm run build:data -- --full  — весь словарь (8669+ строк)
+// Запуск: npm run build:data          — весь словарь (8669+ строк; с итерации 7 это режим по умолчанию)
+//         npm run build:data:sample   — только первые 100 строк (проверены вручную, итерации 1–6)
 //
 // Источник — лист "Wörterbuch" книги data-source/words.xlsx. Формат колонок
 // описан в легенде листа "Легенда" исходной книги и в ITERATIONS.md (раздел
@@ -336,7 +336,9 @@ function main() {
     count: entries.length,
     entries,
   };
-  fs.writeFileSync(OUTPUT_PATH, JSON.stringify(data, null, 2), "utf-8");
+  // Без отступов: на полном словаре (8669+ записей) форматированный JSON занимает
+  // на треть больше места без всякой пользы — его никто не читает глазами.
+  fs.writeFileSync(OUTPUT_PATH, JSON.stringify(data), "utf-8");
 
   console.log(`Режим: ${FULL ? "полный словарь" : "первые 100 строк таблицы (проверены вручную, см. ITERATIONS.md)"}`);
   console.log(`Строк в таблице: ${rows.length}, обработано: ${selected.length}, записей сохранено: ${entries.length}`);

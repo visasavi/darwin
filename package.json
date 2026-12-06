@@ -8,8 +8,8 @@
     "build": "tsc -b && vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "build:data": "tsx scripts/build-data.ts",
-    "build:data:full": "tsx scripts/build-data.ts --full",
+    "build:data": "tsx scripts/build-data.ts --full",
+    "build:data:sample": "tsx scripts/build-data.ts",
     "build:audio": "tsx scripts/build-audio.ts"
   },
   "dependencies": {
