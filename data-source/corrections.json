@@ -4599,5 +4599,89 @@
   "DE04993": {
     "examplesDe": "Heute zählt die Legion nur noch 8500 Mann aus 107 Nationalitäten.",
     "_reason": "Добавлен пример из DWDS для Nationalität (значение 2)"
+  },
+  "DE05038": {
+    "examplesDe": "Der Neumarkt ist leer, es fängt wieder an zu regnen.",
+    "_reason": "Добавлен пример из DWDS для Neumarkt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Neumarkt"
+    }
+  },
+  "DE05063": {
+    "examplesDe": "Es wird immer deutlicher, daß es künftig nicht mehr das Normalarbeitsverhältnis geben wird.",
+    "_reason": "Добавлен пример из DWDS для Normalarbeitsverhältnis (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Normalarbeitsverhältnis"
+    }
+  },
+  "DE05064": {
+    "examplesDe": "Entscheidend dabei ist, dass in drei Jahren die wöchentliche Normalarbeitszeit erreicht wird.",
+    "_reason": "Добавлен пример из DWDS для Normalarbeitszeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Normalarbeitszeit"
+    }
+  },
+  "DE05083": {
+    "examplesDe": "Keine andere deutsche Stadt dieser Größe hat einen parteilosen Oberbürgermeister.",
+    "_reason": "Добавлен пример из DWDS для Oberbürgermeister (значение 1)"
+  },
+  "DE05088": {
+    "examplesDe": "Der Zug riss trotz geringem Tempo beim Entgleisen die Oberleitung herunter.",
+    "_reason": "Добавлен пример из DWDS для Oberleitung (значение 2)"
+  },
+  "DE05114": {
+    "examplesDe": "Die Argumente der Opposition gegen eine Offenlegungspflicht sind aber bedenkenswert.",
+    "_reason": "Добавлен пример из DWDS для Offenlegungspflicht (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Offenlegungspflicht"
+    }
+  },
+  "DE05120": {
+    "examplesDe": "Vor dem eigentlichen Training absolvieren neue Mitglieder ein Onboarding mit Beweglichkeits- und Krafttest sowie einer Körperanalyse.",
+    "_reason": "Добавлен пример из DWDS для Onboarding (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Onboarding"
+    }
+  },
+  "DE05126": {
+    "examplesDe": "Aber als Führer der freien Welt muß ich mir alle Optionen offenlassen.",
+    "_reason": "Добавлен пример из DWDS для Option (значение 1)"
+  },
+  "DE05176": {
+    "examplesDe": "Aus der Wirtschaft hört man nicht zufällig den Ruf nach staatlicher Ordnungspolitik.",
+    "_reason": "Добавлен пример из DWDS для Ordnungspolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Ordnungspolitik"
+    }
+  },
+  "DE05178": {
+    "examplesDe": "Wer ein Organigramm für seine Arbeit braucht, ist bei uns fehl am Platz.",
+    "_reason": "Добавлен пример из DWDS для Organigramm (значение 1)"
+  },
+  "DE05215": {
+    "examplesDe": "Und dann ist ein Outplacement bestimmt nicht die schlechteste Lösung.",
+    "_reason": "Добавлен пример из DWDS для Outplacement (значение 1)"
+  },
+  "DE05239": {
+    "examplesDe": "Es geht um das neue Wahlrecht für die nächsten europäischen Parlamentswahlen.",
+    "_reason": "Добавлен пример из DWDS для Parlamentswahl (значение 1)"
+  },
+  "DE05282": {
+    "examplesDe": "Vor allem die Lehrer der ersten Generation nähern sich dem Pensionsalter.",
+    "_reason": "Добавлен пример из DWDS для Pensionsalter (значение 1)"
+  },
+  "DE05283": {
+    "examplesDe": "Jahrelang haben die Überschüsse der Pensionsfonds sogar zu den Gewinnen der Unternehmen beigetragen.",
+    "_reason": "Добавлен пример из DWDS для Pensionsfonds (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Pensionsfonds"
+    }
   }
 }
