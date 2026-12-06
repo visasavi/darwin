@@ -4063,5 +4063,177 @@
   "DE04181": {
     "examplesDe": "Die Kulturwissenschaften stehen auch im internationalen Vergleich bei der Förderung gut da.",
     "_reason": "Добавлен пример из DWDS для Kulturwissenschaft (значение 1)"
+  },
+  "DE04188": {
+    "examplesDe": "Noch immer ist der Kundenservice umständlich, dauern einfachste Aufträge viel zu lange.",
+    "_reason": "Добавлен пример из DWDS для Kundenservice (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kundenservice"
+    }
+  },
+  "DE04219": {
+    "examplesDe": "Schon heute liegen in Köln vorsorgliche Kündigungsschreiben zahlreicher Unternehmen vor.",
+    "_reason": "Добавлен пример из DWDS для Kündigungsschreiben (значение 1)"
+  },
+  "DE04223": {
+    "examplesDe": "Eine Kündigungswelle nach der anderen rollt durch die deutsche Wirtschaft, und die Gewinne steigen wieder.",
+    "_reason": "Добавлен пример из DWDS для Kündigungswelle (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Kündigungswelle"
+    }
+  },
+  "DE04254": {
+    "examplesDe": "Er habe seinen Job als Lagerarbeiter verloren und seine hohen Schulden nicht abbezahlen können.",
+    "_reason": "Добавлен пример из DWDS для Lagerarbeiter (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lagerarbeiter"
+    }
+  },
+  "DE04258": {
+    "examplesDe": "Aber das ändert nichts an meiner Freude an der Landarbeit.",
+    "_reason": "Добавлен пример из DWDS для Landarbeit (значение 1)"
+  },
+  "DE04266": {
+    "examplesDe": "Das Landgericht, das sich mit diesem Fall zu befassen hatte, bejahte diese Frage.",
+    "_reason": "Добавлен пример из DWDS для Landgericht (значение 1)"
+  },
+  "DE04327": {
+    "examplesDe": "Dies kann über verschiedene Wege erreicht werden, etwa durch die Einrichtung von Lebensarbeitszeitkonten.",
+    "_reason": "Добавлен пример из DWDS для Lebensarbeitszeitkonto (значение 1)"
+  },
+  "DE04341": {
+    "examplesDe": "Dank der hohen Lebensqualität sei es nicht so schwierig, von überall einflussreiche Partner anzulocken.",
+    "_reason": "Добавлен пример из DWDS для Lebensqualität (значение 1)"
+  },
+  "DE04355": {
+    "examplesDe": "Und da soll die Sicherung der Lebenswelt tatsächlich ein Ziel der neuen Regierung sein?",
+    "_reason": "Добавлен пример из DWDS для Lebenswelt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lebenswelt"
+    }
+  },
+  "DE04359": {
+    "examplesDe": "Die beiden Wissenschaftler sind in ihr Lehramt wieder eingesetzt worden.",
+    "_reason": "Добавлен пример из DWDS для Lehramt (значение 1)"
+  },
+  "DE04360": {
+    "examplesDe": "Vielmehr macht P. von seinem obersten Lehramt einen durchaus neuen Gebrauch.",
+    "_reason": "Добавлен пример из DWDS для Lehramt (значение 2)"
+  },
+  "DE04392": {
+    "examplesDe": "Den Lehrstellenmangel erklärte er mit der wirtschaftlich schwierigen Situation mittelständischer Betriebe.",
+    "_reason": "Добавлен пример из DWDS для Lehrstellenmangel (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lehrstellenmangel"
+    }
+  },
+  "DE04393": {
+    "examplesDe": "Die Lage auf dem Lehrstellenmarkt ist so unübersichtlich wie selten zuvor.",
+    "_reason": "Добавлен пример из DWDS для Lehrstellenmarkt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lehrstellenmarkt"
+    }
+  },
+  "DE04407": {
+    "examplesDe": "Die Leistungsanforderungen sind hoch, dafür gibt es jedoch eine individuelle Betreuung.",
+    "_reason": "Добавлен пример из DWDS для Leistungsanforderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Leistungsanforderung"
+    }
+  },
+  "DE04423": {
+    "examplesDe": "Wir beschweren uns über die gnadenlose Leistungsgesellschaft, in der wir unsere Kinder aufwachsen lassen.",
+    "_reason": "Добавлен пример из DWDS для Leistungsgesellschaft (значение 1)"
+  },
+  "DE04429": {
+    "examplesDe": "Wo Leistungslöhne angebracht sind, müssen sie den Schutz des Gesetzes genießen.",
+    "_reason": "Добавлен пример из DWDS для Leistungslohn (значение 1)"
+  },
+  "DE04432": {
+    "examplesDe": "Und das funktioniert nur über mehr Leistungsorientierung, nicht über weniger.",
+    "_reason": "Добавлен пример из DWDS для Leistungsorientierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Leistungsorientierung"
+    }
+  },
+  "DE04456": {
+    "examplesDe": "Schließlich sind Politiker wichtig, denn die Politik hat immer noch eine erhebliche Leitfunktion bei vielen Menschen.",
+    "_reason": "Добавлен пример из DWDS для Leitfunktion (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Leitfunktion"
+    }
+  },
+  "DE04457": {
+    "examplesDe": "Es gilt, die politischen Leitlinien der nächsten vier Jahre zu bestimmen.",
+    "_reason": "Добавлен пример из DWDS для Leitlinie (значение 1)"
+  },
+  "DE04469": {
+    "examplesDe": "Wir straffen sehr stark in der ersten Leitungsebene, wie schon erklärt.",
+    "_reason": "Добавлен пример из DWDS для Leitungsebene (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Leitungsebene"
+    }
+  },
+  "DE04490": {
+    "examplesDe": "Tatsächlich haben sich die wichtigsten Linksparteien des Landes auf ein gemeinsames Programm geeinigt.",
+    "_reason": "Добавлен пример из DWDS для Linkspartei (значение 1)"
+  },
+  "DE04495": {
+    "examplesDe": "Denn die Literaturwissenschaft begann als historische Disziplin, und auf diesem Gebiet war zunächst viel zu tun.",
+    "_reason": "Добавлен пример из DWDS для Literaturwissenschaft (значение 1)"
+  },
+  "DE04504": {
+    "examplesDe": "Das strenge deutsche Lizenzierungsverfahren schreitet bei zu starker Überschuldung ein.",
+    "_reason": "Добавлен пример из DWDS для Lizenzierungsverfahren (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lizenzierungsverfahren"
+    }
+  },
+  "DE04521": {
+    "examplesDe": "Je größer der Lohnanteil an der Leistung ist, um so höher wird die zusätzliche Belastung durch die Mehrwertsteuer.",
+    "_reason": "Добавлен пример из DWDS для Lohnanteil (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnanteil"
+    }
+  },
+  "DE04522": {
+    "examplesDe": "Außerdem stehen viele Unternehmen gut da und können Lohnaufschläge verkraften.",
+    "_reason": "Добавлен пример из DWDS для Lohnaufschlag (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnaufschlag"
+    }
+  },
+  "DE04525": {
+    "examplesDe": "Der Held der Geschichte arbeitet als Lohnbuchhalter, er genießt Vertrauen.",
+    "_reason": "Добавлен пример из DWDS для Lohnbuchhalter (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnbuchhalter"
+    }
+  },
+  "DE04527": {
+    "examplesDe": "Jeder Lohnempfänger kann sich aus seiner bisherigen wirtschaftlichen Abhängigkeit befreien, zunächst zwar nur Tausende, nach Jahr und Tag schließlich alle.",
+    "_reason": "Добавлен пример из DWDS для Lohnempfänger (значение 1)"
+  },
+  "DE04531": {
+    "examplesDe": "Die Politik allein trägt aber nicht die Verantwortung für die Lohnentwicklung.",
+    "_reason": "Добавлен пример из DWDS для Lohnentwicklung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnentwicklung"
+    }
   }
 }
