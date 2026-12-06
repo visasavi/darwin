@@ -110,6 +110,7 @@ export interface WordEntry {
   wordFormation?: string; // Wortbildung, напр. "ab + Berufung"
   tags?: string[];
   slug: string;
+  source?: string; // Quelle — откуда взят пример ("DWDS: dwds.de/wb/abbauen" или пояснение, что статьи нет)
 }
 
 export interface WordsData {

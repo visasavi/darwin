@@ -21,6 +21,31 @@ const POS_LABEL: Record<string, string> = {
   other: "",
 };
 
+// Откуда взят пример (раздел 5 ITERATIONS.md, пункт 5 запроса пользователя:
+// у примеров должна быть ссылка на источник). Колонка Quelle исходной таблицы —
+// либо "DWDS: dwds.de/wb/<slug>" (превращаем в ссылку), либо пояснение, что
+// статьи в DWDS нет (показываем как есть).
+function SourceNote({ source }: { source?: string }) {
+  if (!source) return null;
+  const match = source.match(/^DWDS:\s*(\S+)$/);
+  if (!match) {
+    return <p className="text-xs text-muted-foreground">Источник: {source}</p>;
+  }
+  return (
+    <p className="text-xs text-muted-foreground">
+      Источник:{" "}
+      <a
+        href={`https://${match[1]}`}
+        target="_blank"
+        rel="noreferrer"
+        className="underline hover:text-foreground"
+      >
+        {source}
+      </a>
+    </p>
+  );
+}
+
 function GrammarLine({ entry }: { entry: WordEntry }) {
   const bits: string[] = [];
   if (entry.de.genitive) bits.push(`род. п.: ${entry.de.genitive}`);
@@ -123,6 +148,7 @@ export function WordCard({ entry }: { entry: WordEntry }) {
             <div className="space-y-1">
               <div className="text-xs font-medium tracking-wide text-muted-foreground">ПРИМЕРЫ</div>
               <ExampleList examples={entry.examplesDe} />
+              <SourceNote source={entry.source} />
             </div>
           </>
         )}
