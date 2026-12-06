@@ -5479,5 +5479,21 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Strategieentwicklung"
     }
+  },
+  "DE06750": {
+    "examplesDe": "Angesichts gefüllter Streikkassen der Gewerkschaften seien die Unternehmen erpressbar geworden.",
+    "_reason": "Добавлен пример из DWDS для Streikkasse (значение 1)"
+  },
+  "DE06763": {
+    "examplesDe": "Es geht dabei nur vordergründig um die Strukturkrise in der Industrie.",
+    "_reason": "Добавлен пример из DWDS для Strukturkrise (значение 1)"
+  },
+  "DE06764": {
+    "examplesDe": "Der Strukturwandel, zu dem die Wirtschaft seit Beginn der neunziger Jahre gezwungen ist, traf sie unvorbereitet.",
+    "_reason": "Добавлен пример из DWDS для Strukturwandel (значение 1)"
+  },
+  "DE06788": {
+    "examplesDe": "Es war eine der Lieblingsbeschäftigungen des Vaters, der nie rechnete, den Stundenlohn eines Übersetzers vorzurechnen.",
+    "_reason": "Добавлен пример из DWDS для Stundenlohn (значение 1)"
   }
 }
