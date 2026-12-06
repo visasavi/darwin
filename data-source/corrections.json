@@ -5907,5 +5907,137 @@
   "DE07804": {
     "examplesDe": "Demnach stellt die ÖVP den Kanzler, die FPÖ den Vizekanzler.",
     "_reason": "Добавлен пример из DWDS для Vizekanzler (значение 1)"
+  },
+  "DE07811": {
+    "examplesDe": "Sie finden in den ebenfalls genossenschaftlich organisierten Volksbanken die geeigneten Partner.",
+    "_reason": "Добавлен пример из DWDS для Volksbank (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Volksbank"
+    }
+  },
+  "DE07812": {
+    "examplesDe": "Grundsätzlich kann eine ausreichend große Gruppe von Bürgern ein Volksbegehren initiieren.",
+    "_reason": "Добавлен пример из DWDS для Volksbegehren (значение 1)"
+  },
+  "DE07816": {
+    "examplesDe": "Die soziologische Strömung sei in der Volkskunde derzeit viel zu dominant, sagt sie.",
+    "_reason": "Добавлен пример из DWDS для Volkskunde (значение 1)"
+  },
+  "DE07818": {
+    "examplesDe": "Gehört nun die gute alte Volksmusik endgültig zum alten Eisen?",
+    "_reason": "Добавлен пример из DWDS для Volksmusik (значение 1)"
+  },
+  "DE07831": {
+    "examplesDe": "Von Vollbeschäftigung ist schon seit zwanzig Jahren nicht mehr die Rede.",
+    "_reason": "Добавлен пример из DWDS для Vollbeschäftigung (значение 1)"
+  },
+  "DE07839": {
+    "examplesDe": "Der brächte mir 1317 Euro netto im Monat, für eine Vollzeitstelle.",
+    "_reason": "Добавлен пример из DWDS для Vollzeitstelle (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Vollzeitstelle"
+    }
+  },
+  "DE07845": {
+    "examplesDe": "Als »Volontär« muß er sich verpflichten, eine gewisse Zeit unentgeltlich zu arbeiten.",
+    "_reason": "Добавлен пример из DWDS для Volontär (значение 2)"
+  },
+  "DE07858": {
+    "examplesDe": "Es war die erste öffentliche Vorführung dieser Art auf der Welt.",
+    "_reason": "Добавлен пример из DWDS для Vorführung (значение 1)"
+  },
+  "DE08002": {
+    "examplesDe": "Solche Pläne würden die Wanderungsbewegungen von Ost nach West verstärken.",
+    "_reason": "Добавлен пример из DWDS для Wanderungsbewegung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wanderungsbewegung"
+    }
+  },
+  "DE08027": {
+    "examplesDe": "Laut der Studie sind 42 Prozent der Reparaturen von Smartphones und 27 Prozent der Reparaturen von Laptops auf den Wechsel der Batterien zurückzuführen.",
+    "_reason": "Добавлен пример из DWDS для Wechsel (значение 1)"
+  },
+  "DE08124": {
+    "examplesDe": "Die Lage der Weltwirtschaft ist während der vergangenen Monate prekär geworden.",
+    "_reason": "Добавлен пример из DWDS для Weltwirtschaft (значение 1)"
+  },
+  "DE08129": {
+    "examplesDe": "Ich sage immer, das ist genau wie beim Werben um eine Frau.",
+    "_reason": "Добавлен пример из DWDS для Werben (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Werben"
+    }
+  },
+  "DE08132": {
+    "examplesDe": "Auch in der Industrie schließen Unternehmen in großem Umfang Werkverträge.",
+    "_reason": "Добавлен пример из DWDS для Werkvertrag (значение 1)"
+  },
+  "DE08164": {
+    "examplesDe": "Michael E. Porter gilt als weltweit führende Autorität für Wettbewerbsstrategien.",
+    "_reason": "Добавлен пример из DWDS для Wettbewerbsstrategie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wettbewerbsstrategie"
+    }
+  },
+  "DE08185": {
+    "examplesDe": "Im Jahr 2009 war mehr als jedes dritte Widerspruchsverfahren gegen einen Hartz-IV-Bescheid erfolgreich.",
+    "_reason": "Добавлен пример из DWDS для Widerspruchsverfahren (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Widerspruchsverfahren"
+    }
+  },
+  "DE08198": {
+    "examplesDe": "Das Wiederaufleben des Interesses an der Geschichte hat mehrere Ursachen.",
+    "_reason": "Добавлен пример из DWDS для Wiederaufleben (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wiederaufleben"
+    }
+  },
+  "DE08232": {
+    "examplesDe": "Klickzahlen geben Hinweise auf die Reichweite, aber Wirkungsanalysen sind das nicht.",
+    "_reason": "Добавлен пример из DWDS для Wirkungsanalyse (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wirkungsanalyse"
+    }
+  },
+  "DE08246": {
+    "examplesDe": "Selbstverständlich muss sie wie alle anderen Technologien auch ihre Wirtschaftlichkeit nachweisen.",
+    "_reason": "Добавлен пример из DWDS для Wirtschaftlichkeit (значение 1)"
+  },
+  "DE08249": {
+    "examplesDe": "Der Wirtschaftsminister ließ bereits ausrichten, dass man sich um andere Lösungen bemühen müsse.",
+    "_reason": "Добавлен пример из DWDS для Wirtschaftsminister (значение 1)"
+  },
+  "DE08253": {
+    "examplesDe": "Nicht wenige Wirtschaftsprüfer bleiben tatsächlich nur ein paar Jahre im Job.",
+    "_reason": "Добавлен пример из DWDS для Wirtschaftsprüfer (значение 1)"
+  },
+  "DE08254": {
+    "examplesDe": "Notwendig sei ein Wirtschaftswachstum aus eigener Kraft, ohne Hilfe von außen.",
+    "_reason": "Добавлен пример из DWDS для Wirtschaftswachstum (значение 1)"
+  },
+  "DE08261": {
+    "examplesDe": "Und der Weg in die Wissensgesellschaft verliert sich im Nebel der Begriffe.",
+    "_reason": "Добавлен пример из DWDS для Wissensgesellschaft (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wissensgesellschaft"
+    }
+  },
+  "DE08262": {
+    "examplesDe": "Was man mit Wissensmanagement bisher aber meint, ist wenig überzeugend.",
+    "_reason": "Добавлен пример из DWDS для Wissensmanagement (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Wissensmanagement"
+    }
   }
 }
