@@ -4235,5 +4235,165 @@
       "label": "DWDS",
       "url": "https://www.dwds.de/wb/Lohnentwicklung"
     }
+  },
+  "DE04440": {
+    "examplesDe": "Die Länder wollen klar stellen, dass nicht jeder Professor mit Leistungszulagen rechnen kann.",
+    "_reason": "Добавлен пример из DWDS для Leistungszulage (значение 1)"
+  },
+  "DE04535": {
+    "examplesDe": "Außerdem sagte Volkswagen für jeden versetzten Arbeiter eine fünfjährige Lohngarantie zu.",
+    "_reason": "Добавлен пример из DWDS для Lohngarantie (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohngarantie"
+    }
+  },
+  "DE04537": {
+    "examplesDe": "Der Koordinator der 1:12-Initiative, der sozialdemokratische Abgeordnete Cédric Wermuth, erklärte, trotz der Niederlage gehe der Kampf für Lohngerechtigkeit weiter.",
+    "_reason": "Добавлен пример из DWDS для Lohngerechtigkeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohngerechtigkeit"
+    }
+  },
+  "DE04541": {
+    "examplesDe": "Die Gewerkschaften wehren sich vehement gegen jede Form von Lohnleitlinien.",
+    "_reason": "Добавлен пример из DWDS для Lohnleitlinie (значение 1)"
+  },
+  "DE04542": {
+    "examplesDe": "Zudem solle die »Lohnlücke zwischen Frauen und Männern« geschlossen werden.",
+    "_reason": "Добавлен пример из DWDS для Lohnlücke (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnlücke"
+    }
+  },
+  "DE04543": {
+    "examplesDe": "Der Kongreß sprach sich für die sofortige und allgemeine Einführung der 40-Stundenwoche ohne Lohnminderung aus.",
+    "_reason": "Добавлен пример из DWDS для Lohnminderung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnminderung"
+    }
+  },
+  "DE04547": {
+    "examplesDe": "Ein stabileres Wachstum erfordert aber auch ein Umdenken in der Lohnpolitik.",
+    "_reason": "Добавлен пример из DWDS для Lohnpolitik (значение 1)"
+  },
+  "DE04551": {
+    "examplesDe": "Er startete im vergangenen Jahr die Lohnrunde mit ungewohnter Schärfe.",
+    "_reason": "Добавлен пример из DWDS для Lohnrunde (значение 1)"
+  },
+  "DE04553": {
+    "examplesDe": "Wer Monat für Monat Einkommen aus seiner Arbeit bezieht, muss Lohnsteuer bezahlen.",
+    "_reason": "Добавлен пример из DWDS для Lohnsteuer (значение 1)"
+  },
+  "DE04555": {
+    "examplesDe": "Aber im nächsten Jahr muss er in eine andere Lohnsteuerklasse wechseln.",
+    "_reason": "Добавлен пример из DWDS для Lohnsteuerklasse (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnsteuerklasse"
+    }
+  },
+  "DE04556": {
+    "examplesDe": "Das setzt vor allem eine Öffnung der Lohnstruktur nach unten voraus, um produktivitätsorientierte Löhne zahlen zu können.",
+    "_reason": "Добавлен пример из DWDS для Lohnstruktur (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnstruktur"
+    }
+  },
+  "DE04560": {
+    "examplesDe": "Um die gehe es in den Lohntarifverhandlungen, die Ende Februar aufgenommen werden sollen.",
+    "_reason": "Добавлен пример из DWDS для Lohntarifverhandlung (значение 1)"
+  },
+  "DE04561": {
+    "examplesDe": "Doch nicht nur die Wirtschaft wehrt sich gegen die Pläne für eine flächendeckende Lohnuntergrenze.",
+    "_reason": "Добавлен пример из DWDS для Lohnuntergrenze (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnuntergrenze"
+    }
+  },
+  "DE04562": {
+    "examplesDe": "Die Lohnvereinbarung ist ein erster, wenn auch wichtiger Schritt in die richtige Richtung.",
+    "_reason": "Добавлен пример из DWDS для Lohnvereinbarung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnvereinbarung"
+    }
+  },
+  "DE04565": {
+    "examplesDe": "Doch Lohnzurückhaltung allein kann auf absehbare Zeit nur einige hunderttausend neue Jobs schaffen.",
+    "_reason": "Добавлен пример из DWDS для Lohnzurückhaltung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnzurückhaltung"
+    }
+  },
+  "DE04566": {
+    "examplesDe": "Wer das Wachstum legaler Arbeit befördern will, müsse die Lohnzusatzkosten senken.",
+    "_reason": "Добавлен пример из DWDS для Lohnzusatzkosten (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Lohnzusatzkosten"
+    }
+  },
+  "DE04577": {
+    "examplesDe": "Aber grundsätzlich sind wir mit der Einführung einer Luxussteuer einverstanden.",
+    "_reason": "Добавлен пример из DWDS для Luxussteuer (значение 1)"
+  },
+  "DE04613": {
+    "examplesDe": "Jetzt ist es an ihm, das Machtgefüge in der Balance zu halten.",
+    "_reason": "Добавлен пример из DWDS для Machtgefüge (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Machtgefüge"
+    }
+  },
+  "DE04628": {
+    "examplesDe": "Es ist richtig und wichtig, in diesen Zeiten über Managergehälter zu diskutieren.",
+    "_reason": "Добавлен пример из DWDS для Managergehalt (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Managergehalt"
+    }
+  },
+  "DE04651": {
+    "examplesDe": "Insbesondere General Motors hat sich zum Ziel gesetzt, seinen Marktanteil in dieser Region massiv auszubauen.",
+    "_reason": "Добавлен пример из DWDS для Marktanteil (значение 1)"
+  },
+  "DE04653": {
+    "examplesDe": "Die Markteintrittsbarrieren für neue Unternehmen seien nach wie vor hoch, heißt es in einem Gutachten.",
+    "_reason": "Добавлен пример из DWDS для Markteintrittsbarriere (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Markteintrittsbarriere"
+    }
+  },
+  "DE04655": {
+    "examplesDe": "Die kleine Marktgemeinde ist von Bergen umgeben, beschaulich drängt sich Mittenwald in ein enges Tal.",
+    "_reason": "Добавлен пример из DWDS для Marktgemeinde (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Marktgemeinde"
+    }
+  },
+  "DE04656": {
+    "examplesDe": "Wir gehen aber dennoch von einem weiterhin defensiven Marktgeschehen aus.",
+    "_reason": "Добавлен пример из DWDS для Marktgeschehen (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Marktgeschehen"
+    }
+  },
+  "DE04664": {
+    "examplesDe": "Es gibt ein Spannungsfeld zwischen dem finanziellen Interesse des Bundes und der Marktregulierung.",
+    "_reason": "Добавлен пример из DWDS для Marktregulierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Marktregulierung"
+    }
   }
 }
