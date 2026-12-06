@@ -5391,5 +5391,93 @@
   "DE06619": {
     "examplesDe": "Dies sei insbesondere auch für die Wirtschaft ein ganz entscheidender Standortvorteil.",
     "_reason": "Добавлен пример из DWDS для Standortvorteil (значение 1)"
+  },
+  "DE06626": {
+    "examplesDe": "Besonders die Angst vor dem Statusverlust sei bei vielen groß.",
+    "_reason": "Добавлен пример из DWDS для Statusverlust (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Statusverlust"
+    }
+  },
+  "DE06667": {
+    "examplesDe": "Auch das Stellenangebot entwickelte sich weiter günstig.",
+    "_reason": "Добавлен пример из DWDS для Stellenangebot (значение 1)"
+  },
+  "DE06668": {
+    "examplesDe": "Vielleicht ist der Job nicht so schillernd wie in der Stellenanzeige versprochen.",
+    "_reason": "Добавлен пример из DWDS для Stellenanzeige (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Stellenanzeige"
+    }
+  },
+  "DE06670": {
+    "examplesDe": "Daran orientiert sich auch die aktuelle Stellenbesetzung an der Hochschule.",
+    "_reason": "Добавлен пример из DWDS для Stellenbesetzung (значение 1)"
+  },
+  "DE06671": {
+    "examplesDe": "Die studentische Stellenbörse ist insolvent und muss ihren Betrieb zum Ende des Monats einstellen.",
+    "_reason": "Добавлен пример из DWDS для Stellenbörse (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Stellenbörse"
+    }
+  },
+  "DE06672": {
+    "examplesDe": "Hier wird Arbeit angeboten, und es können Stellengesuche kostenlos veröffentlicht werden.",
+    "_reason": "Добавлен пример из DWDS для Stellengesuch (значение 1)"
+  },
+  "DE06673": {
+    "examplesDe": "Die Verlagerung von Stellen bedeutet jedoch bei weitem nicht in allen Fällen, daß der Stelleninhaber umziehen muß.",
+    "_reason": "Добавлен пример из DWDS для Stelleninhaber (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Stelleninhaber"
+    }
+  },
+  "DE06674": {
+    "examplesDe": "Aufs ganze Jahr gesehen rechnet Schneider aber mit einer weiteren Entspannung auf dem Stellenmarkt.",
+    "_reason": "Добавлен пример из DWDS для Stellenmarkt (значение 1)"
+  },
+  "DE06675": {
+    "examplesDe": "Neben der reinen Stellenvermittlung bieten viele der Jobbörsen verstärkt zusätzlichen Service an.",
+    "_reason": "Добавлен пример из DWDS для Stellenvermittlung (значение 1)"
+  },
+  "DE06676": {
+    "examplesDe": "Wie bisher ist ein Stellenwechsel in der Regel erst nach einem Jahr zulässig.",
+    "_reason": "Добавлен пример из DWDS для Stellenwechsel (значение 1)"
+  },
+  "DE06681": {
+    "examplesDe": "Wenn es die Pflicht gibt, Leben zu erhalten, müsste es nicht auch ein Recht auf Sterben geben?",
+    "_reason": "Добавлен пример из DWDS для Sterben (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Sterben"
+    }
+  },
+  "DE06708": {
+    "examplesDe": "Singapur selbst gibt sich gewillt, seinen Ruf als Steueroase abzuschütteln.",
+    "_reason": "Добавлен пример из DWDS для Steueroase (значение 1)"
+  },
+  "DE06710": {
+    "examplesDe": "In der Steuerpolitik trete die Koalition aber auf der Stelle.",
+    "_reason": "Добавлен пример из DWDS для Steuerpolitik (значение 1)"
+  },
+  "DE06715": {
+    "examplesDe": "Der Steuersatz könnte theoretisch sogar noch etwas weiter angehoben werden, schreiben sie.",
+    "_reason": "Добавлен пример из DWDS для Steuersatz (значение 1)"
+  },
+  "DE06731": {
+    "examplesDe": "Die eigentliche theologische Ausbildung erhielten die Stipendiaten an der Universität.",
+    "_reason": "Добавлен пример из DWDS для Stipendiat (значение 1)"
+  },
+  "DE06740": {
+    "examplesDe": "Erst die Neudefinition von Begriffen ermöglicht eine solide Strategieentwicklung und klare Zielformulierung.",
+    "_reason": "Добавлен пример из DWDS для Strategieentwicklung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Strategieentwicklung"
+    }
   }
 }
