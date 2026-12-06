@@ -4791,5 +4791,93 @@
   "DE05407": {
     "examplesDe": "Die Politikwissenschaft hat sich in den vergangenen Jahren so stark internationalisiert wie wenige andere Fächer.",
     "_reason": "Добавлен пример из DWDS для Politikwissenschaft (значение 1)"
+  },
+  "DE05437": {
+    "examplesDe": "Die Verwirklichung der Menschenrechte gehört zu den großen Postulaten unserer Verfassung.",
+    "_reason": "Добавлен пример из DWDS для Postulat (значение 1)"
+  },
+  "DE05452": {
+    "examplesDe": "Das Praktikumszeugnis muss außerdem Angaben darüber enthalten, wie der Student mit der Arbeit, mit anderen Mitarbeitern oder Kunden zurechtgekommen ist.",
+    "_reason": "Добавлен пример из DWDS для Praktikumszeugnis (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Praktikumszeugnis"
+    }
+  },
+  "DE05476": {
+    "examplesDe": "Dabei war der Preisvergleich noch nie so einfach wie heute.",
+    "_reason": "Добавлен пример из DWDS для Preisvergleich (значение 1)"
+  },
+  "DE05495": {
+    "examplesDe": "Doch eine Problemlösung, die einvernehmlich sein könnte, lässt sich sehr wohl andeuten.",
+    "_reason": "Добавлен пример из DWDS для Problemlösung (значение 1)"
+  },
+  "DE05509": {
+    "examplesDe": "Die stetige Produktivitätssteigerung ist ein Hauptziel der industriellen Arbeit, das auch in der Arbeitsgesinnung verankert werden soll.",
+    "_reason": "Добавлен пример из DWDS для Produktivitätssteigerung (значение 1)"
+  },
+  "DE05510": {
+    "examplesDe": "So seien die Abschlüsse in den neunziger Jahren fast immer unter dem Produktivitätszuwachs geblieben.",
+    "_reason": "Добавлен пример из DWDS для Produktivitätszuwachs (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Produktivitätszuwachs"
+    }
+  },
+  "DE05512": {
+    "examplesDe": "Das Verhältnis von Produktivkraftentwicklung und gesellschaftlichem Fortschritt muß neu überdacht werden; andere sind da weit voraus.",
+    "_reason": "Добавлен пример из DWDS для Produktivkraftentwicklung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Produktivkraftentwicklung"
+    }
+  },
+  "DE05541": {
+    "examplesDe": "Sinkende Profitraten wiederum lassen nur solche Betriebe überleben, die in Massen produzieren können.",
+    "_reason": "Добавлен пример из DWDS для Profitrate (значение 1)"
+  },
+  "DE05572": {
+    "examplesDe": "Seit beinahe dreißig Jahren steckt er seine Energie in Projektarbeit.",
+    "_reason": "Добавлен пример из DWDS для Projektarbeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Projektarbeit"
+    }
+  },
+  "DE05579": {
+    "examplesDe": "Denn der Druck auf das deutsche Projektmanagement nimmt ständig zu.",
+    "_reason": "Добавлен пример из DWDS для Projektmanagement (значение 1)"
+  },
+  "DE05580": {
+    "examplesDe": "Denn wenn ein Unternehmen Verantwortung auf seine Projektmanager überträgt, lagert es auch die Risiken aus.",
+    "_reason": "Добавлен пример из DWDS для Projektmanager (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Projektmanager"
+    }
+  },
+  "DE05583": {
+    "examplesDe": "Niemals freilich hat die bürgerliche Gesellschaft einen Prozeß der Proletarisierung absichtsvoll eingeleitet.",
+    "_reason": "Добавлен пример из DWDS для Proletarisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Proletarisierung"
+    }
+  },
+  "DE05610": {
+    "examplesDe": "So ist es SAP gelungen, durch Prozessoptimierung dauerhaft Kosten zu sparen.",
+    "_reason": "Добавлен пример из DWDS для Prozessoptimierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Prozessoptimierung"
+    }
+  },
+  "DE05623": {
+    "examplesDe": "Die gesamte politische Klasse sei durch die Vorbereitung der Präsidentschaftswahl wie gelähmt gewesen.",
+    "_reason": "Добавлен пример из DWDS для Präsidentschaftswahl (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Präsidentschaftswahl"
+    }
   }
 }
