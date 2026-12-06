@@ -5495,5 +5495,97 @@
   "DE06788": {
     "examplesDe": "Es war eine der Lieblingsbeschäftigungen des Vaters, der nie rechnete, den Stundenlohn eines Übersetzers vorzurechnen.",
     "_reason": "Добавлен пример из DWDS для Stundenlohn (значение 1)"
+  },
+  "DE06806": {
+    "examplesDe": "Auch in der modernen Tragödie kann und darf es keine volle Subjektivierung der Schuld und des Schicksals geben.",
+    "_reason": "Добавлен пример из DWDS для Subjektivierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Subjektivierung"
+    }
+  },
+  "DE06807": {
+    "examplesDe": "Stabile politische Strukturen sind Vorbedingung stabiler, über die bloße Subsistenz hinausgehender Wirtschaft.",
+    "_reason": "Добавлен пример из DWDS для Subsistenz (значение 1)"
+  },
+  "DE06810": {
+    "examplesDe": "Um dennoch die Abhängigkeit von außen zu mindern, setzt Havanna vollständig auf Subsistenzwirtschaft.",
+    "_reason": "Добавлен пример из DWDS для Subsistenzwirtschaft (значение 1)"
+  },
+  "DE06813": {
+    "examplesDe": "Wir haben uns nämlich dazu bekannt, innerhalb der nächsten zehn Jahre die Subventionierung vollständig abzubauen.",
+    "_reason": "Добавлен пример из DWDS для Subventionierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Subventionierung"
+    }
+  },
+  "DE06814": {
+    "examplesDe": "Diese Strukturen dürften nicht durch Änderungen in der Subventionspolitik gefährdet werden.",
+    "_reason": "Добавлен пример из DWDS для Subventionspolitik (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Subventionspolitik"
+    }
+  },
+  "DE06870": {
+    "examplesDe": "Aber für die Bewerber geht es vor allem darum, Teamfähigkeit zu beweisen.",
+    "_reason": "Добавлен пример из DWDS для Teamfähigkeit (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Teamfähigkeit"
+    }
+  },
+  "DE06889": {
+    "examplesDe": "Dafür hat es sich durch seine immense Technisierung verletzlich gemacht.",
+    "_reason": "Добавлен пример из DWDS для Technisierung (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Technisierung"
+    }
+  },
+  "DE06892": {
+    "examplesDe": "Der erhoffte Technologietransfer, ohnehin wohl eine Illusion, wiege diesen Schaden nicht auf.",
+    "_reason": "Добавлен пример из DWDS для Technologietransfer (значение 1)"
+  },
+  "DE06893": {
+    "examplesDe": "Wir erleben einen grundlegenden Technologiewandel, und er beschleunigt sich noch.",
+    "_reason": "Добавлен пример из DWDS для Technologiewandel (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Technologiewandel"
+    }
+  },
+  "DE06904": {
+    "examplesDe": "Telearbeiter sind teils zu Hause und teils im Betrieb tätig.",
+    "_reason": "Добавлен пример из DWDS для Telearbeiter (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Telearbeiter"
+    }
+  },
+  "DE06905": {
+    "examplesDe": "Die Telekommunikation gehört zu den stark globalisierten Feldern der Technik.",
+    "_reason": "Добавлен пример из DWDS для Telekommunikation (значение 1)"
+  },
+  "DE06906": {
+    "examplesDe": "Trotzdem sehe ich hier noch keine schnelle Änderung des Telekommunikationsgesetzes.",
+    "_reason": "Добавлен пример из DWDS для Telekommunikationsgesetz (значение 1)",
+    "source": {
+      "label": "DWDS",
+      "url": "https://www.dwds.de/wb/Telekommunikationsgesetz"
+    }
+  },
+  "DE06923": {
+    "examplesDe": "Der kurdische Terrorismus ist ein Problem, aber er ist nicht das ganze Problem.",
+    "_reason": "Добавлен пример из DWDS для Terrorismus (значение 1)"
+  },
+  "DE06924": {
+    "examplesDe": "Die radikale Terrororganisation fand im eigenen Volk keine Unterstützung mehr.",
+    "_reason": "Добавлен пример из DWDS для Terrororganisation (значение 1)"
+  },
+  "DE06925": {
+    "examplesDe": "Für 2000 liege das Testat vor, für 2001 noch nicht.",
+    "_reason": "Добавлен пример из DWDS для Testat (значение 1)"
   }
 }
