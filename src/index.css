@@ -189,7 +189,17 @@ html {
     @apply border-border outline-ring/50;
     }
   body {
-    @apply bg-background text-foreground;
+    @apply text-foreground;
+    /* Тёплое градиентное сияние по углам (пользователь показал пример с
+       тёмным виньетированным градиентом из Instagram-историй и попросил
+       «наоборот» — тот же приём, но светлый и мягкий, чтобы не уставали
+       глаза): янтарный отблеск сверху-справа, малиновый — снизу-слева,
+       поверх светлого кремового фона, а не вместо него. */
+    background:
+      radial-gradient(1100px circle at 88% -8%, color-mix(in oklch, var(--accent), transparent 55%) 0%, transparent 60%),
+      radial-gradient(1000px circle at 6% 108%, color-mix(in oklch, var(--primary), transparent 86%) 0%, transparent 62%),
+      var(--background);
+    background-attachment: fixed;
     }
   html {
     @apply font-sans;
