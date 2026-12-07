@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useState } from "react";
 
 import { CategoryList } from "@/components/CategoryList";
-import { EmptyState } from "@/components/EmptyState";
+import { Hero } from "@/components/Hero";
+import { MethodsPage } from "@/components/MethodsPage";
 import { NotFound } from "@/components/NotFound";
 import { SearchBar } from "@/components/SearchBar";
 import { Sidebar } from "@/components/Sidebar";
@@ -22,6 +23,12 @@ type Status =
   | { kind: "error"; message: string }
   | { kind: "ready"; index: SearchIndex; entries: WordEntry[] };
 
+type Page = "dictionary" | "methods";
+
+function readPageFromHash(): Page {
+  return window.location.hash === "#methods" ? "methods" : "dictionary";
+}
+
 function AppContent() {
   const { t } = useI18n();
   const [status, setStatus] = useState<Status>({ kind: "loading" });
@@ -30,6 +37,22 @@ function AppContent() {
     undefined,
   );
   const [categoryFilter, setCategoryFilter] = useState<string | null>(null);
+  const [page, setPage] = useState<Page>(readPageFromHash);
+
+  useEffect(() => {
+    const onHashChange = () => setPage(readPageFromHash());
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  const openMethods = () => {
+    window.location.hash = "methods";
+    setPage("methods");
+  };
+  const closeMethods = () => {
+    window.location.hash = "";
+    setPage("dictionary");
+  };
 
   useEffect(() => {
     loadWords()
@@ -74,7 +97,12 @@ function AppContent() {
     setQuery("");
     setResult(undefined);
     setCategoryFilter(null);
+    closeMethods();
   };
+
+  if (page === "methods") {
+    return <MethodsPage onBack={closeMethods} />;
+  }
 
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
@@ -85,6 +113,7 @@ function AppContent() {
         activeCategory={categoryFilter}
         onSelectCategory={(tag) => setCategoryFilter((prev) => (prev === tag ? null : tag))}
         onHome={goHome}
+        onOpenMethods={openMethods}
       />
 
       <main className="flex-1 px-4 py-8 md:px-8">
@@ -115,7 +144,13 @@ function AppContent() {
               </p>
             )}
 
-            {status.kind === "ready" && !query && !categoryFilter && <EmptyState />}
+            {status.kind === "ready" && !query && !categoryFilter && (
+              <Hero
+                wordCount={allGroups.length}
+                meaningCount={status.entries.length}
+                onOpenMethods={openMethods}
+              />
+            )}
 
             {status.kind === "ready" && query && result && result.entries.length === 0 && (
               <NotFound

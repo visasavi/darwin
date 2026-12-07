@@ -18,7 +18,6 @@ type StringKey =
   | "searchPlaceholder"
   | "searchAriaLabel"
   | "searchButton"
-  | "emptyState"
   | "notFoundTitle"
   | "notFoundSuggestions"
   | "sectionTranslations"
@@ -68,14 +67,23 @@ type StringKey =
   | "brandSubtitle"
   | "statsLine"
   | "previewExpand"
-  | "previewClose";
+  | "previewClose"
+  | "methodsNavLabel"
+  | "backToDictionary"
+  | "heroEyebrow"
+  | "heroHeadlineBold"
+  | "heroHeadlineLight"
+  | "heroSubtitle"
+  | "heroStatWordsLabel"
+  | "heroStatMeaningsLabel"
+  | "heroCtaMethods"
+  | "heroCtaBrowse";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
     searchPlaceholder: "Введите слово…",
     searchAriaLabel: "Поиск слова",
     searchButton: "ОК",
-    emptyState: "Введите слово на немецком, русском или армянском",
     notFoundTitle: "Слово «{query}» не найдено",
     notFoundSuggestions: "Возможно, вы искали:",
     sectionTranslations: "ПЕРЕВОДЫ",
@@ -126,12 +134,22 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     statsLine: "{words} слов · {meanings} значений",
     previewExpand: "Развернуть на весь экран",
     previewClose: "Закрыть предпросмотр",
+    methodsNavLabel: "Методы и источники",
+    backToDictionary: "← Назад к словарю",
+    heroEyebrow: "СЛОВАРЬ",
+    heroHeadlineBold: "Немецко-армянский",
+    heroHeadlineLight: "словарь труда и общества",
+    heroSubtitle:
+      "Делаю словарь на основе своей магистерской диссертации: сравниваю, как лексику темы «Труд и общество» подают DWDS, PONS и армянские словари, и достраиваю то, чего там не хватает — с примерами, коллокациями и уровнем по Goethe-Zertifikat.",
+    heroStatWordsLabel: "слов в словаре",
+    heroStatMeaningsLabel: "отдельных значений",
+    heroCtaMethods: "Методы и источники",
+    heroCtaBrowse: "Листайте категории слева →",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
     searchAriaLabel: "Wortsuche",
     searchButton: "OK",
-    emptyState: "Geben Sie ein Wort auf Deutsch, Russisch oder Armenisch ein",
     notFoundTitle: "Wort „{query}“ nicht gefunden",
     notFoundSuggestions: "Meinten Sie:",
     sectionTranslations: "ÜBERSETZUNGEN",
@@ -182,12 +200,22 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     statsLine: "{words} Wörter · {meanings} Bedeutungen",
     previewExpand: "Vollbild öffnen",
     previewClose: "Vorschau schließen",
+    methodsNavLabel: "Methoden und Quellen",
+    backToDictionary: "← Zurück zum Wörterbuch",
+    heroEyebrow: "WÖRTERBUCH",
+    heroHeadlineBold: "Deutsch-armenisches",
+    heroHeadlineLight: "Wörterbuch für Arbeit und Gesellschaft",
+    heroSubtitle:
+      "Dieses Wörterbuch entsteht im Rahmen meiner Masterarbeit: ein Vergleich, wie DWDS, PONS und armenische Wörterbücher den Wortschatz „Arbeit und Gesellschaft“ darstellen — ergänzt um das, was dort fehlt: Beispiele, Kollokationen und das Niveau nach Goethe-Zertifikat.",
+    heroStatWordsLabel: "Wörter im Wörterbuch",
+    heroStatMeaningsLabel: "Einzelbedeutungen",
+    heroCtaMethods: "Methoden und Quellen",
+    heroCtaBrowse: "Kategorien links durchblättern →",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
     searchAriaLabel: "Բառի որոնում",
     searchButton: "OK",
-    emptyState: "Մուտքագրեք բառ գերմաներեն, ռուսերեն կամ հայերեն",
     notFoundTitle: "«{query}» բառը չի գտնվել",
     notFoundSuggestions: "Միգուցե փնտրում էիք՝",
     sectionTranslations: "ԹԱՐԳՄԱՆՈՒԹՅՈՒՆՆԵՐ",
@@ -238,6 +266,17 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     statsLine: "{words} բառ · {meanings} իմաստ",
     previewExpand: "Բացել լիաէկրան",
     previewClose: "Փակել նախադիտումը",
+    methodsNavLabel: "Մեթոդներ և աղբյուրներ",
+    backToDictionary: "← Վերադառնալ բառարան",
+    heroEyebrow: "ԲԱՌԱՐԱՆ",
+    heroHeadlineBold: "Գերմաներեն-հայերեն",
+    heroHeadlineLight: "բառարան՝ աշխատանքի և հասարակության մասին",
+    heroSubtitle:
+      "Այս բառարանը ստեղծվում է իմ մագիստրոսական թեզի շրջանակում՝ համեմատելով, թե ինչպես է «Աշխատանք և հասարակություն» թեմայի բառապաշարը ներկայացված DWDS, PONS և հայերեն բառարաններում՝ լրացնելով այն, ինչ այնտեղ պակասում է։",
+    heroStatWordsLabel: "բառ բառարանում",
+    heroStatMeaningsLabel: "առանձին իմաստ",
+    heroCtaMethods: "Մեթոդներ և աղբյուրներ",
+    heroCtaBrowse: "Թերթեք ձախի կատեգորիաները →",
   },
 };
 

@@ -17,6 +17,7 @@ export function Sidebar({
   activeCategory,
   onSelectCategory,
   onHome,
+  onOpenMethods,
 }: {
   wordCount: number;
   meaningCount: number;
@@ -24,6 +25,7 @@ export function Sidebar({
   activeCategory: string | null;
   onSelectCategory: (tag: string) => void;
   onHome: () => void;
+  onOpenMethods: () => void;
 }) {
   const { lang, setLang, t } = useI18n();
   const { showRu, showAm, setShowRu, setShowAm } = useSettings();
@@ -100,6 +102,15 @@ export function Sidebar({
           </label>
         </div>
       </div>
+
+      <button
+        type="button"
+        onClick={onOpenMethods}
+        className="flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/5 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/10"
+      >
+        {t("methodsNavLabel")}
+        <span aria-hidden>→</span>
+      </button>
 
       {categories.length > 0 && (
         <div>
