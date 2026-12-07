@@ -5,7 +5,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/daw/',
+  base: '/darwin/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {

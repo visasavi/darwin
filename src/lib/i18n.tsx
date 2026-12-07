@@ -145,7 +145,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroHeadlineBold: "Немецко-армянский",
     heroHeadlineLight: "словарь труда и общества",
     heroSubtitle:
-      "Делаю словарь на основе своей магистерской диссертации: сравниваю, как лексику темы «Труд и общество» подают DWDS, PONS и армянские словари, и достраиваю то, чего там не хватает — с примерами, коллокациями и уровнем по Goethe-Zertifikat.",
+      "Делаю словарь на основе своей магистерской диссертации: сравниваю, как лексику темы «Труд и общество» подают DWDS, PONS и армянские словари, и дополняю тем, чего не хватало в армянских словарях, — примерами, коллокациями и уровнем по Goethe-Zertifikat.",
     heroStatWordsLabel: "слов в словаре",
     heroStatMeaningsLabel: "отдельных значений",
     heroCtaMethods: "Методы и источники",
@@ -214,7 +214,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroHeadlineBold: "Deutsch-armenisches",
     heroHeadlineLight: "Wörterbuch für Arbeit und Gesellschaft",
     heroSubtitle:
-      "Dieses Wörterbuch entsteht im Rahmen meiner Masterarbeit: ein Vergleich, wie DWDS, PONS und armenische Wörterbücher den Wortschatz „Arbeit und Gesellschaft“ darstellen — ergänzt um das, was dort fehlt: Beispiele, Kollokationen und das Niveau nach Goethe-Zertifikat.",
+      "Dieses Wörterbuch entsteht im Rahmen meiner Masterarbeit: ein Vergleich, wie DWDS, PONS und armenische Wörterbücher den Wortschatz „Arbeit und Gesellschaft“ darstellen — ergänzt um das, was in den armenischen Wörterbüchern fehlte: Beispiele, Kollokationen und das Niveau nach Goethe-Zertifikat.",
     heroStatWordsLabel: "Wörter im Wörterbuch",
     heroStatMeaningsLabel: "Einzelbedeutungen",
     heroCtaMethods: "Methoden und Quellen",
@@ -283,7 +283,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroHeadlineBold: "Գերմաներեն-հայերեն",
     heroHeadlineLight: "բառարան՝ աշխատանքի և հասարակության մասին",
     heroSubtitle:
-      "Այս բառարանը ստեղծվում է իմ մագիստրոսական թեզի շրջանակում՝ համեմատելով, թե ինչպես է «Աշխատանք և հասարակություն» թեմայի բառապաշարը ներկայացված DWDS, PONS և հայերեն բառարաններում՝ լրացնելով այն, ինչ այնտեղ պակասում է։",
+      "Այս բառարանը ստեղծվում է իմ մագիստրոսական թեզի շրջանակում՝ համեմատելով, թե ինչպես է «Աշխատանք և հասարակություն» թեմայի բառապաշարը ներկայացված DWDS, PONS և հայերեն բառարաններում՝ լրացնելով այն, ինչ պակասում էր հայերեն բառարաններում՝ օրինակներով, բառակապակցություններով և մակարդակով ըստ Goethe-Zertifikat-ի։",
     heroStatWordsLabel: "բառ բառարանում",
     heroStatMeaningsLabel: "առանձին իմաստ",
     heroCtaMethods: "Մեթոդներ և աղբյուրներ",
