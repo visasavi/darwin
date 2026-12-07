@@ -37,7 +37,7 @@ import type { WordEntry } from "@/types";
 function SectionLabel({ accent, children }: { accent: string; children: ReactNode }) {
   return (
     <div
-      className="border-l-[3px] pl-2 text-xs font-semibold tracking-wide uppercase"
+      className="border-l-[3px] pl-2 text-xs leading-[1.3] font-semibold tracking-wide"
       style={{ borderColor: accent, color: accent }}
     >
       {children}

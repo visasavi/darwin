@@ -28,7 +28,7 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
 
   return (
     <div className="mt-8">
-      <div className="mb-4 text-xs font-semibold tracking-[0.2em] text-muted-foreground uppercase">
+      <div className="mb-4 text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("wordOfDayEyebrow")}
       </div>
       <div
@@ -43,7 +43,7 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
               aria-hidden
             />
           )}
-          <h2 className="text-4xl font-bold tracking-tight md:text-5xl">
+          <h2 className="text-4xl font-bold tracking-tight break-words md:text-5xl">
             {article && <span className="font-normal text-white/70">{article} </span>}
             {entry.de.word}
           </h2>
@@ -68,8 +68,8 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
         )}
 
         {example && (
-          <p className="mt-4 max-w-xl border-t border-white/25 pt-4 text-sm text-white/80 italic">
-            «&nbsp;{example}&nbsp;»
+          <p className="mt-4 max-w-xl border-t border-white/25 pt-4 text-sm leading-[1.5] text-white/80 italic">
+            {example}
           </p>
         )}
 

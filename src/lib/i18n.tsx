@@ -6,6 +6,8 @@
 
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 
+import { glueOrphans } from "@/lib/typography";
+
 export type UiLang = "de" | "ru" | "am";
 
 export const UI_LANGS: { lang: UiLang; flag: string; label: string }[] = [
@@ -89,11 +91,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     searchButton: "ОК",
     notFoundTitle: "Слово «{query}» не найдено",
     notFoundSuggestions: "Возможно, вы искали:",
-    sectionTranslations: "ПЕРЕВОДЫ",
-    sectionDescription: "ОПИСАНИЕ",
-    sectionExamples: "ПРИМЕРЫ",
-    sectionCollocations: "КОЛЛОКАЦИИ",
-    sectionExtra: "ДОП. СВЕДЕНИЯ",
+    sectionTranslations: "Переводы",
+    sectionDescription: "Описание",
+    sectionExamples: "Примеры",
+    sectionCollocations: "Коллокации",
+    sectionExtra: "Доп. сведения",
     posNoun: "существительное",
     posVerb: "глагол",
     posAdj: "прилагательное",
@@ -139,7 +141,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     previewClose: "Закрыть предпросмотр",
     methodsNavLabel: "Методы и источники",
     backToDictionary: "← Назад к словарю",
-    heroEyebrow: "СЛОВАРЬ",
+    heroEyebrow: "Словарь",
     heroHeadlineBold: "Немецко-армянский",
     heroHeadlineLight: "словарь труда и общества",
     heroSubtitle:
@@ -158,11 +160,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     searchButton: "OK",
     notFoundTitle: "Wort „{query}“ nicht gefunden",
     notFoundSuggestions: "Meinten Sie:",
-    sectionTranslations: "ÜBERSETZUNGEN",
-    sectionDescription: "BEDEUTUNG",
-    sectionExamples: "BEISPIELE",
-    sectionCollocations: "KOLLOKATIONEN",
-    sectionExtra: "WEITERE INFORMATIONEN",
+    sectionTranslations: "Übersetzungen",
+    sectionDescription: "Bedeutung",
+    sectionExamples: "Beispiele",
+    sectionCollocations: "Kollokationen",
+    sectionExtra: "Weitere Informationen",
     posNoun: "Substantiv",
     posVerb: "Verb",
     posAdj: "Adjektiv",
@@ -208,7 +210,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     previewClose: "Vorschau schließen",
     methodsNavLabel: "Methoden und Quellen",
     backToDictionary: "← Zurück zum Wörterbuch",
-    heroEyebrow: "WÖRTERBUCH",
+    heroEyebrow: "Wörterbuch",
     heroHeadlineBold: "Deutsch-armenisches",
     heroHeadlineLight: "Wörterbuch für Arbeit und Gesellschaft",
     heroSubtitle:
@@ -227,11 +229,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     searchButton: "OK",
     notFoundTitle: "«{query}» բառը չի գտնվել",
     notFoundSuggestions: "Միգուցե փնտրում էիք՝",
-    sectionTranslations: "ԹԱՐԳՄԱՆՈՒԹՅՈՒՆՆԵՐ",
-    sectionDescription: "ԲԱՑԱՏՐՈՒԹՅՈՒՆ",
-    sectionExamples: "ՕՐԻՆԱԿՆԵՐ",
-    sectionCollocations: "ԲԱՌԱԿԱՊԱԿՑՈՒԹՅՈՒՆՆԵՐ",
-    sectionExtra: "ԼՐԱՑՈՒՑԻՉ ՏԵՂԵԿՈՒԹՅՈՒՆ",
+    sectionTranslations: "Թարգմանություններ",
+    sectionDescription: "Բացատրություն",
+    sectionExamples: "Օրինակներ",
+    sectionCollocations: "Բառակապակցություններ",
+    sectionExtra: "Լրացուցիչ տեղեկություն",
     posNoun: "գոյական",
     posVerb: "բայ",
     posAdj: "ածական",
@@ -277,7 +279,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     previewClose: "Փակել նախադիտումը",
     methodsNavLabel: "Մեթոդներ և աղբյուրներ",
     backToDictionary: "← Վերադառնալ բառարան",
-    heroEyebrow: "ԲԱՌԱՐԱՆ",
+    heroEyebrow: "Բառարան",
     heroHeadlineBold: "Գերմաներեն-հայերեն",
     heroHeadlineLight: "բառարան՝ աշխատանքի և հասարակության մասին",
     heroSubtitle:
@@ -293,8 +295,8 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
 };
 
 function format(template: string, vars?: Record<string, string>): string {
-  if (!vars) return template;
-  return template.replace(/\{(\w+)\}/g, (_, key: string) => vars[key] ?? `{${key}}`);
+  const filled = vars ? template.replace(/\{(\w+)\}/g, (_, key: string) => vars[key] ?? `{${key}}`) : template;
+  return glueOrphans(filled);
 }
 
 interface I18nContextValue {

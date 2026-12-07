@@ -29,24 +29,24 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section className="rounded-3xl border border-border bg-card p-6 shadow-sm md:p-8">
+    <section className="rounded-3xl bg-card p-6 shadow-sm md:p-8">
       <div
-        className="text-xs font-semibold tracking-[0.2em] uppercase"
+        className="text-xs leading-[1.3] font-semibold tracking-wide"
         style={{ color: accent }}
       >
         {eyebrow}
       </div>
-      <h2 className="mt-1 text-2xl font-bold tracking-tight md:text-3xl">{title}</h2>
-      <div className="mt-4 space-y-3 text-[15px] leading-relaxed text-foreground/85">{children}</div>
+      <h2 className="mt-1 text-2xl font-bold tracking-tight break-words md:text-3xl">{title}</h2>
+      <div className="mt-4 space-y-3 text-[15px] leading-[1.6] text-foreground/85">{children}</div>
     </section>
   );
 }
 
 function StatBlock({ value, label }: { value: string; label: string }) {
   return (
-    <div className="rounded-xl border-2 border-foreground px-4 py-3">
+    <div className="rounded-xl bg-secondary px-4 py-3">
       <div className="text-xl font-bold">{value}</div>
-      <div className="text-xs text-muted-foreground">{label}</div>
+      <div className="text-xs leading-[1.4] text-muted-foreground">{label}</div>
     </div>
   );
 }
@@ -190,16 +190,16 @@ export function MethodsPage({ onBack }: { onBack: () => void }) {
         {t("backToDictionary")}
       </button>
 
-      <div className="rounded-3xl border border-border bg-card p-8 shadow-sm md:p-12">
-        <div className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
+      <div className="rounded-3xl bg-card p-8 shadow-sm md:p-12">
+        <div className="text-xs leading-[1.3] font-semibold tracking-wide text-primary">
           Методы и источники
         </div>
-        <h1 className="mt-3 text-3xl leading-[1.1] font-bold tracking-tight md:text-5xl">
+        <h1 className="mt-3 text-3xl leading-[1.1] font-bold tracking-tight break-words md:text-5xl">
           Как и из чего
           <br />
           <span className="font-normal text-muted-foreground">сделан этот словарь</span>
         </h1>
-        <p className="mt-5 max-w-2xl text-base leading-relaxed text-foreground/80">
+        <p className="mt-5 max-w-2xl text-base leading-[1.6] text-foreground/80">
           Этот словарь — практическая часть моей магистерской диссертации «Сопоставительный
           анализ лексики по теме «Труд и общество» в онлайн-словарях немецкого, армянского и
           русского языков» (Ереванский государственный университет, кафедра германской
@@ -393,7 +393,7 @@ export function MethodsPage({ onBack }: { onBack: () => void }) {
         </div>
       </Section>
 
-      <div className="rounded-3xl border border-border bg-card p-6 text-sm text-muted-foreground shadow-sm md:p-8">
+      <div className="rounded-3xl bg-card p-6 text-sm text-muted-foreground shadow-sm md:p-8">
         Автор словаря — Саргсян Виктория. Ереванский государственный университет, факультет
         европейских языков и коммуникации, кафедра германской филологии, 2026.
       </div>

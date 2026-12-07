@@ -16,6 +16,7 @@ import { loadWords } from "@/lib/data";
 import type { DeArticle } from "@/lib/gender";
 import { groupByLemma } from "@/lib/groupEntries";
 import { I18nProvider, useI18n } from "@/lib/i18n";
+import { meshStyle } from "@/lib/meshGradients";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
 import { SettingsProvider } from "@/lib/settings";
 import { wordOfDayIndex } from "@/lib/wordOfDay";
@@ -75,6 +76,9 @@ function AppContent() {
     [status],
   );
   const activeCategoryWords = categories.find((c) => c.tag === categoryFilter)?.lemmas ?? [];
+  const activeCategoryIndex = categories.findIndex((c) => c.tag === categoryFilter);
+  const activeCategoryTint =
+    activeCategoryIndex >= 0 ? `var(${meshStyle(activeCategoryIndex).tint})` : undefined;
 
   // Полная группировка по лемме (весь словарь, не только текущий результат
   // поиска) — нужна для предпросмотра слова из списка категории и для
@@ -133,6 +137,7 @@ function AppContent() {
                 articleByLemma={articleByLemma}
                 getGroup={(lemma) => groupByLemmaMap.get(lemma)}
                 onClose={() => setCategoryFilter(null)}
+                tint={activeCategoryTint}
               />
             )}
 

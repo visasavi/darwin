@@ -3,6 +3,7 @@
 // «Категории слева», ITERATIONS.md, итерация 4.
 
 import type { UiLang } from "@/lib/i18n";
+import { glueOrphans } from "@/lib/typography";
 import type { WordEntry } from "@/types";
 
 export interface Category {
@@ -117,7 +118,8 @@ export function categoryLabel(tag: string, lang: UiLang): string {
 }
 
 export function categoryDescription(tag: string, lang: UiLang): string {
-  return CATEGORY_DESCRIPTIONS[tag]?.[lang] ?? "";
+  const text = CATEGORY_DESCRIPTIONS[tag]?.[lang] ?? "";
+  return glueOrphans(text);
 }
 
 export function collectCategories(entries: WordEntry[]): Category[] {

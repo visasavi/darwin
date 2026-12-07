@@ -77,7 +77,7 @@ function CategoryCard({
         {categoryLabel(category.tag, lang)}
       </h3>
 
-      {description && <p className="mt-3 text-sm leading-relaxed text-white/85">{description}</p>}
+      {description && <p className="mt-3 text-sm leading-[1.6] text-white/85">{description}</p>}
 
       <div className="mt-5 border-t border-white/25 pt-3">
         <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-medium backdrop-blur-sm">
@@ -100,7 +100,7 @@ export function CategoryCards({
 
   return (
     <div className="mt-8">
-      <div className="mb-4 text-xs font-semibold tracking-[0.2em] text-muted-foreground uppercase">
+      <div className="mb-4 text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("categoriesTitle")}
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">

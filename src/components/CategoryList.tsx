@@ -8,6 +8,12 @@
 // Клик по слову открывает лёгкий предпросмотр прямо под сеткой (с анимацией
 // появления) — без потери места в категории; кнопка разворачивает тот же
 // предпросмотр на весь экран (итерация 10, пункт 3 в запросе пользователя).
+//
+// Итерация 14 (правка): опциональный `tint` — светлая заливка в цвете
+// градиентной карточки, с которой открыли эту категорию (App.tsx подбирает
+// её через meshStyle по тому же индексу, что и сама карточка), чтобы переход
+// с яркой карточки на плоский список не выглядел как смена темы. Теги слов —
+// без рамки, светлая заливка вместо обводки (пункт 4 правок).
 
 import { Maximize2, X } from "lucide-react";
 import { useState } from "react";
@@ -36,12 +42,14 @@ export function CategoryList({
   articleByLemma,
   getGroup,
   onClose,
+  tint,
 }: {
   tag: string;
   lemmas: string[];
   articleByLemma: Map<string, DeArticle>;
   getGroup: (lemma: string) => LemmaGroup | undefined;
   onClose: () => void;
+  tint?: string;
 }) {
   const { t, lang } = useI18n();
   const [previewLemma, setPreviewLemma] = useState<string | null>(null);
@@ -50,7 +58,10 @@ export function CategoryList({
   const previewGroup = previewLemma ? getGroup(previewLemma) : undefined;
 
   return (
-    <div className="mb-6 rounded-xl border bg-card p-5">
+    <div
+      className="mb-6 rounded-xl bg-card p-5"
+      style={tint ? { background: tint } : undefined}
+    >
       <div className="mb-4 flex items-center justify-between">
         <div className="text-base font-medium">
           {t("categoryHeading")}: {categoryLabel(tag, lang)} ({lemmas.length})
@@ -98,10 +109,10 @@ export function CategoryList({
             type="button"
             onClick={() => setPreviewLemma((prev) => (prev === lemma ? null : lemma))}
             aria-pressed={previewLemma === lemma}
-            className={`flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-sm transition-colors ${
+            className={`flex items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm transition-colors ${
               previewLemma === lemma
-                ? "border-primary bg-primary text-primary-foreground"
-                : "border-border bg-background hover:bg-muted"
+                ? "bg-primary text-primary-foreground"
+                : "bg-foreground/5 hover:bg-foreground/10"
             }`}
           >
             <GenderDot article={articleByLemma.get(lemma)} />

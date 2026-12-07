@@ -2,17 +2,18 @@
 // убраны стеклянная панель и жёлтые плашки (итерация 11) — пользователь
 // прислала референсы digitXall и попросила именно их стиль, без остатков
 // старого дизайна. Чистый светлый холст, крупный чёрно-белый редакционный
-// заголовок, неоновая подсветка второй строки в фигурных скобках — приём
-// digitXall ("{ is support }") — и минималистичные плашки статистики с
-// тонкой рамкой вместо плотной заливки.
+// заголовок, тёмно-синяя подсветка второй строки.
+// Итерация 14 (правка): убраны декоративные фигурные скобки вокруг подсветки
+// (читались как лишние кавычки); плашки статистики — со светлой заливкой
+// вместо рамки (пункт 4 правок: избегать обводки у мелких UI-элементов).
 
 import { useI18n } from "@/lib/i18n";
 
 function StatTile({ value, label }: { value: string; label: string }) {
   return (
-    <div className="rounded-2xl border-2 border-foreground px-5 py-4">
+    <div className="rounded-2xl bg-secondary px-5 py-4">
       <div className="text-3xl font-bold tracking-tight">{value}</div>
-      <div className="text-sm text-muted-foreground">{label}</div>
+      <div className="text-sm leading-[1.4] text-muted-foreground">{label}</div>
     </div>
   );
 }
@@ -31,15 +32,15 @@ export function Hero({
 
   return (
     <div>
-      <div className="text-xs font-semibold tracking-[0.2em] text-muted-foreground uppercase">
+      <div className="text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("heroEyebrow")}
       </div>
-      <h1 className="mt-3 text-4xl leading-[1.05] font-bold tracking-tight text-foreground md:text-6xl">
+      <h1 className="mt-3 text-4xl leading-[1.05] font-bold tracking-tight break-words text-foreground md:text-6xl">
         {t("heroHeadlineBold")}
         <br />
-        <span className="text-[var(--accent)]">{"{ "}{t("heroHeadlineLight")}{" }"}</span>
+        <span className="text-[var(--accent)]">{t("heroHeadlineLight")}</span>
       </h1>
-      <p className="mt-5 max-w-xl text-base leading-relaxed text-foreground/70 md:text-lg">
+      <p className="mt-5 max-w-xl text-base leading-[1.6] text-foreground/70 md:text-lg">
         {t("heroSubtitle")}
       </p>
 

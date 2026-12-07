@@ -36,7 +36,7 @@ export function Sidebar({
             DARW<span className="font-normal text-[var(--accent)]">IN</span>
           </span>
         </button>
-        <p className="mt-1 text-[11px] tracking-wide text-muted-foreground uppercase">
+        <p className="mt-1 text-[11px] leading-[1.3] tracking-wide text-muted-foreground">
           {t("brandSubtitle")}
         </p>
         <p className="mt-2 text-sm text-muted-foreground">
@@ -57,10 +57,8 @@ export function Sidebar({
               title={item.label}
               aria-label={item.label}
               aria-pressed={lang === item.lang}
-              className={`flex size-10 items-center justify-center rounded-lg border text-xl transition-colors ${
-                lang === item.lang
-                  ? "border-ring bg-secondary"
-                  : "border-transparent hover:bg-muted"
+              className={`flex size-10 items-center justify-center rounded-lg text-xl transition-colors ${
+                lang === item.lang ? "bg-secondary" : "hover:bg-muted"
               }`}
             >
               {item.flag}
@@ -98,7 +96,7 @@ export function Sidebar({
       <button
         type="button"
         onClick={onOpenMethods}
-        className="flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/5 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/10"
+        className="flex items-center gap-2 rounded-lg bg-primary/8 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15"
       >
         {t("methodsNavLabel")}
         <span aria-hidden>→</span>
