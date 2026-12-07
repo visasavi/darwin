@@ -77,7 +77,12 @@ type StringKey =
   | "heroStatWordsLabel"
   | "heroStatMeaningsLabel"
   | "heroCtaMethods"
-  | "heroCtaBrowse";
+  | "heroCtaBrowse"
+  | "wordOfDayEyebrow"
+  | "wordOfDayOpen"
+  | "wordOfDayStyleLabel"
+  | "wordOfDayStyleGlass"
+  | "wordOfDayStyleBold";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
@@ -145,6 +150,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatMeaningsLabel: "отдельных значений",
     heroCtaMethods: "Методы и источники",
     heroCtaBrowse: "Листайте категории слева →",
+    wordOfDayEyebrow: "Слово дня",
+    wordOfDayOpen: "Открыть в словаре →",
+    wordOfDayStyleLabel: "Вид карточки",
+    wordOfDayStyleGlass: "Стекло",
+    wordOfDayStyleBold: "Яркий",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
@@ -211,6 +221,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatMeaningsLabel: "Einzelbedeutungen",
     heroCtaMethods: "Methoden und Quellen",
     heroCtaBrowse: "Kategorien links durchblättern →",
+    wordOfDayEyebrow: "Wort des Tages",
+    wordOfDayOpen: "Im Wörterbuch öffnen →",
+    wordOfDayStyleLabel: "Kartenstil",
+    wordOfDayStyleGlass: "Glas",
+    wordOfDayStyleBold: "Knallig",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
@@ -277,6 +292,11 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatMeaningsLabel: "առանձին իմաստ",
     heroCtaMethods: "Մեթոդներ և աղբյուրներ",
     heroCtaBrowse: "Թերթեք ձախի կատեգորիաները →",
+    wordOfDayEyebrow: "Օրվա բառը",
+    wordOfDayOpen: "Բացել բառարանում →",
+    wordOfDayStyleLabel: "Քարտի տեսք",
+    wordOfDayStyleGlass: "Ապակյա",
+    wordOfDayStyleBold: "Վառ",
   },
 };
 

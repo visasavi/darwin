@@ -9,6 +9,7 @@ import { Sidebar } from "@/components/Sidebar";
 import { Skeleton } from "@/components/ui/skeleton";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { WordCard } from "@/components/WordCard";
+import { WordOfDay } from "@/components/WordOfDay";
 import { collectCategories } from "@/lib/categories";
 import { loadWords } from "@/lib/data";
 import type { DeArticle } from "@/lib/gender";
@@ -16,6 +17,7 @@ import { groupByLemma } from "@/lib/groupEntries";
 import { I18nProvider, useI18n } from "@/lib/i18n";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
 import { SettingsProvider } from "@/lib/settings";
+import { wordOfDayIndex } from "@/lib/wordOfDay";
 import type { WordEntry } from "@/types";
 
 type Status =
@@ -91,6 +93,11 @@ function AppContent() {
     return map;
   }, [status]);
 
+  const wordOfDayGroup = useMemo(() => {
+    if (allGroups.length === 0) return undefined;
+    return allGroups[wordOfDayIndex(allGroups.length)];
+  }, [allGroups]);
+
   const hasResults = status.kind === "ready" && result && result.entries.length > 0;
 
   const goHome = () => {
@@ -145,11 +152,14 @@ function AppContent() {
             )}
 
             {status.kind === "ready" && !query && !categoryFilter && (
-              <Hero
-                wordCount={allGroups.length}
-                meaningCount={status.entries.length}
-                onOpenMethods={openMethods}
-              />
+              <>
+                <Hero
+                  wordCount={allGroups.length}
+                  meaningCount={status.entries.length}
+                  onOpenMethods={openMethods}
+                />
+                {wordOfDayGroup && <WordOfDay group={wordOfDayGroup} onOpen={handleSearch} />}
+              </>
             )}
 
             {status.kind === "ready" && query && result && result.entries.length === 0 && (
