@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 
+import { CategoryCards } from "@/components/CategoryCards";
 import { CategoryList } from "@/components/CategoryList";
 import { Hero } from "@/components/Hero";
 import { MethodsPage } from "@/components/MethodsPage";
@@ -116,9 +117,6 @@ function AppContent() {
       <Sidebar
         wordCount={allGroups.length}
         meaningCount={status.kind === "ready" ? status.entries.length : 0}
-        categories={categories}
-        activeCategory={categoryFilter}
-        onSelectCategory={(tag) => setCategoryFilter((prev) => (prev === tag ? null : tag))}
         onHome={goHome}
         onOpenMethods={openMethods}
       />
@@ -159,6 +157,10 @@ function AppContent() {
                   onOpenMethods={openMethods}
                 />
                 {wordOfDayGroup && <WordOfDay group={wordOfDayGroup} onOpen={handleSearch} />}
+                <CategoryCards
+                  categories={categories}
+                  onSelect={(tag) => setCategoryFilter((prev) => (prev === tag ? null : tag))}
+                />
               </>
             )}
 

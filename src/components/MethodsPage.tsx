@@ -29,7 +29,7 @@ function Section({
   children: React.ReactNode;
 }) {
   return (
-    <section className="rounded-3xl border border-white/40 bg-card/55 p-6 shadow-lg backdrop-blur-xl md:p-8">
+    <section className="rounded-3xl border border-border bg-card p-6 shadow-sm md:p-8">
       <div
         className="text-xs font-semibold tracking-[0.2em] uppercase"
         style={{ color: accent }}
@@ -44,9 +44,9 @@ function Section({
 
 function StatBlock({ value, label }: { value: string; label: string }) {
   return (
-    <div className="rounded-xl bg-brand-yellow px-4 py-3 text-brand-yellow-foreground">
+    <div className="rounded-xl border-2 border-foreground px-4 py-3">
       <div className="text-xl font-bold">{value}</div>
-      <div className="text-xs">{label}</div>
+      <div className="text-xs text-muted-foreground">{label}</div>
     </div>
   );
 }
@@ -190,7 +190,7 @@ export function MethodsPage({ onBack }: { onBack: () => void }) {
         {t("backToDictionary")}
       </button>
 
-      <div className="rounded-3xl border border-white/40 bg-card/55 p-8 shadow-lg backdrop-blur-xl md:p-12">
+      <div className="rounded-3xl border border-border bg-card p-8 shadow-sm md:p-12">
         <div className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
           Методы и источники
         </div>
@@ -393,7 +393,7 @@ export function MethodsPage({ onBack }: { onBack: () => void }) {
         </div>
       </Section>
 
-      <div className="rounded-3xl border border-white/40 bg-card/55 p-6 text-sm text-muted-foreground shadow-lg backdrop-blur-xl md:p-8">
+      <div className="rounded-3xl border border-border bg-card p-6 text-sm text-muted-foreground shadow-sm md:p-8">
         Автор словаря — Саргсян Виктория. Ереванский государственный университет, факультет
         европейских языков и коммуникации, кафедра германской филологии, 2026.
       </div>

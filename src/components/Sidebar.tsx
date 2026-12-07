@@ -1,29 +1,21 @@
-// Левая панель дашборда: бренд сайта (кнопка-логотип, заменила прежний
-// текстовый ярлык «Язык интерфейса» — итерация 10), флаги языка интерфейса,
-// счётчик слов/значений, видимость переводов RU/AM, категории (раздел
-// «Дашборд», ITERATIONS.md итерация 3). Оглавление текущей карточки убрано в
-// итерации 10 — вместо него цветные акценты прямо внутри статьи
-// (см. src/components/WordCard.tsx).
+// Левая панель: бренд сайта (кнопка-логотип), флаги языка интерфейса,
+// счётчик слов/значений, видимость переводов RU/AM, ссылка на методы.
+// Список категорий убран отсюда в итерации 13 — категории теперь живут на
+// главной как сетка градиентных карточек (см. CategoryCards.tsx), по
+// референсу пользователя (digitXall), где карточки услуг — часть страницы,
+// а не пункты бокового меню.
 
-import type { Category } from "@/lib/categories";
-import { categoryLabel } from "@/lib/categories";
 import { UI_LANGS, useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 
 export function Sidebar({
   wordCount,
   meaningCount,
-  categories,
-  activeCategory,
-  onSelectCategory,
   onHome,
   onOpenMethods,
 }: {
   wordCount: number;
   meaningCount: number;
-  categories: Category[];
-  activeCategory: string | null;
-  onSelectCategory: (tag: string) => void;
   onHome: () => void;
   onOpenMethods: () => void;
 }) {
@@ -40,8 +32,8 @@ export function Sidebar({
           onClick={onHome}
           className="text-left transition-opacity hover:opacity-80"
         >
-          <span className="font-heading text-3xl font-bold tracking-tight text-primary">
-            DARW<span className="font-normal text-accent-foreground/70">IN</span>
+          <span className="font-heading text-3xl font-bold tracking-tight text-foreground">
+            DARW<span className="font-normal text-[var(--accent)]">IN</span>
           </span>
         </button>
         <p className="mt-1 text-[11px] tracking-wide text-muted-foreground uppercase">
@@ -111,29 +103,6 @@ export function Sidebar({
         {t("methodsNavLabel")}
         <span aria-hidden>→</span>
       </button>
-
-      {categories.length > 0 && (
-        <div>
-          <div className="mb-2 text-xs font-medium tracking-wide text-muted-foreground">
-            {t("categoriesTitle")}
-          </div>
-          <nav className="flex flex-col gap-1 text-sm">
-            {categories.map((c) => (
-              <button
-                key={c.tag}
-                type="button"
-                onClick={() => onSelectCategory(c.tag)}
-                className={`flex items-center justify-between rounded-md px-2 py-1 text-left hover:bg-muted hover:text-foreground ${
-                  activeCategory === c.tag ? "bg-secondary text-foreground" : "text-muted-foreground"
-                }`}
-              >
-                <span>{categoryLabel(c.tag, lang)}</span>
-                <span className="text-xs text-muted-foreground">{c.count}</span>
-              </button>
-            ))}
-          </nav>
-        </div>
-      )}
     </aside>
   );
 }

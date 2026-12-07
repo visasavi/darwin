@@ -36,8 +36,88 @@ const CATEGORY_LABELS: Record<string, Record<UiLang, string>> = {
   "миграция": { ru: "миграция", de: "Migration", am: "Միգրացիա" },
 };
 
+// Короткое описание категории для карточек на главной (итерация 13 — полный
+// редизайн по референсам пользователя digitXall: сетка карточек-услуг вместо
+// простого списка тэгов в сайдбаре).
+const CATEGORY_DESCRIPTIONS: Record<string, Record<UiLang, string>> = {
+  "труд": {
+    ru: "Работа, занятость, трудовые отношения — основа словаря: от Job и Arbeit до Kurzarbeit.",
+    de: "Arbeit, Beschäftigung, Arbeitsverhältnisse — von Job bis Kurzarbeit.",
+    am: "Աշխատանք, զբաղվածություն, աշխատանքային հարաբերություններ։",
+  },
+  "право": {
+    ru: "Трудовое и социальное право: договоры, увольнения, права работника и работодателя.",
+    de: "Arbeits- und Sozialrecht: Verträge, Kündigung, Rechte von Arbeitnehmer und Arbeitgeber.",
+    am: "Աշխատանքային և սոցիալական իրավունք՝ պայմանագրեր, աշխատողի իրավունքներ։",
+  },
+  "общество": {
+    ru: "Институты и структура общества: от семьи до профсоюзов и гражданских инициатив.",
+    de: "Gesellschaftliche Institutionen: von der Familie bis zur Gewerkschaft.",
+    am: "Հասարակական կառույցներ՝ ընտանիքից մինչև արհմիություն։",
+  },
+  "экономика": {
+    ru: "Рынок труда, зарплаты, предприятия — экономическая лексика вокруг темы труда.",
+    de: "Arbeitsmarkt, Löhne, Unternehmen — Wirtschaftswortschatz rund um Arbeit.",
+    am: "Աշխատաշուկա, աշխատավարձ, ձեռնարկություններ։",
+  },
+  "управление": {
+    ru: "Менеджмент, руководство, организация процессов на предприятии и в учреждении.",
+    de: "Management, Führung, Organisation von Prozessen im Betrieb.",
+    am: "Կառավարում և գործընթացների կազմակերպում ձեռնարկությունում։",
+  },
+  "политика": {
+    ru: "Трудовая и социальная политика: законы, реформы, государственное регулирование.",
+    de: "Arbeits- und Sozialpolitik: Gesetze, Reformen, staatliche Regulierung.",
+    am: "Աշխատանքային և սոցիալական քաղաքականություն, օրենքներ։",
+  },
+  "образование": {
+    ru: "Профессиональное образование, переподготовка, квалификация — путь к работе.",
+    de: "Berufsausbildung, Weiterbildung, Qualifikation — der Weg zur Arbeit.",
+    am: "Մասնագիտական կրթություն և որակավորում՝ ճանապարհ դեպի աշխատանք։",
+  },
+  "соцобеспечение": {
+    ru: "Пенсии, пособия, страхование — то, что поддерживает человека вне работы.",
+    de: "Renten, Leistungen, Versicherung — Unterstützung außerhalb der Arbeit.",
+    am: "Թոշակ, նպաստ, ապահովագրություն։",
+  },
+  "оплата": {
+    ru: "Зарплата, премии, налоги на оплату труда — всё о деньгах за работу.",
+    de: "Gehalt, Prämien, Lohnsteuer — alles rund ums Geld für Arbeit.",
+    am: "Աշխատավարձ, հավելավճարներ, հարկեր։",
+  },
+  "охрана труда": {
+    ru: "Безопасность на рабочем месте, охрана здоровья и условия труда.",
+    de: "Sicherheit am Arbeitsplatz, Gesundheitsschutz, Arbeitsbedingungen.",
+    am: "Անվտանգություն և առողջության պաշտպանություն աշխատավայրում։",
+  },
+  "профсоюзы": {
+    ru: "Коллективные переговоры, представительство интересов работников, забастовки.",
+    de: "Tarifverhandlungen, Interessenvertretung, Streik.",
+    am: "Կոլեկտիվ բանակցություններ և աշխատողների շահերի պաշտպանություն։",
+  },
+  "цифровизация": {
+    ru: "Homeoffice, цифровые инструменты и новые форматы труда в цифровую эпоху.",
+    de: "Homeoffice, digitale Werkzeuge, neue Arbeitsformen.",
+    am: "Հեռավար աշխատանք և թվային գործիքներ։",
+  },
+  "гендер": {
+    ru: "Гендерное равенство на рынке труда: язык, который это равенство называет.",
+    de: "Gleichstellung am Arbeitsmarkt: der Wortschatz, der sie beschreibt.",
+    am: "Գենդերային հավասարություն աշխատաշուկայում։",
+  },
+  "миграция": {
+    ru: "Трудовая миграция, интеграция, статус иностранного работника.",
+    de: "Arbeitsmigration, Integration, Status ausländischer Arbeitnehmer.",
+    am: "Աշխատանքային միգրացիա և օտարերկրյա աշխատողների կարգավիճակ։",
+  },
+};
+
 export function categoryLabel(tag: string, lang: UiLang): string {
   return CATEGORY_LABELS[tag]?.[lang] ?? tag;
+}
+
+export function categoryDescription(tag: string, lang: UiLang): string {
+  return CATEGORY_DESCRIPTIONS[tag]?.[lang] ?? "";
 }
 
 export function collectCategories(entries: WordEntry[]): Category[] {

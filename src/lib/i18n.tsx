@@ -80,9 +80,7 @@ type StringKey =
   | "heroCtaBrowse"
   | "wordOfDayEyebrow"
   | "wordOfDayOpen"
-  | "wordOfDayStyleLabel"
-  | "wordOfDayStyleGlass"
-  | "wordOfDayStyleBold";
+  | "categoryCardWordCount";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
@@ -149,12 +147,10 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatWordsLabel: "слов в словаре",
     heroStatMeaningsLabel: "отдельных значений",
     heroCtaMethods: "Методы и источники",
-    heroCtaBrowse: "Листайте категории слева →",
+    heroCtaBrowse: "Категории — ниже ↓",
     wordOfDayEyebrow: "Слово дня",
     wordOfDayOpen: "Открыть в словаре →",
-    wordOfDayStyleLabel: "Вид карточки",
-    wordOfDayStyleGlass: "Стекло",
-    wordOfDayStyleBold: "Яркий",
+    categoryCardWordCount: "{count} слов",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
@@ -220,12 +216,10 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatWordsLabel: "Wörter im Wörterbuch",
     heroStatMeaningsLabel: "Einzelbedeutungen",
     heroCtaMethods: "Methoden und Quellen",
-    heroCtaBrowse: "Kategorien links durchblättern →",
+    heroCtaBrowse: "Kategorien weiter unten ↓",
     wordOfDayEyebrow: "Wort des Tages",
     wordOfDayOpen: "Im Wörterbuch öffnen →",
-    wordOfDayStyleLabel: "Kartenstil",
-    wordOfDayStyleGlass: "Glas",
-    wordOfDayStyleBold: "Knallig",
+    categoryCardWordCount: "{count} Wörter",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
@@ -291,12 +285,10 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     heroStatWordsLabel: "բառ բառարանում",
     heroStatMeaningsLabel: "առանձին իմաստ",
     heroCtaMethods: "Մեթոդներ և աղբյուրներ",
-    heroCtaBrowse: "Թերթեք ձախի կատեգորիաները →",
+    heroCtaBrowse: "Կատեգորիաները՝ ներքևում ↓",
     wordOfDayEyebrow: "Օրվա բառը",
     wordOfDayOpen: "Բացել բառարանում →",
-    wordOfDayStyleLabel: "Քարտի տեսք",
-    wordOfDayStyleGlass: "Ապակյա",
-    wordOfDayStyleBold: "Վառ",
+    categoryCardWordCount: "{count} բառ",
   },
 };
 
