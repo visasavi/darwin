@@ -1,9 +1,12 @@
 // «Слово дня» на главной (итерация 12, запрос пользователя: рубрика слово дня
 // + посмотреть вживую два направления дизайна — текущий глассморфизм
-// (итерация 11) и новый плотный цветной стиль с жёсткими тенями и стикерами
-// по референсам пользователя (Aardvark, Creative Ops, OnHand). Переключатель
-// стиля даёт сравнить оба варианта прямо на сайте, а не на мокапах —
-// решение, какой стиль брать дальше для всего сайта, зависит от этого.
+// (итерация 11) и новый плотный цветной стиль по референсам пользователя
+// (Aardvark, Creative Ops, OnHand). Переключатель стиля даёт сравнить оба
+// варианта прямо на сайте, а не на мокапах. «Яркий» вариант использует
+// палитру --vivid-* из index.css — она намеренно НЕ связана с бордово-жёлтым
+// брендом сайта (--primary/--brand-yellow): первая версия просто
+// перекрашивала старые токены и совсем не была похожа на присланные
+// скриншоты (см. правку в ITERATIONS.md, итерация 12).
 // Слово детерминированно выбирается по дате — см. src/lib/wordOfDay.ts.
 
 import { useState } from "react";
@@ -90,23 +93,28 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
           </button>
         </div>
       ) : (
+        // «Яркий» вариант — намеренно вне бордово-кремового бренда сайта: своя
+        // палитра --vivid-* (маринованный жёлтый, настоящий чёрный, розовый,
+        // тил, оранжевый), жёсткие тени без размытия, толстые чёрные рамки —
+        // как на присланных референсах (Aardvark, Creative Ops, OnHand), а не
+        // перекрашенные --primary/--brand-yellow/--accent итераций 10–11.
         <div className="relative">
           <div
-            className="absolute -top-4 left-6 z-10 rounded-full border-[3px] border-foreground bg-primary px-4 py-1 text-xs font-black tracking-wide text-primary-foreground uppercase shadow-[4px_4px_0_var(--foreground)]"
+            className="absolute -top-4 left-6 z-10 rounded-full border-[3px] border-vivid-black bg-vivid-orange px-4 py-1 text-xs font-black tracking-wide text-vivid-black uppercase shadow-[4px_4px_0_var(--vivid-black)]"
             style={{ transform: "rotate(-4deg)" }}
           >
             {t("wordOfDayEyebrow")}
           </div>
-          <div className="rounded-2xl border-[3px] border-foreground bg-brand-yellow p-6 pt-8 shadow-[8px_8px_0_var(--foreground)] md:p-8 md:pt-10">
+          <div className="rounded-2xl border-[3px] border-vivid-black bg-vivid-yellow p-6 pt-8 shadow-[8px_8px_0_var(--vivid-black)] md:p-8 md:pt-10">
             <div className="flex flex-wrap items-center gap-3">
               {article && (
                 <span
-                  className="inline-block size-4 shrink-0 rounded-full border-2 border-foreground"
+                  className="inline-block size-4 shrink-0 rounded-full border-2 border-vivid-black"
                   style={{ background: GENDER_DOT_COLOR[article] }}
                   aria-hidden
                 />
               )}
-              <h2 className="text-4xl font-black tracking-tight text-brand-yellow-foreground md:text-5xl">
+              <h2 className="text-4xl font-black tracking-tight text-vivid-black md:text-5xl">
                 {article && <span className="font-bold">{article} </span>}
                 {entry.de.word}
               </h2>
@@ -114,24 +122,36 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
             </div>
 
             <div
-              className="mt-4 inline-block max-w-xl rounded-xl border-[3px] border-foreground bg-card px-4 py-3 shadow-[5px_5px_0_var(--foreground)]"
+              className="mt-4 inline-block max-w-xl rounded-xl border-[3px] border-vivid-black bg-vivid-white px-4 py-3 shadow-[5px_5px_0_var(--vivid-black)]"
               style={{ transform: "rotate(1deg)" }}
             >
-              <p className="text-sm font-medium text-foreground">{entry.description}</p>
-              {(showRu || showAm) && (
-                <div className="mt-1 space-y-0.5 text-xs font-semibold text-foreground/70">
-                  {showRu && <p>RU · {entry.ru.word}</p>}
-                  {showAm && <p>AM · {entry.am.word}</p>}
-                </div>
-              )}
+              <p className="text-sm font-medium text-vivid-black">{entry.description}</p>
             </div>
+
+            {showRu && (
+              <div
+                className="mt-4 inline-block max-w-xl rounded-xl border-[3px] border-vivid-black bg-vivid-pink px-4 py-3 shadow-[5px_5px_0_var(--vivid-black)] md:ml-3"
+                style={{ transform: "rotate(-1.5deg)" }}
+              >
+                <p className="text-sm font-bold text-vivid-pink-foreground">RU · {entry.ru.word}</p>
+              </div>
+            )}
+
+            {showAm && (
+              <div
+                className="mt-4 inline-block max-w-xl rounded-xl border-[3px] border-vivid-black bg-vivid-teal px-4 py-3 shadow-[5px_5px_0_var(--vivid-black)] md:ml-3"
+                style={{ transform: "rotate(1.5deg)" }}
+              >
+                <p className="text-sm font-bold text-vivid-teal-foreground">AM · {entry.am.word}</p>
+              </div>
+            )}
 
             {example && (
               <div
-                className="mt-4 block max-w-xl rounded-xl border-[3px] border-foreground bg-accent px-4 py-3 shadow-[5px_5px_0_var(--foreground)] md:inline-block"
+                className="mt-4 block max-w-xl rounded-xl border-[3px] border-vivid-black bg-vivid-white px-4 py-3 shadow-[5px_5px_0_var(--vivid-black)]"
                 style={{ transform: "rotate(-1deg)" }}
               >
-                <p className="text-sm font-medium text-accent-foreground italic">«&nbsp;{example}&nbsp;»</p>
+                <p className="text-sm font-medium text-vivid-black italic">«&nbsp;{example}&nbsp;»</p>
               </div>
             )}
 
@@ -139,7 +159,7 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
               <button
                 type="button"
                 onClick={() => onOpen(group.lemma)}
-                className="mt-5 rounded-full border-[3px] border-foreground bg-foreground px-5 py-2 text-sm font-black tracking-wide text-background uppercase shadow-[4px_4px_0_var(--primary)] transition-transform hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--primary)]"
+                className="mt-5 rounded-full border-[3px] border-vivid-black bg-vivid-black px-5 py-2 text-sm font-black tracking-wide text-vivid-yellow uppercase shadow-[4px_4px_0_var(--vivid-orange)] transition-transform hover:translate-x-0.5 hover:translate-y-0.5 hover:shadow-[2px_2px_0_var(--vivid-orange)]"
               >
                 {t("wordOfDayOpen")}
               </button>
