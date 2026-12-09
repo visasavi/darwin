@@ -168,12 +168,14 @@ function AppContent() {
 
             {status.kind === "ready" && !query && !categoryFilter && (
               <>
-                <Hero
-                  wordCount={allGroups.length}
-                  meaningCount={status.entries.length}
-                  onOpenMethods={openMethods}
-                />
-                {wordOfDayGroup && <WordOfDay group={wordOfDayGroup} onOpen={handleSearch} />}
+                <div className="space-y-8 lg:grid lg:grid-cols-2 lg:items-center lg:gap-12 lg:space-y-0">
+                  <Hero
+                    wordCount={allGroups.length}
+                    meaningCount={status.entries.length}
+                    onOpenMethods={openMethods}
+                  />
+                  {wordOfDayGroup && <WordOfDay group={wordOfDayGroup} onOpen={handleSearch} />}
+                </div>
                 <CategoryCards
                   categories={categories}
                   onSelect={(tag) => setCategoryFilter((prev) => (prev === tag ? null : tag))}

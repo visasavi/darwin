@@ -35,7 +35,10 @@ export function Hero({
       <div className="text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("heroEyebrow")}
       </div>
-      <h1 className="mt-3 text-4xl leading-[1.05] font-bold tracking-tight break-words text-foreground md:text-6xl">
+      <h1
+        lang={lang}
+        className="mt-3 text-4xl leading-[1.05] font-bold tracking-tight break-words hyphens-auto text-foreground md:text-6xl lg:text-5xl xl:text-6xl"
+      >
         {t("heroHeadlineBold")}
         <br />
         <span className="text-[var(--accent)]">{t("heroHeadlineLight")}</span>

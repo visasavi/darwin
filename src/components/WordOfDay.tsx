@@ -27,7 +27,7 @@ export function WordOfDay({ group, onOpen }: { group: LemmaGroup; onOpen: (lemma
   const style = meshStyle(wordOfDayIndex(MESH_STYLES.length));
 
   return (
-    <div className="mt-8">
+    <div>
       <div className="mb-4 text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("wordOfDayEyebrow")}
       </div>
