@@ -15,6 +15,7 @@
 // сколько слов разгадано верно, и подсвечивает каждую клетку (верно / неверно
 // / пусто), а не просто тихо принимает ответ.
 
+import { Puzzle, Sparkles } from "lucide-react";
 import { useMemo, useRef, useState } from "react";
 
 import {
@@ -23,8 +24,10 @@ import {
   type ClueMode,
   type CrosswordPuzzle,
 } from "@/lib/crossword";
+import { dailyHash } from "@/lib/dailySeed";
 import type { LemmaGroup } from "@/lib/groupEntries";
 import { useI18n } from "@/lib/i18n";
+import { meshStyle } from "@/lib/meshGradients";
 
 type CellState = "correct" | "incorrect" | "empty";
 
@@ -44,6 +47,11 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
   const { t, lang } = useI18n();
   const [today] = useState(() => new Date());
   const puzzle = useMemo<CrosswordPuzzle | undefined>(() => buildCrossword(groups, today), [groups, today]);
+  // Акцентный цвет страницы тоже «дня» — тот же дневной хэш, что выбирает
+  // слова, задаёт и один из шести меш-градиентов сайта (итерация 17: автор
+  // попросила кроссворд «цветной и интересный» — так акцент меняется вместе
+  // с самим кроссвордом, а не выглядит прибитым гвоздями).
+  const theme = useMemo(() => meshStyle(dailyHash(today)), [today]);
 
   const [clueMode, setClueMode] = useState<ClueMode>(() => defaultClueMode(lang));
   const [values, setValues] = useState<Record<string, string>>({});
@@ -137,16 +145,25 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
         continue;
       }
       const state = result?.[key];
-      const stateClass =
+      // Пока проверка не нажата — клетка подсвечена очень светлой заливкой
+      // того же цвета, что назначен слову-владельцу (ownerNumber), чтобы
+      // кроссворд выглядел «цветным» уже на старте, а не только после
+      // проверки. После "Проверить" цвет корректности временно перекрывает
+      // эту заливку.
+      const owner = meshStyle(cell.ownerNumber - 1);
+      const style =
         state === "correct"
-          ? "bg-[var(--mesh-sky-tint)] text-foreground"
+          ? { background: "var(--mesh-sky-tint)" }
           : state === "incorrect"
-            ? "bg-[oklch(0.9_0.08_25)] text-foreground"
-            : "bg-card text-foreground";
+            ? { background: "oklch(0.9 0.08 25)" }
+            : { background: `var(${owner.tint})` };
       cellElements.push(
         <div key={key} className="relative size-8">
           {cell.number !== undefined && (
-            <span className="pointer-events-none absolute top-0 left-0.5 text-[9px] leading-none text-muted-foreground">
+            <span
+              className="pointer-events-none absolute top-0 left-0.5 text-[9px] leading-none font-bold"
+              style={{ color: owner.badge }}
+            >
               {cell.number}
             </span>
           )}
@@ -162,7 +179,8 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
             onKeyDown={(e) => handleKeyDown(key, r, c, e)}
             maxLength={1}
             aria-label={`${r + 1}-${c + 1}`}
-            className={`size-8 border border-border text-center text-sm font-semibold uppercase focus:z-10 focus:outline-2 focus:outline-[var(--ring)] ${stateClass}`}
+            style={style}
+            className="size-8 border border-border text-center text-sm font-semibold text-foreground uppercase focus:z-10 focus:outline-2 focus:outline-[var(--ring)]"
           />
         </div>,
       );
@@ -175,18 +193,28 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
   const renderClueList = (title: string, words: typeof puzzle.words) => (
     <div>
       <div className="mb-2 text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">{title}</div>
-      <ol className="space-y-1.5 text-sm">
-        {words.map((w) => (
-          <li key={`${w.direction}-${w.number}`}>
-            <button
-              type="button"
-              onClick={() => focusCell(w.row, w.col)}
-              className="text-left hover:text-primary"
-            >
-              <span className="font-semibold">{w.number}.</span> {w.clues[clueMode]}
-            </button>
-          </li>
-        ))}
+      <ol className="space-y-2 text-sm">
+        {words.map((w) => {
+          const style = meshStyle(w.number - 1);
+          return (
+            <li key={`${w.direction}-${w.number}`}>
+              <button
+                type="button"
+                onClick={() => focusCell(w.row, w.col)}
+                className="flex w-full items-start gap-2 rounded-xl p-1.5 text-left transition-colors hover:bg-foreground/5"
+              >
+                <span
+                  className="flex size-5 shrink-0 items-center justify-center rounded-full text-[10px] font-bold"
+                  style={{ background: style.badge, color: style.badgeForeground }}
+                  aria-hidden
+                >
+                  {w.number}
+                </span>
+                <span>{w.clues[clueMode]}</span>
+              </button>
+            </li>
+          );
+        })}
       </ol>
     </div>
   );
@@ -197,11 +225,28 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
         {t("backToDictionary")}
       </button>
 
-      <div className="rounded-3xl bg-card p-8 shadow-sm md:p-12">
-        <h1 className="text-3xl leading-[1.1] font-bold tracking-tight break-words md:text-4xl">
+      <div
+        className="overflow-hidden rounded-3xl p-8 text-white shadow-md md:p-12"
+        style={{ background: `var(${theme.gradient})` }}
+      >
+        <span
+          className="flex size-12 items-center justify-center rounded-full"
+          style={{ background: theme.badge, color: theme.badgeForeground }}
+          aria-hidden
+        >
+          <Puzzle className="size-6" />
+        </span>
+        <h1 className="mt-5 text-3xl leading-[1.1] font-bold tracking-tight break-words md:text-4xl">
           {t("crosswordPageTitle")}
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-[1.6] text-foreground/80">{t("crosswordIntro")}</p>
+        <p className="mt-4 max-w-2xl text-base leading-[1.6] text-white/85">{t("crosswordIntro")}</p>
+        {puzzle && (
+          <div className="mt-5 border-t border-white/25 pt-3">
+            <span className="inline-flex items-center rounded-full bg-white/15 px-3 py-1 text-xs font-medium backdrop-blur-sm">
+              {t("categoryCardWordCount", { count: String(puzzle.words.length) })}
+            </span>
+          </div>
+        )}
       </div>
 
       <div className="rounded-3xl bg-card p-6 shadow-sm md:p-8">
@@ -259,15 +304,19 @@ export function CrosswordPage({ groups, onBack }: { groups: LemmaGroup[]; onBack
 
         {result && (
           <div
-            className={`mt-4 rounded-xl px-4 py-3 text-sm ${
+            className="mt-4 flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-medium"
+            style={
               allCorrect
-                ? "bg-[var(--mesh-sky-tint)] text-foreground"
-                : "bg-[oklch(0.9_0.08_25)] text-foreground"
-            }`}
+                ? { background: `var(${theme.tint})`, color: theme.badge }
+                : { background: "oklch(0.9 0.08 25)", color: "oklch(0.32 0.14 25)" }
+            }
           >
-            {allCorrect
-              ? t("crosswordAllCorrect", { total: String(total) })
-              : t("crosswordSomeWrong", { correct: String(correctWords), total: String(total) })}
+            {allCorrect && <Sparkles className="size-4 shrink-0" aria-hidden />}
+            <span>
+              {allCorrect
+                ? t("crosswordAllCorrect", { total: String(total) })
+                : t("crosswordSomeWrong", { correct: String(correctWords), total: String(total) })}
+            </span>
           </div>
         )}
       </div>

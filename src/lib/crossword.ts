@@ -28,6 +28,7 @@ export interface CrosswordCell {
   letter: string; // правильная буква (верхний регистр)
   number?: number; // номер клетки, если тут начинается слово
   primaryDirection: Direction; // по умолчанию курсор движется в эту сторону после ввода буквы
+  ownerNumber: number; // номер слова, которое первым заняло эту клетку — для цветовой раскраски (итерация 17)
 }
 
 export interface CrosswordWord {
@@ -253,6 +254,7 @@ export function buildCrossword(groups: LemmaGroup[], date: Date = new Date()): C
         letter: w.answer[i],
         number: startPoints.get(key),
         primaryDirection: w.direction,
+        ownerNumber: number,
       });
     }
   }
