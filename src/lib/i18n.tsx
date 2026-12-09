@@ -82,7 +82,21 @@ type StringKey =
   | "heroCtaBrowse"
   | "wordOfDayEyebrow"
   | "wordOfDayOpen"
-  | "categoryCardWordCount";
+  | "categoryCardWordCount"
+  | "crosswordNavLabel"
+  | "crosswordPageTitle"
+  | "crosswordIntro"
+  | "crosswordHintLabel"
+  | "crosswordHintAm"
+  | "crosswordHintRu"
+  | "crosswordHintDe"
+  | "crosswordAcross"
+  | "crosswordDown"
+  | "crosswordCheck"
+  | "crosswordClear"
+  | "crosswordAllCorrect"
+  | "crosswordSomeWrong"
+  | "crosswordUnavailable";
 
 const STRINGS: Record<UiLang, Record<StringKey, string>> = {
   ru: {
@@ -153,6 +167,21 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     wordOfDayEyebrow: "Слово дня",
     wordOfDayOpen: "Открыть в словаре →",
     categoryCardWordCount: "{count} слов",
+    crosswordNavLabel: "Кроссворд дня",
+    crosswordPageTitle: "Кроссворд дня",
+    crosswordIntro:
+      "Разгадайте немецкие слова по подсказке — переводу или описанию. Кроссворд собирается заново каждый день.",
+    crosswordHintLabel: "Подсказка:",
+    crosswordHintAm: "армянский",
+    crosswordHintRu: "русский",
+    crosswordHintDe: "нем. описание",
+    crosswordAcross: "По горизонтали",
+    crosswordDown: "По вертикали",
+    crosswordCheck: "Проверить",
+    crosswordClear: "Очистить",
+    crosswordAllCorrect: "Всё верно! Все {total} слов разгаданы правильно.",
+    crosswordSomeWrong: "Есть ошибки: верно {correct} из {total}. Неверные и пустые клетки подсвечены.",
+    crosswordUnavailable: "Кроссворд недоступен — попробуйте обновить страницу.",
   },
   de: {
     searchPlaceholder: "Wort eingeben…",
@@ -222,6 +251,21 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     wordOfDayEyebrow: "Wort des Tages",
     wordOfDayOpen: "Im Wörterbuch öffnen →",
     categoryCardWordCount: "{count} Wörter",
+    crosswordNavLabel: "Kreuzworträtsel des Tages",
+    crosswordPageTitle: "Kreuzworträtsel des Tages",
+    crosswordIntro:
+      "Erraten Sie die deutschen Wörter anhand eines Hinweises — einer Übersetzung oder Erklärung. Das Rätsel wird jeden Tag neu zusammengestellt.",
+    crosswordHintLabel: "Hinweis:",
+    crosswordHintAm: "Armenisch",
+    crosswordHintRu: "Russisch",
+    crosswordHintDe: "dt. Erklärung",
+    crosswordAcross: "Waagerecht",
+    crosswordDown: "Senkrecht",
+    crosswordCheck: "Prüfen",
+    crosswordClear: "Löschen",
+    crosswordAllCorrect: "Alles richtig! Alle {total} Wörter korrekt gelöst.",
+    crosswordSomeWrong: "Es gibt Fehler: {correct} von {total} richtig. Falsche und leere Felder sind markiert.",
+    crosswordUnavailable: "Rätsel nicht verfügbar — bitte Seite neu laden.",
   },
   am: {
     searchPlaceholder: "Մուտքագրեք բառը…",
@@ -291,6 +335,21 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     wordOfDayEyebrow: "Օրվա բառը",
     wordOfDayOpen: "Բացել բառարանում →",
     categoryCardWordCount: "{count} բառ",
+    crosswordNavLabel: "Օրվա խաչբառը",
+    crosswordPageTitle: "Օրվա խաչբառը",
+    crosswordIntro:
+      "Գուշակեք գերմաներեն բառերը հուշումով՝ թարգմանությամբ կամ բացատրությամբ։ Խաչբառը նորովի է կազմվում ամեն օր։",
+    crosswordHintLabel: "Հուշում՝",
+    crosswordHintAm: "հայերեն",
+    crosswordHintRu: "ռուսերեն",
+    crosswordHintDe: "գերմ. բացատրություն",
+    crosswordAcross: "Հորիզոնական",
+    crosswordDown: "Ուղղահայաց",
+    crosswordCheck: "Ստուգել",
+    crosswordClear: "Մաքրել",
+    crosswordAllCorrect: "Ամեն ինչ ճիշտ է։ Բոլոր {total} բառերը ճիշտ են լուծված։",
+    crosswordSomeWrong: "Կան սխալներ՝ ճիշտ է {correct}-ը {total}-ից։ Սխալ ու դատարկ վանդակները նշված են։",
+    crosswordUnavailable: "Խաչբառը հասանելի չէ․ փորձեք թարմացնել էջը։",
   },
 };
 

@@ -13,11 +13,13 @@ export function Sidebar({
   meaningCount,
   onHome,
   onOpenMethods,
+  onOpenCrossword,
 }: {
   wordCount: number;
   meaningCount: number;
   onHome: () => void;
   onOpenMethods: () => void;
+  onOpenCrossword: () => void;
 }) {
   const { lang, setLang, t } = useI18n();
   const { showRu, showAm, setShowRu, setShowAm } = useSettings();
@@ -93,14 +95,24 @@ export function Sidebar({
         </div>
       </div>
 
-      <button
-        type="button"
-        onClick={onOpenMethods}
-        className="flex items-center gap-2 rounded-lg bg-primary/8 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15"
-      >
-        {t("methodsNavLabel")}
-        <span aria-hidden>→</span>
-      </button>
+      <div className="flex flex-col gap-2">
+        <button
+          type="button"
+          onClick={onOpenCrossword}
+          className="flex items-center gap-2 rounded-lg bg-primary/8 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15"
+        >
+          {t("crosswordNavLabel")}
+          <span aria-hidden>→</span>
+        </button>
+        <button
+          type="button"
+          onClick={onOpenMethods}
+          className="flex items-center gap-2 rounded-lg bg-primary/8 px-3 py-2 text-left text-sm font-medium text-primary transition-colors hover:bg-primary/15"
+        >
+          {t("methodsNavLabel")}
+          <span aria-hidden>→</span>
+        </button>
+      </div>
     </aside>
   );
 }

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 
 import { CategoryCards } from "@/components/CategoryCards";
 import { CategoryList } from "@/components/CategoryList";
+import { CrosswordPage } from "@/components/CrosswordPage";
 import { Hero } from "@/components/Hero";
 import { MethodsPage } from "@/components/MethodsPage";
 import { NotFound } from "@/components/NotFound";
@@ -27,10 +28,12 @@ type Status =
   | { kind: "error"; message: string }
   | { kind: "ready"; index: SearchIndex; entries: WordEntry[] };
 
-type Page = "dictionary" | "methods";
+type Page = "dictionary" | "methods" | "crossword";
 
 function readPageFromHash(): Page {
-  return window.location.hash === "#methods" ? "methods" : "dictionary";
+  if (window.location.hash === "#methods") return "methods";
+  if (window.location.hash === "#crossword") return "crossword";
+  return "dictionary";
 }
 
 function AppContent() {
@@ -52,6 +55,10 @@ function AppContent() {
   const openMethods = () => {
     window.location.hash = "methods";
     setPage("methods");
+  };
+  const openCrossword = () => {
+    window.location.hash = "crossword";
+    setPage("crossword");
   };
   const closeMethods = () => {
     window.location.hash = "";
@@ -116,6 +123,10 @@ function AppContent() {
     return <MethodsPage onBack={closeMethods} />;
   }
 
+  if (page === "crossword") {
+    return <CrosswordPage groups={allGroups} onBack={closeMethods} />;
+  }
+
   return (
     <div className="flex min-h-screen flex-col md:flex-row">
       <Sidebar
@@ -123,6 +134,7 @@ function AppContent() {
         meaningCount={status.kind === "ready" ? status.entries.length : 0}
         onHome={goHome}
         onOpenMethods={openMethods}
+        onOpenCrossword={openCrossword}
       />
 
       <main className="flex-1 px-4 py-8 md:px-8">
