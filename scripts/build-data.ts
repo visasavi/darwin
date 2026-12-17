@@ -34,6 +34,8 @@ const ROOT = path.resolve(__dirname, "..");
 const SOURCE_PATH = path.join(ROOT, "data-source", "words.xlsx");
 const SAMPLE_IDS_PATH = path.join(ROOT, "data-source", "sample-ids.json");
 const CORRECTIONS_PATH = path.join(ROOT, "data-source", "corrections.json");
+// additions.json — новые значения, которых нет в таблице (вставляются после записи-ключа).
+const ADDITIONS_PATH = path.join(ROOT, "data-source", "additions.json");
 const OUTPUT_PATH = path.join(ROOT, "public", "data", "words.json");
 
 const FULL = process.argv.includes("--full");
@@ -323,10 +325,16 @@ function main() {
     ? JSON.parse(fs.readFileSync(CORRECTIONS_PATH, "utf-8"))
     : {};
 
+  const additions: Record<string, unknown> = fs.existsSync(ADDITIONS_PATH)
+    ? JSON.parse(fs.readFileSync(ADDITIONS_PATH, "utf-8"))
+    : {};
+
   const entries: WordEntry[] = [];
   for (const { row, rowNum } of selected) {
     const entry = buildEntry(row, rowNum);
-    if (entry) entries.push(applyCorrections(entry, corrections));
+    if (!entry) continue;
+    entries.push(applyCorrections(entry, corrections));
+    if (FULL) entries.push(...((additions[entry.id] as WordEntry[] | undefined) ?? []));
   }
 
   fs.mkdirSync(path.dirname(OUTPUT_PATH), { recursive: true });

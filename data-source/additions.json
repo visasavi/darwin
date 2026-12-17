@@ -1,0 +1,71 @@
+{
+  "_readme": "Новые значения, которых нет в words.xlsx. Ключ — ID записи, после которой вставить.",
+  "DE03014": [
+    {
+      "id": "DE08670",
+      "lemma": "Gehalt",
+      "homonym": "I",
+      "meaningNumber": "2",
+      "pos": "noun",
+      "posRaw": "Substantiv",
+      "level": {},
+      "de": {
+        "word": "Gehalt",
+        "article": "der",
+        "genus": "maskulin",
+        "genitive": "des Gehalt(e)s",
+        "plural": "die Gehalte",
+        "parts": [
+          {
+            "text": "der",
+            "kind": "article",
+            "gender": "der"
+          },
+          {
+            "text": "Gehalt",
+            "kind": "root"
+          }
+        ],
+        "pluralParts": [
+          {
+            "text": "die ",
+            "kind": "plural"
+          },
+          {
+            "text": "Gehalt",
+            "kind": "root"
+          },
+          {
+            "text": "e",
+            "kind": "plural"
+          }
+        ],
+        "transcription": "[ɡəˈhalt]"
+      },
+      "ru": {
+        "word": "содержание, идейное содержание (произведения)",
+        "domain": "искусство, литература"
+      },
+      "am": {
+        "word": "բովանդակություն, գաղափարական բովանդակություն (ստեղծագործության)",
+        "domain": "արվեստ, գրականություն",
+        "needsReview": false
+      },
+      "description": "gedanklicher, geistiger Inhalt eines Werkes, einer Aussage o. Ä.",
+      "examplesDe": [],
+      "collocations": [
+        {
+          "partner": "Werkes",
+          "partnerPos": "noun",
+          "text": "der ideelle, dichterische Gehalt eines Werkes, Gedichtes",
+          "lang": "de"
+        }
+      ],
+      "slug": "gehalt-i-2",
+      "source": {
+        "label": "DWDS: dwds.de/wb/Gehalt",
+        "url": "https://dwds.de/wb/Gehalt"
+      }
+    }
+  ]
+}

@@ -74,7 +74,7 @@ export function buildPluralParts(
   const word = match ? match[2] : pluralPhrase;
 
   const parts: WordPart[] = [];
-  if (pluralArticle) parts.push({ text: pluralArticle, kind: "plural" });
+  if (pluralArticle) parts.push({ text: `${pluralArticle} `, kind: "plural" });
 
   let i = 0;
   while (
