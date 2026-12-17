@@ -333,7 +333,8 @@ function main() {
   for (const { row, rowNum } of selected) {
     const entry = buildEntry(row, rowNum);
     if (!entry) continue;
-    entries.push(applyCorrections(entry, corrections));
+    // "_remove": true — значение убрано автором словаря.
+    if (!corrections[entry.id]?._remove) entries.push(applyCorrections(entry, corrections));
     if (FULL) entries.push(...((additions[entry.id] as WordEntry[] | undefined) ?? []));
   }
 

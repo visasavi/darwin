@@ -67,5 +67,58 @@
         "url": "https://dwds.de/wb/Gehalt"
       }
     }
+  ],
+  "DE00164": [
+    {
+      "id": "DE08671",
+      "lemma": "abzahlen",
+      "meaningNumber": "1",
+      "pos": "verb",
+      "posRaw": "Verb",
+      "level": {},
+      "de": {
+        "word": "abzahlen",
+        "parts": [
+          {
+            "text": "ab",
+            "kind": "prefix-sep"
+          },
+          {
+            "text": "zahlen",
+            "kind": "root"
+          }
+        ],
+        "transcription": "[ˈapt͡saːlən]",
+        "verb": {
+          "present": "zahlt ab",
+          "preterite": "zahlte ab",
+          "participle": "hat abgezahlt",
+          "auxiliary": "haben",
+          "separablePrefix": "ab",
+          "separable": true,
+          "government": "+Akk (etw.)"
+        }
+      },
+      "ru": {
+        "word": "выплачивать в рассрочку",
+        "domain": "финансы"
+      },
+      "am": {
+        "word": "մասնավճարներով մարել",
+        "domain": "ֆինանսներ",
+        "needsReview": false
+      },
+      "description": "etw. in Raten bezahlen",
+      "examplesDe": [],
+      "collocations": [
+        {
+          "partner": "Kredit",
+          "partnerPos": "noun",
+          "text": "einen Kredit, Schulden abzahlen",
+          "lang": "de"
+        }
+      ],
+      "slug": "abzahlen-1"
+    }
   ]
 }
