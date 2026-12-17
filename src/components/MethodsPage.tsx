@@ -146,7 +146,7 @@ const GERMAN_SOURCES = [
 export function MethodsPage({ onBack }: { onBack: () => void }) {
   const { t, lang } = useI18n();
   const c = METHODS_CONTENT[lang];
-  const stats = [lang === "de" ? "3.445" : "3 445", lang === "de" ? "8.669" : "8 669", "86 %", "34 %"];
+  const stats = [lang === "de" ? "3.445" : "3 445", lang === "de" ? "8.669" : "8 669", "95 %", "34 %"];
 
   return (
     <div className="mx-auto max-w-4xl space-y-6 p-4">

@@ -100,7 +100,7 @@ export const METHODS_CONTENT: Record<UiLang, MethodsContent> = {
       stats: [
         "лемм (заголовочных слов)",
         "отдельных значений",
-        "значений с немецким примером",
+        "значений с примером-предложением или коллокацией",
         "значений с уровнем A1–B1",
       ],
     },
@@ -218,7 +218,7 @@ export const METHODS_CONTENT: Record<UiLang, MethodsContent> = {
       stats: [
         "Lemmata (Stichwörter)",
         "einzelne Bedeutungen",
-        "der Bedeutungen mit deutschem Beispiel",
+        "der Bedeutungen mit Beispielsatz oder Kollokation",
         "der Bedeutungen mit Niveau A1–B1",
       ],
     },
@@ -335,7 +335,7 @@ export const METHODS_CONTENT: Record<UiLang, MethodsContent> = {
       stats: [
         "գլխաբառ",
         "առանձին իմաստ",
-        "իմաստներ՝ գերմաներեն օրինակով",
+        "իմաստներ՝ օրինակ նախադասությամբ կամ բառակապակցությամբ",
         "իմաստներ՝ A1–B1 մակարդակով",
       ],
     },
