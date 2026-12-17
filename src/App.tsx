@@ -21,7 +21,7 @@ import { meshStyle } from "@/lib/meshGradients";
 import { search as runSearch, type SearchIndex } from "@/lib/search";
 import { SettingsProvider } from "@/lib/settings";
 import { wordOfDayIndex } from "@/lib/wordOfDay";
-import type { WordEntry } from "@/types";
+import type { CefrLevel, WordEntry } from "@/types";
 
 type Status =
   | { kind: "loading" }
@@ -105,6 +105,16 @@ function AppContent() {
     return map;
   }, [status]);
 
+  const levelByLemma = useMemo(() => {
+    const map = new Map<string, CefrLevel>();
+    if (status.kind === "ready") {
+      for (const entry of status.entries) {
+        if (entry.level.display) map.set(entry.lemma, entry.level.display);
+      }
+    }
+    return map;
+  }, [status]);
+
   const wordOfDayGroup = useMemo(() => {
     if (allGroups.length === 0) return undefined;
     return allGroups[wordOfDayIndex(allGroups.length)];
@@ -147,6 +157,7 @@ function AppContent() {
                 tag={categoryFilter}
                 lemmas={activeCategoryWords}
                 articleByLemma={articleByLemma}
+                levelByLemma={levelByLemma}
                 getGroup={(lemma) => groupByLemmaMap.get(lemma)}
                 onClose={() => setCategoryFilter(null)}
                 tint={activeCategoryTint}

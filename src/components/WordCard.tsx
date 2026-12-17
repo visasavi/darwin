@@ -15,6 +15,7 @@ import type { ReactNode } from "react";
 import { AudioButton } from "@/components/AudioButton";
 import { CollocationList } from "@/components/CollocationList";
 import { ExampleList } from "@/components/ExampleList";
+import { Government } from "@/components/Government";
 import { LevelBadge } from "@/components/LevelBadge";
 import { PartsLegend } from "@/components/PartsLegend";
 import { Card, CardContent } from "@/components/ui/card";
@@ -22,10 +23,12 @@ import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { TranslationRow } from "@/components/TranslationRow";
 import { WordParts } from "@/components/WordParts";
+import { categoryLabel } from "@/lib/categories";
 import type { LemmaGroup } from "@/lib/groupEntries";
 import { groupMeanings } from "@/lib/groupMeanings";
 import { useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
+import { fitWord } from "@/lib/typography";
 import type { WordEntry } from "@/types";
 
 // Акцентный заголовок раздела (переводы/описание/примеры/коллокации/доп.
@@ -65,9 +68,6 @@ function GrammarLine({ entry }: { entry: WordEntry }) {
   const { t } = useI18n();
   const bits: string[] = [];
   if (entry.de.genitive) bits.push(`${t("genitiveLabel")} ${entry.de.genitive}`);
-  if (entry.de.verb?.present) bits.push(`Präsens: ${entry.de.verb.present}`);
-  if (entry.de.verb?.preterite) bits.push(`Präteritum: ${entry.de.verb.preterite}`);
-  if (entry.de.verb?.participle) bits.push(`Partizip II: ${entry.de.verb.participle}`);
   if (entry.de.adjective?.comparative) {
     bits.push(
       `Komparativ: ${entry.de.adjective.comparative}` +
@@ -76,6 +76,36 @@ function GrammarLine({ entry }: { entry: WordEntry }) {
   }
   if (bits.length === 0) return null;
   return <div className="text-xs text-muted-foreground">{bits.join(" · ")}</div>;
+}
+
+// Формы глагола — отдельный блок вместо мелкой серой строки (итерация 20).
+// Управление (Akk/Dat/предлоги) зависит от значения, поэтому показывается не
+// здесь, а у каждого значения — см. SenseItem.
+function VerbForms({ entry }: { entry: WordEntry }) {
+  const { t } = useI18n();
+  const verb = entry.de.verb;
+  if (!verb) return null;
+  const forms = [
+    ["Präsens", verb.present],
+    ["Präteritum", verb.preterite],
+    ["Perfekt", verb.participle],
+  ].filter(([, form]) => form);
+  if (forms.length === 0) return null;
+
+  return (
+    <div className="space-y-2">
+      <SectionLabel accent="var(--accent-collocations)">{t("sectionGrammar")}</SectionLabel>
+      <dl lang="de" className="flex flex-wrap gap-2">
+        {forms.map(([label, form]) => (
+          <div key={label} className="rounded-lg bg-secondary px-3 py-1.5">
+            <dt className="text-xs text-muted-foreground">{label}</dt>
+            <dd className="text-sm font-medium">{form}</dd>
+          </div>
+        ))}
+      </dl>
+      <p className="text-xs text-muted-foreground">{t("governmentAbbreviations")}</p>
+    </div>
+  );
 }
 
 function uniqueNonEmpty(values: (string | undefined)[]): string[] {
@@ -131,14 +161,9 @@ function SenseItem({
         {sense.description}
         {sense.note && <span className="text-muted-foreground"> — {sense.note}</span>}
       </div>
+      <Government entry={sense} />
       {(showRu && sense.ru.word) || (showAm && sense.am.word) ? (
         <div className="flex flex-wrap gap-x-3 gap-y-0.5 pl-3 text-sm text-muted-foreground">
-          {showRu && sense.ru.word && (
-            <span className="flex items-center gap-1">
-              RU: {sense.ru.word}
-              <AudioButton entry={sense} lang="ru" />
-            </span>
-          )}
           {showAm && sense.am.word && (
             <span className="flex items-center gap-1">
               AM:{" "}
@@ -155,6 +180,12 @@ function SenseItem({
               <AudioButton entry={sense} lang="am" />
             </span>
           )}
+          {showRu && sense.ru.word && (
+            <span className="flex items-center gap-1">
+              RU: {sense.ru.word}
+              <AudioButton entry={sense} lang="ru" />
+            </span>
+          )}
         </div>
       ) : null}
     </li>
@@ -168,7 +199,7 @@ function MeaningGroupBlock({
   group: ReturnType<typeof groupMeanings>[number];
   numberLabel?: string; // "1", "2"… — показывается, только если значений больше одного
 }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
   const { showRu, showAm } = useSettings();
   const { senses, examples, collocations } = group;
 
@@ -194,27 +225,21 @@ function MeaningGroupBlock({
   return (
     <div className="space-y-5 lg:grid lg:grid-cols-2 lg:gap-x-10 lg:gap-y-0 lg:space-y-0">
       {numberLabel && (
-        <div className="lg:col-span-2 flex items-center gap-2.5">
+        <div className="flex items-center gap-2.5 lg:col-span-2 lg:mb-4">
           <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary text-sm font-medium text-primary-foreground">
             {numberLabel}
           </span>
           {primary.pos !== "other" && (
             <span className="text-sm text-muted-foreground">{POS_LABEL[primary.pos]}</span>
           )}
-          <LevelBadge level={primary.level} />
         </div>
       )}
 
       {/* Левая колонка: переводы + описание + доп. сведения */}
       <div className="space-y-5">
         <div className="space-y-2.5">
-          {!numberLabel && (
-            <div className="flex items-center gap-2">
-              {primary.pos !== "other" && (
-                <span className="text-sm text-muted-foreground">{POS_LABEL[primary.pos]}</span>
-              )}
-              <LevelBadge level={primary.level} />
-            </div>
+          {!numberLabel && primary.pos !== "other" && (
+            <div className="text-sm text-muted-foreground">{POS_LABEL[primary.pos]}</div>
           )}
           <SectionLabel accent="var(--accent-translations)">{t("sectionTranslations")}</SectionLabel>
 
@@ -236,6 +261,8 @@ function MeaningGroupBlock({
             }
           />
         </div>
+
+        {primary.pos === "verb" && <VerbForms entry={primary} />}
 
         <Separator />
 
@@ -262,7 +289,7 @@ function MeaningGroupBlock({
               {extraNotes.map((note) => (
                 <div key={note}>{note}</div>
               ))}
-              {tags.length > 0 && <div>{t("topicLabel")} {tags.join(", ")}</div>}
+              {tags.length > 0 && <div>{t("topicLabel")} {tags.map((tag) => categoryLabel(tag, lang)).join(", ")}</div>}
             </div>
           </>
         )}
@@ -300,9 +327,13 @@ export function WordCard({ group }: { group: LemmaGroup }) {
   return (
     <Card className="[--card-spacing:--spacing(6)]">
       <CardContent className="space-y-5">
-        <h2 className="text-3xl font-semibold">
-          <WordParts parts={headerEntry.de.parts ?? [{ text: lemma, kind: "root" }]} />
-        </h2>
+        <div className="@container flex flex-wrap items-center gap-x-4 gap-y-2">
+          <h2 className="font-semibold" style={{ fontSize: fitWord(headerEntry.de.word, 1.875) }}>
+            <WordParts parts={headerEntry.de.parts ?? [{ text: lemma, kind: "root" }]} />
+          </h2>
+          {/* Уровень один на всё слово: в таблице он не различается по значениям */}
+          <LevelBadge level={headerEntry.level} />
+        </div>
 
         <Separator />
 

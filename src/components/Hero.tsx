@@ -6,8 +6,11 @@
 // Итерация 14 (правка): убраны декоративные фигурные скобки вокруг подсветки
 // (читались как лишние кавычки); плашки статистики — со светлой заливкой
 // вместо рамки (пункт 4 правок: избегать обводки у мелких UI-элементов).
+// Итерация 20: слова заголовка никогда не рвутся — вместо hyphens-auto размер
+// шрифта подгоняется под самое длинное слово (fitWord).
 
 import { useI18n } from "@/lib/i18n";
+import { fitWord } from "@/lib/typography";
 
 function StatTile({ value, label }: { value: string; label: string }) {
   return (
@@ -31,17 +34,25 @@ export function Hero({
   const numberFormat = new Intl.NumberFormat(lang === "am" ? "hy" : lang === "de" ? "de" : "ru");
 
   return (
-    <div>
+    <div className="@container">
       <div className="text-xs leading-[1.3] font-semibold tracking-wide text-muted-foreground">
         {t("heroEyebrow")}
       </div>
       <h1
-        lang={lang}
-        className="mt-3 text-4xl leading-[1.05] font-bold tracking-tight break-words hyphens-auto text-foreground md:text-6xl lg:text-5xl xl:text-6xl"
+        className="mt-3 font-bold tracking-tight text-foreground"
       >
-        {t("heroHeadlineBold")}
-        <br />
-        <span className="text-[var(--accent)]">{t("heroHeadlineLight")}</span>
+        <span
+          className="block leading-[1.2] whitespace-nowrap"
+          style={{ fontSize: fitWord(t("heroHeadlineBold"), 3.4, true) }}
+        >
+          {t("heroHeadlineBold")}
+        </span>
+        <span
+          className="mt-1 block leading-[1.05] text-[var(--accent)]"
+          style={{ fontSize: fitWord(t("heroHeadlineLight"), 3.4) }}
+        >
+          {t("heroHeadlineLight")}
+        </span>
       </h1>
       <p className="mt-5 max-w-xl text-base leading-[1.6] text-foreground/70 md:text-lg">
         {t("heroSubtitle")}

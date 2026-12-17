@@ -5,17 +5,18 @@
 // доц. Савоян Гаяне): сравнение DWDS, PONS и армянских словарей по теме
 // «Труд и общество» и принципы построения собственного словаря на этой основе.
 //
-// Текст страницы сознательно не переведён на DE/AM (в отличие от остального
-// интерфейса) — это развёрнутое описание методологии и список литературы,
-// где библиографические записи в любом случае остаются на языке оригинала
-// (как и переводы страница не нужна для разового чтения). Переведён только
-// пункт меню, ведущий сюда (см. i18n.tsx, ключ methodsNavLabel).
+// Тексты на DE/RU/AM лежат в src/lib/methodsContent.tsx (итерация 20: раньше
+// страница была только на русском, без выбора языка). Библиографические записи
+// остаются на языке оригинала.
 
 import { ChevronDown } from "lucide-react";
 import { useState } from "react";
 
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible";
+import { LangSwitcher } from "@/components/LangSwitcher";
 import { useI18n } from "@/lib/i18n";
+import { METHODS_CONTENT } from "@/lib/methodsContent";
+import { fitWord } from "@/lib/typography";
 
 function Section({
   accent,
@@ -36,7 +37,14 @@ function Section({
       >
         {eyebrow}
       </div>
-      <h2 className="mt-1 text-2xl font-bold tracking-tight break-words md:text-3xl">{title}</h2>
+      <div className="@container mt-1">
+        <h2
+          className="leading-[1.2] font-bold tracking-tight"
+          style={{ fontSize: fitWord(title, 1.875) }}
+        >
+          {title}
+        </h2>
+      </div>
       <div className="mt-4 space-y-3 text-[15px] leading-[1.6] text-foreground/85">{children}</div>
     </section>
   );
@@ -74,14 +82,15 @@ function BiblioGroup({ title, items }: { title: string; items: string[] }) {
   );
 }
 
-const PROBLEM_GROUPS: { tag: string; problem: string; lemmas: string } [] = [
-  { tag: "A", problem: "Многозначность частотных слов", lemmas: "Arbeit, Stelle, Job, Leistung, Gesellschaft, Betrieb" },
-  { tag: "B", problem: "Омонимия с разным родом", lemmas: "Gehalt, Steuer" },
-  { tag: "C", problem: "Культурно-специфичные реалии", lemmas: "Kurzarbeit, Minijob, Jobcenter, Elternzeit, Betriebsrat, Tarifvertrag, Ehrenamt, Hartz IV" },
-  { tag: "D", problem: "Новая лексика", lemmas: "Homeoffice, Fachkräftemangel, Mindestlohn" },
-  { tag: "E", problem: "Юридическая и административная речь", lemmas: "Kündigung, Kündigungsschutz, Arbeitsvertrag, Antrag, Behörde, Amt" },
-  { tag: "F", problem: "Потенциальные «ложные друзья»", lemmas: "Rente, Prämie, Kur" },
-  { tag: "G", problem: "Базовые понятия общества", lemmas: "Gewerkschaft, Integration" },
+// Леммы групп A–G; названия групп переведены в methodsContent.tsx.
+const PROBLEM_LEMMAS = [
+  "Arbeit, Stelle, Job, Leistung, Gesellschaft, Betrieb",
+  "Gehalt, Steuer",
+  "Kurzarbeit, Minijob, Jobcenter, Elternzeit, Betriebsrat, Tarifvertrag, Ehrenamt, Hartz IV",
+  "Homeoffice, Fachkräftemangel, Mindestlohn",
+  "Kündigung, Kündigungsschutz, Arbeitsvertrag, Antrag, Behörde, Amt",
+  "Rente, Prämie, Kur",
+  "Gewerkschaft, Integration",
 ];
 
 const ARMENIAN_SOURCES = [
@@ -135,165 +144,121 @@ const GERMAN_SOURCES = [
 ];
 
 export function MethodsPage({ onBack }: { onBack: () => void }) {
-  const { t } = useI18n();
+  const { t, lang } = useI18n();
+  const c = METHODS_CONTENT[lang];
+  const stats = [lang === "de" ? "3.445" : "3 445", lang === "de" ? "8.669" : "8 669", "86 %", "34 %"];
 
   return (
-    <div className="mx-auto max-w-4xl space-y-6">
-      <button
-        type="button"
-        onClick={onBack}
-        className="text-sm text-muted-foreground hover:text-foreground"
-      >
-        {t("backToDictionary")}
-      </button>
-
-      <div className="rounded-3xl bg-card p-8 shadow-sm md:p-12">
-        <div className="text-xs leading-[1.3] font-semibold tracking-wide text-primary">
-          Методы и источники
-        </div>
-        <h1 className="mt-3 text-3xl leading-[1.1] font-bold tracking-tight break-words md:text-5xl">
-          Как и из чего
-          <br />
-          <span className="font-normal text-muted-foreground">сделан этот словарь</span>
-        </h1>
-        <p className="mt-5 max-w-2xl text-base leading-[1.6] text-foreground/80">
-          Этот словарь — практическая часть моей магистерской диссертации «Сопоставительный
-          анализ лексики по теме «Труд и общество» в онлайн-словарях немецкого, армянского и
-          русского языков» (Ереванский государственный университет, магистерская программа
-          «Межкультурная коммуникация (немецкий язык)», научный руководитель — доц. Гаяне
-          Савоян, 2027). На этой странице — то же самое, но без академического формата: что я
-          сравнивала, что нашла и как это определило принципы сборки словаря.
-        </p>
+    <div className="mx-auto max-w-4xl space-y-6 p-4">
+      <div className="flex items-center justify-between gap-4">
+        <button
+          type="button"
+          onClick={onBack}
+          className="text-left text-sm text-muted-foreground hover:text-foreground"
+        >
+          {t("backToDictionary")}
+        </button>
+        <LangSwitcher />
       </div>
 
-      <Section accent="var(--accent-translations)" eyebrow="Зачем" title="Почему именно эта тема и эти языки">
-        <p>
-          «Труд и общество» — это лексика о работе, трудовых отношениях, социальном обеспечении,
-          институтах и устройстве общества: от повседневных Arbeit и Job до специфических
-          Kurzarbeit, Jobcenter или Hartz IV. Мир труда сейчас быстро меняется (Arbeit 4.0, New
-          Work, Homeoffice), и вместе с ним — язык, которым об этом говорят.
-        </p>
-        <p>
-          Немецко-армянская пара была выбрана из-за явного пробела: актуального немецко-армянского
-          словаря для этой темы не существует, а два ранее изданных словаря (1889 и 1976 годов)
-          физически не могут содержать современную лексику труда — она появилась значительно
-          позже. Поэтому армяноязычные пользователи сейчас чаще всего идут через русский язык как
-          язык-посредник — а значит, ошибка в немецко-русском словаре по пути удваивается при
-          переносе в армянский.
-        </p>
-      </Section>
-
-      <Section accent="var(--accent-description)" eyebrow="Шаг 1" title="Сравнение трёх словарей на 30 леммах">
-        <p>
-          Сравнивались три ресурса, которыми реально может пользоваться армяноязычный читатель
-          уже сегодня: <strong>DWDS</strong> (одноязычный немецкий — эталон значений),{" "}
-          <strong>PONS Deutsch–Russisch</strong> (словарь-посредник) и{" "}
-          <strong>немецко-армянский словарь Л. Торосяна (2018)</strong>, доступный на портале
-          Nayiri. Методика — по Хартманну (R. R. K. Hartmann): около 30 статей сравниваются по
-          одним и тем же критериям. В отличие от Хартманна, 30 лемм выбраны не по алфавиту, а
-          целенаправленно — по семи типам лексикографических проблем:
-        </p>
-        <div className="overflow-x-auto">
-          <table className="w-full text-sm">
-            <tbody>
-              {PROBLEM_GROUPS.map((g) => (
-                <tr key={g.tag} className="border-b border-border/50 align-top">
-                  <td className="py-1.5 pr-3 font-semibold text-muted-foreground">{g.tag}</td>
-                  <td className="py-1.5 pr-3 whitespace-nowrap">{g.problem}</td>
-                  <td className="py-1.5 text-foreground/70 italic">{g.lemmas}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
+      <div className="rounded-3xl bg-card p-6 shadow-sm md:p-12">
+        <div className="@container">
+          <div className="text-xs leading-[1.3] font-semibold tracking-wide text-primary">
+            {c.eyebrow}
+          </div>
+          <h1
+            className="mt-3 leading-[1.1] font-bold tracking-tight"
+            style={{ fontSize: fitWord(c.headline.join(" "), 2.8) }}
+          >
+            {c.headline[0]}
+            <br />
+            <span className="font-normal text-muted-foreground">{c.headline[1]}</span>
+          </h1>
+          <p className="mt-5 max-w-2xl text-base leading-[1.6] text-foreground/80">{c.intro}</p>
         </div>
-        <p>
-          Для каждой леммы во всех трёх словарях оценивались шесть параметров: есть ли лемма
-          вообще (охват), сколько у неё значений и как они разделены, даны ли грамматические
-          формы и отделены ли омонимы, какой тип эквивалента предложен (полный / частичный /
-          нулевой), есть ли стилистические и тематические пометы, есть ли примеры и коллокации.
-        </p>
-        <p>
-          Сравнение показало: тематического немецко-армянского словаря по труду и обществу
-          практически не существует. Словарь Л. Торосяна (2018) — заслуженно основной
-          современный немецко-армянский словарь общего назначения, им действительно пользуются; но
-          он общего назначения и по формату даёт эквиваленты без разделения значений и примеров, а
-          PONS как посредник неизбежно теряет часть нюансов при переводе через третий язык. Это и
-          определило саму задачу: не ещё один словарь общего назначения, а тематический, с
-          разделением значений, примерами и отметкой уровня сложности для каждого слова.
-        </p>
+      </div>
+
+      <Section accent="var(--accent-translations)" eyebrow={c.why.eyebrow} title={c.why.title}>
+        {c.why.paragraphs.map((text) => (
+          <p key={text}>{text}</p>
+        ))}
       </Section>
 
-      <Section accent="var(--accent-examples)" eyebrow="Шаг 2" title="Как собирался словник — в три этапа">
+      <Section
+        accent="var(--accent-description)"
+        eyebrow={c.comparison.eyebrow}
+        title={c.comparison.title}
+      >
+        <p>{c.comparison.intro}</p>
+        <dl className="text-sm">
+          {PROBLEM_LEMMAS.map((lemmas, i) => (
+            <div
+              key={lemmas}
+              className="grid grid-cols-[1.5rem_1fr] gap-x-2 border-b border-border/50 py-1.5 sm:grid-cols-[1.5rem_2fr_3fr]"
+            >
+              <span className="font-semibold text-muted-foreground">{"ABCDEFG"[i]}</span>
+              <dt>{c.comparison.problems[i]}</dt>
+              <dd lang="de" className="col-start-2 text-foreground/70 italic sm:col-start-3">
+                {lemmas}
+              </dd>
+            </div>
+          ))}
+        </dl>
+        <p>{c.comparison.criteria}</p>
+        <p>{c.comparison.result}</p>
+      </Section>
+
+      <Section
+        accent="var(--accent-examples)"
+        eyebrow={c.collection.eyebrow}
+        title={c.collection.title}
+      >
         <ol className="list-decimal space-y-2 pl-5">
-          <li>
-            <strong>Сбор примеров из живых текстов.</strong> Основа словника собиралась на
-            протяжении всей магистратуры: слова темы выписывались при чтении немецкой прессы (Der
-            Spiegel, ZEIT Wissen, Deutsche Welle), на занятиях по немецкому и в немецкоязычных
-            публикациях в соцсетях. Я применяла классическую лексикографическую эксцерпцию.
-          </li>
-          <li>
-            <strong>Сверка со словниками уровней.</strong> Собранный список сверен со словниками
-            Goethe-Institut для уровней A1, A2 и B1, со словником Deutsch-Test für Zuwanderer и с
-            учебниками серии <em>treffend!</em> — это закрыло пробелы в базовой лексике
-            (<em>Urlaub, Gehalt</em> и т. п.) и дало отметки уровня CEFR; там, где уровня по
-            Goethe-Institut нет, запасным источником взят словарь Netzverb.
-          </li>
-          <li>
-            <strong>Проверка и расширение через DWDS.</strong> Весь массив проверен по DWDS: для
-            каждого значения взяты определение, грамматика, тематическая помета и частотный
-            класс; добавлены тематически смежные производные и сложные слова.
-          </li>
+          {c.collection.steps.map((step, i) => (
+            <li key={i}>{step}</li>
+          ))}
         </ol>
         <div className="mt-2 flex flex-wrap gap-3">
-          <StatBlock value="3 445" label="лемм (заголовочных слов)" />
-          <StatBlock value="8 669" label="отдельных значений" />
-          <StatBlock value="86 %" label="значений с немецким примером" />
-          <StatBlock value="34 %" label="значений с уровнем A1–B1" />
+          {c.collection.stats.map((label, i) => (
+            <StatBlock key={label} value={stats[i]} label={label} />
+          ))}
         </div>
       </Section>
 
-      <Section accent="var(--accent-collocations)" eyebrow="Шаг 3" title="Принцип сборки статьи: одна строка — одно значение">
-        <p>
-          Главный вывод из сравнения словарей (Шаг 1) — путаница у пользователя чаще всего
-          возникает из-за неразличённых значений под одним переводом (как у <em>Job</em> в PONS).
-          Поэтому в основе словаря простое правило: <strong>одна строка данных = одно значение</strong>.
-          У каждого значения свой порядковый номер, грамматические пометы, краткое немецкое
-          толкование, русский и армянский эквиваленты, пример и коллокации (если есть) и уровень
-          по CEFR.
-        </p>
-        <p>
-          Данные и интерфейс разделены: одни и те же записи сайт сам собирает в разные
-          представления — карточку слова, превью категории, подсказку в поиске.
-        </p>
+      <Section accent="var(--accent-collocations)" eyebrow={c.entry.eyebrow} title={c.entry.title}>
+        <p>{c.entry.rule}</p>
+        <p>{c.entry.views}</p>
       </Section>
 
-      <Section accent="var(--accent-extra)" eyebrow="Шаг 4" title="Как определялись армянские эквиваленты">
-        <p>Для пары немецкий–армянский нет ни актуального словаря, ни параллельного корпуса, поэтому каждый эквивалент проходил несколько шагов проверки:</p>
+      <Section
+        accent="var(--accent-extra)"
+        eyebrow={c.equivalents.eyebrow}
+        title={c.equivalents.title}
+      >
+        <p>{c.equivalents.intro}</p>
         <ol className="list-decimal space-y-1.5 pl-5">
-          <li>отправная точка — немецкое значение по DWDS, отдельно для каждого значения;</li>
-          <li>русский эквивалент — по PONS и Netzverb, сверен с немецким значением;</li>
-          <li>армянский эквивалент — по немецко-армянским словарям на Nayiri, с проверкой на актуальность;</li>
-          <li>для юридических и административных терминов — Трудовой кодекс Республики Армения как источник устоявшейся терминологии;</li>
-          <li>если устоявшегося эквивалента нет — даётся описательный эквивалент или пояснение, а не вводящий в заблуждение перевод.</li>
+          {c.equivalents.steps.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
         </ol>
       </Section>
 
-      <Section accent="var(--accent-translations)" eyebrow="Источники" title="Библиография">
-        <p className="text-sm text-muted-foreground">
-          Полный список источников из диссертации, по языкам (как в оригинале). Разверните группу,
-          чтобы увидеть список.
-        </p>
+      <Section
+        accent="var(--accent-translations)"
+        eyebrow={c.sources.eyebrow}
+        title={c.sources.title}
+      >
+        <p className="text-sm text-muted-foreground">{c.sources.intro}</p>
         <div className="mt-2 space-y-1">
-          <BiblioGroup title="Армянские источники" items={ARMENIAN_SOURCES} />
-          <BiblioGroup title="Источники на английском (теория лексикографии)" items={ENGLISH_SOURCES} />
-          <BiblioGroup title="Источники на русском" items={RUSSIAN_SOURCES} />
-          <BiblioGroup title="Источники на немецком" items={GERMAN_SOURCES} />
+          <BiblioGroup title={c.sources.groups.am} items={ARMENIAN_SOURCES} />
+          <BiblioGroup title={c.sources.groups.en} items={ENGLISH_SOURCES} />
+          <BiblioGroup title={c.sources.groups.ru} items={RUSSIAN_SOURCES} />
+          <BiblioGroup title={c.sources.groups.de} items={GERMAN_SOURCES} />
         </div>
       </Section>
 
       <div className="rounded-3xl bg-card p-6 text-sm text-muted-foreground shadow-sm md:p-8">
-        Автор словаря — Саргсян Виктория. Ереванский государственный университет, факультет
-        европейских языков и коммуникации, межкультурная коммуникация (немецкий) 2026.
+        {c.author}
       </div>
     </div>
   );

@@ -24,6 +24,7 @@ import {
 
 import { categoryDescription, categoryLabel, type Category } from "@/lib/categories";
 import { useI18n } from "@/lib/i18n";
+import { fitWord } from "@/lib/typography";
 import { meshStyle } from "@/lib/meshGradients";
 
 const CATEGORY_ICON: Record<string, LucideIcon> = {
@@ -73,9 +74,14 @@ function CategoryCard({
         <Icon className="size-5" />
       </span>
 
-      <h3 lang={lang} className="mt-5 text-3xl font-bold break-words hyphens-auto tracking-tight capitalize">
-        {categoryLabel(category.tag, lang)}
-      </h3>
+      <div className="@container mt-5 w-full">
+        <h3
+          className="leading-[1.2] font-bold tracking-tight capitalize"
+          style={{ fontSize: fitWord(categoryLabel(category.tag, lang), 1.875) }}
+        >
+          {categoryLabel(category.tag, lang)}
+        </h3>
+      </div>
 
       {description && <p className="mt-3 text-sm leading-[1.6] text-white/85">{description}</p>}
 

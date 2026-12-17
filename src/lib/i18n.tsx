@@ -12,8 +12,8 @@ export type UiLang = "de" | "ru" | "am";
 
 export const UI_LANGS: { lang: UiLang; flag: string; label: string }[] = [
   { lang: "de", flag: "🇩🇪", label: "Deutsch" },
-  { lang: "ru", flag: "🇷🇺", label: "Русский" },
   { lang: "am", flag: "🇦🇲", label: "Հայերեն" },
+  { lang: "ru", flag: "🇷🇺", label: "Русский" },
 ];
 
 type StringKey =
@@ -40,6 +40,16 @@ type StringKey =
   | "topicLabel"
   | "needsReviewTooltip"
   | "levelSourceTooltip"
+  | "levelLabel"
+  | "levelAboveB1"
+  | "levelAboveB1Tooltip"
+  | "sectionGrammar"
+  | "governmentLabel"
+  | "governmentAbbreviations"
+  | "caseAkk"
+  | "caseDat"
+  | "caseGen"
+  | "caseNom"
   | "articleDer"
   | "articleDie"
   | "articleDas"
@@ -123,6 +133,16 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     topicLabel: "Тема:",
     needsReviewTooltip: "Перевод требует проверки",
     levelSourceTooltip: "Источник уровня: {source}",
+    levelLabel: "Уровень {level}",
+    levelAboveB1: "выше B1",
+    levelAboveB1Tooltip: "Слова нет в списках Goethe-Zertifikat A1–B1",
+    sectionGrammar: "Грамматика",
+    governmentLabel: "Управление:",
+    governmentAbbreviations: "etw. = etwas (что-л.) · jmdn. = jemanden (кого-л., Akk) · jmdm. = jemandem (кому-л., Dat)",
+    caseAkk: "Akkusativ, винительный падеж",
+    caseDat: "Dativ, дательный падеж",
+    caseGen: "Genitiv, родительный падеж",
+    caseNom: "Nominativ, именительный падеж",
     articleDer: "der: мужской род",
     articleDie: "die: женский род",
     articleDas: "das: средний род",
@@ -156,7 +176,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     methodsNavLabel: "Методы и источники",
     backToDictionary: "← Назад к словарю",
     heroEyebrow: "Словарь",
-    heroHeadlineBold: "Немецко-армянский",
+    heroHeadlineBold: "Немецко-армянско-русский",
     heroHeadlineLight: "словарь труда и общества",
     heroSubtitle:
       "Делаю словарь на основе своей магистерской диссертации: сравниваю, как лексику темы «Труд и общество» подают DWDS, PONS и армянские словари, и дополняю тем, чего не хватало в армянских словарях, — примерами, коллокациями и уровнем по Goethe-Zertifikat.",
@@ -207,6 +227,16 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     topicLabel: "Thema:",
     needsReviewTooltip: "Übersetzung muss geprüft werden",
     levelSourceTooltip: "Niveauquelle: {source}",
+    levelLabel: "Niveau {level}",
+    levelAboveB1: "über B1",
+    levelAboveB1Tooltip: "Das Wort steht nicht in den Goethe-Listen A1–B1",
+    sectionGrammar: "Grammatik",
+    governmentLabel: "Rektion:",
+    governmentAbbreviations: "etw. = etwas · jmdn. = jemanden (Akk) · jmdm. = jemandem (Dat)",
+    caseAkk: "Akkusativ",
+    caseDat: "Dativ",
+    caseGen: "Genitiv",
+    caseNom: "Nominativ",
     articleDer: "der: maskulin",
     articleDie: "die: feminin",
     articleDas: "das: neutral",
@@ -240,7 +270,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     methodsNavLabel: "Methoden und Quellen",
     backToDictionary: "← Zurück zum Wörterbuch",
     heroEyebrow: "Wörterbuch",
-    heroHeadlineBold: "Deutsch-armenisches",
+    heroHeadlineBold: "Deutsch-armenisch-russisches",
     heroHeadlineLight: "Wörterbuch für Arbeit und Gesellschaft",
     heroSubtitle:
       "Dieses Wörterbuch entsteht im Rahmen meiner Masterarbeit: ein Vergleich, wie DWDS, PONS und armenische Wörterbücher den Wortschatz „Arbeit und Gesellschaft“ darstellen — ergänzt um das, was in den armenischen Wörterbüchern fehlte: Beispiele, Kollokationen und das Niveau nach Goethe-Zertifikat.",
@@ -291,6 +321,16 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     topicLabel: "Թեմա՝",
     needsReviewTooltip: "Թարգմանությունը ստուգման կարիք ունի",
     levelSourceTooltip: "Մակարդակի աղբյուրը՝ {source}",
+    levelLabel: "Մակարդակ {level}",
+    levelAboveB1: "B1-ից բարձր",
+    levelAboveB1Tooltip: "Բառը չկա Goethe-Zertifikat A1–B1 բառացանկերում",
+    sectionGrammar: "Քերականություն",
+    governmentLabel: "Խնդրառություն՝",
+    governmentAbbreviations: "etw. = etwas (ինչ-որ բան) · jmdn. = jemanden (ինչ-որ մեկին, Akk) · jmdm. = jemandem (ինչ-որ մեկին, Dat)",
+    caseAkk: "Akkusativ, հայցական հոլով",
+    caseDat: "Dativ, տրական հոլով",
+    caseGen: "Genitiv, սեռական հոլով",
+    caseNom: "Nominativ, ուղղական հոլով",
     articleDer: "der՝ արական սեռ",
     articleDie: "die՝ իգական սեռ",
     articleDas: "das՝ չեզոք սեռ",
@@ -324,7 +364,7 @@ const STRINGS: Record<UiLang, Record<StringKey, string>> = {
     methodsNavLabel: "Մեթոդներ և աղբյուրներ",
     backToDictionary: "← Վերադառնալ բառարան",
     heroEyebrow: "Բառարան",
-    heroHeadlineBold: "Գերմաներեն-հայերեն",
+    heroHeadlineBold: "Գերմաներեն-հայերեն-ռուսերեն",
     heroHeadlineLight: "բառարան՝ աշխատանքի և հասարակության մասին",
     heroSubtitle:
       "Այս բառարանը ստեղծվում է իմ մագիստրոսական թեզի շրջանակում՝ համեմատելով, թե ինչպես է «Աշխատանք և հասարակություն» թեմայի բառապաշարը ներկայացված DWDS, PONS և հայերեն բառարաններում՝ լրացնելով այն, ինչ պակասում էր հայերեն բառարաններում՝ օրինակներով, բառակապակցություններով և մակարդակով ըստ Goethe-Zertifikat-ի։",

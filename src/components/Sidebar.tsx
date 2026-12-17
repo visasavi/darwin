@@ -5,7 +5,8 @@
 // референсу пользователя (digitXall), где карточки услуг — часть страницы,
 // а не пункты бокового меню.
 
-import { UI_LANGS, useI18n } from "@/lib/i18n";
+import { LangSwitcher } from "@/components/LangSwitcher";
+import { useI18n } from "@/lib/i18n";
 import { useSettings } from "@/lib/settings";
 
 export function Sidebar({
@@ -21,7 +22,7 @@ export function Sidebar({
   onOpenMethods: () => void;
   onOpenCrossword: () => void;
 }) {
-  const { lang, setLang, t } = useI18n();
+  const { lang, t } = useI18n();
   const { showRu, showAm, setShowRu, setShowAm } = useSettings();
 
   const numberFormat = new Intl.NumberFormat(lang === "am" ? "hy" : lang === "de" ? "de" : "ru");
@@ -50,23 +51,7 @@ export function Sidebar({
       </div>
 
       <div>
-        <div className="flex gap-1.5" role="group" aria-label={t("interfaceLangLabel")}>
-          {UI_LANGS.map((item) => (
-            <button
-              key={item.lang}
-              type="button"
-              onClick={() => setLang(item.lang)}
-              title={item.label}
-              aria-label={item.label}
-              aria-pressed={lang === item.lang}
-              className={`flex size-10 items-center justify-center rounded-lg text-xl transition-colors ${
-                lang === item.lang ? "bg-secondary" : "hover:bg-muted"
-              }`}
-            >
-              {item.flag}
-            </button>
-          ))}
-        </div>
+        <LangSwitcher />
       </div>
 
       <div>
@@ -77,20 +62,20 @@ export function Sidebar({
           <label className="flex cursor-pointer items-center gap-2">
             <input
               type="checkbox"
-              checked={showRu}
-              onChange={(e) => setShowRu(e.target.checked)}
-              className="size-4 accent-primary"
-            />
-            {t("showRu")}
-          </label>
-          <label className="flex cursor-pointer items-center gap-2">
-            <input
-              type="checkbox"
               checked={showAm}
               onChange={(e) => setShowAm(e.target.checked)}
               className="size-4 accent-primary"
             />
             {t("showAm")}
+          </label>
+          <label className="flex cursor-pointer items-center gap-2">
+            <input
+              type="checkbox"
+              checked={showRu}
+              onChange={(e) => setShowRu(e.target.checked)}
+              className="size-4 accent-primary"
+            />
+            {t("showRu")}
           </label>
         </div>
       </div>

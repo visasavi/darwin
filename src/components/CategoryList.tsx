@@ -25,6 +25,7 @@ import type { LemmaGroup } from "@/lib/groupEntries";
 import { useI18n } from "@/lib/i18n";
 import type { DeArticle } from "@/lib/gender";
 import { GENDER_DOT_COLOR } from "@/lib/gender";
+import type { CefrLevel } from "@/types";
 
 function GenderDot({ article }: { article?: DeArticle }) {
   if (!article) return null;
@@ -40,6 +41,7 @@ export function CategoryList({
   tag,
   lemmas,
   articleByLemma,
+  levelByLemma,
   getGroup,
   onClose,
   tint,
@@ -47,6 +49,7 @@ export function CategoryList({
   tag: string;
   lemmas: string[];
   articleByLemma: Map<string, DeArticle>;
+  levelByLemma: Map<string, CefrLevel>;
   getGroup: (lemma: string) => LemmaGroup | undefined;
   onClose: () => void;
   tint?: string;
@@ -117,6 +120,9 @@ export function CategoryList({
           >
             <GenderDot article={articleByLemma.get(lemma)} />
             {lemma}
+            {levelByLemma.get(lemma) && (
+              <span className="text-xs font-semibold opacity-60">{levelByLemma.get(lemma)}</span>
+            )}
           </button>
         ))}
       </div>
